@@ -1,7 +1,7 @@
 path: /compare/robinhood
 title: TerminalUp vs Robinhood Prediction Markets
 meta_title: TerminalUp vs Robinhood Prediction Markets | TerminalUp
-meta_description: How TerminalUp and Robinhood Prediction Markets differ: what Robinhood does well, and where trading software that compares prices across venues and routes each order fits next to it.
+meta_description: TerminalUp compares prices across venues and routes each order. Robinhood Prediction Markets puts event contracts inside its brokerage app. See how they differ.
 
 # TerminalUp vs Robinhood Prediction Markets
 

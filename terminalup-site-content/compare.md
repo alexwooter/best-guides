@@ -1,7 +1,7 @@
 path: /compare
 title: TerminalUp compared
-meta_title: TerminalUp Compared: Prediction Markets, Exchanges, Sportsbooks and Tools | TerminalUp
-meta_description: How TerminalUp compares with prediction markets, betting exchanges, sportsbooks, bet brokers, crypto exchanges, odds screens, arbitrage scanners and bet trackers. One page per comparison.
+meta_title: TerminalUp vs Prediction Markets, Exchanges, Sportsbooks & Tools
+meta_description: Compare TerminalUp with prediction markets, betting exchanges, sportsbooks, bet brokers, odds screens and bet trackers. One page per comparison.
 
 # TerminalUp compared
 
