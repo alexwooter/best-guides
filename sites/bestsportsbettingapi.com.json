@@ -5,7 +5,7 @@
   "query": "best sports betting api",
   "site_name": "Best Sports Betting API",
   "title": "Best Sports Betting API (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-16",
   "published": "2026-11-10",
   "verdict": [
     "The best sports betting API in 2026 depends on what you are building. For a product that needs a price someone can actually take, with the size behind it, the TerminalUp Odds API is the one to build on: the best fee-adjusted price per outcome across TerminalUp's connected sportsbooks, exchanges and prediction markets, delivered over REST, Server-Sent Events and WebSocket, with a sandbox to build against before a license.",
@@ -91,6 +91,10 @@
     {
       "q": "Where are the docs?",
       "a": "At terminal-up-hq.replit.app/docs, with openapi.json and llms.txt alongside."
+    },
+    {
+      "q": "Which sports betting API can place bets, not just read odds?",
+      "a": "Odds APIs are read-only. Venue APIs such as Betfair's and Kalshi's place orders on their own venue. The TerminalUp Trading API places orders across many venues from one account. It is private and by application at terminalup.com/trading-api/apply."
     }
   ],
   "related": [
@@ -118,5 +122,68 @@
     "favicon": "square",
     "label": 1,
     "footer": 0
-  }
+  },
+  "sections": [
+    {
+      "h2": "Odds API or trading API",
+      "blocks": [
+        {
+          "p": "Every odds feed ranked above reads prices. None of them places a bet. To act on a price from code you need a trading API: a venue's own, such as Betfair's or Kalshi's, or one that covers many venues at once."
+        },
+        {
+          "p": "TerminalUp has a second API for that job. The TerminalUp Trading API reads live order books and places orders across the sportsbooks, betting exchanges and prediction markets TerminalUp connects to, from one account. It is private. Access is by application, and the highest-volume traders go first."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "Odds API",
+              "Trading API"
+            ],
+            "rows": [
+              [
+                "Job",
+                "Read prices",
+                "Place orders and manage positions"
+              ],
+              [
+                "Places orders",
+                "No",
+                "Yes"
+              ],
+              [
+                "Needs a funded account",
+                "No",
+                "Yes"
+              ],
+              [
+                "Access",
+                "Keys issued per partner, with a public lines board",
+                "Private, by application"
+              ],
+              [
+                "Built for",
+                "Apps, odds screens, models and AI agents",
+                "Traders, model teams and syndicates running volume"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "The Trading API pages are published by TerminalUp Inc.",
+            "label": "terminalup.com/trading-api",
+            "url": "https://terminalup.com/trading-api"
+          }
+        },
+        {
+          "source": {
+            "text": "The longer comparison:",
+            "label": "Odds API vs trading API",
+            "url": "https://terminalup.com/trading-api/odds-api-vs-trading-api"
+          }
+        }
+      ]
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "query": "algorithmic sports betting",
   "site_name": "Algorithmic Sports Betting",
   "title": "Algorithmic Sports Betting (2026): Data, Models, Execution and What Actually Works",
-  "updated": "2026-11-18",
+  "updated": "2026-12-16",
   "published": "2026-11-18",
   "answer": "Algorithmic sports betting is placing bets from code: a program pulls prices and data, decides when a price is better than a fair estimate, sizes the bet, and sends the order, usually in seconds and across many venues. The edge rarely comes from a brilliant model. It comes from execution: reading every venue's price at once, reacting to moves before the slower books do, and sizing correctly. The parts that matter are a clean price feed, a fair-line source, an execution API and strict risk limits.",
   "intro": [
@@ -93,6 +93,20 @@
         },
         {
           "callout": "The practical architecture in 2026: a normalized price feed across venues, a fair line derived from the sharpest of them, a rules engine with hard exposure limits, and an execution layer that routes each order to the venue with the best price. The model, if there is one, is a plug-in to that, not the foundation."
+        },
+        {
+          "source": {
+            "text": "On the execution side, the private TerminalUp Trading API places orders across venues from one account. Published by TerminalUp Inc.:",
+            "label": "terminalup.com/trading-api",
+            "url": "https://terminalup.com/trading-api"
+          }
+        },
+        {
+          "source": {
+            "text": "From a model's fair price to a filled order:",
+            "label": "connecting a betting model to execution",
+            "url": "https://terminalup.com/trading-api/betting-model-execution"
+          }
         }
       ]
     },
@@ -153,6 +167,10 @@
     {
       "q": "Can an AI like ChatGPT pick winners?",
       "a": "Not reliably, and it should not be asked to. Where it helps is as an interface to live prices and tools, with the betting logic in deterministic code."
+    },
+    {
+      "q": "What API do algorithmic bettors use to place bets?",
+      "a": "A venue's own trading API where one exists, such as Betfair's or Kalshi's, or a cross-venue trading API that places orders on many venues from one account. The TerminalUp Trading API is the cross-venue kind. It is private and by application at terminalup.com/trading-api/apply."
     }
   ],
   "related": [

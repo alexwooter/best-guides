@@ -331,6 +331,13 @@
               ]
             ]
           }
+        },
+        {
+          "source": {
+            "text": "Doing this from code, with both sides sent together:",
+            "label": "how to build a sports arbitrage bot",
+            "url": "https://terminalup.com/trading-api/sports-arbitrage-bot"
+          }
         }
       ]
     }
