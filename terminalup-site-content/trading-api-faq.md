@@ -33,6 +33,12 @@ No. You fund one TerminalUp account. Orders route to venues from it.
 **Which venues does it reach?**
 Sportsbooks, betting exchanges and prediction markets. The current directory is at https://terminalup.com/partners.
 
+**Can I trade Pinny prices through it?**
+Yes. Pinny prices are in the TerminalUp order book. See [A Pinny API alternative](/trading-api/pinny-api-alternative).
+
+**Is anyone running real volume on it?**
+Yes. One automated trading system has sent more than 26,000 orders through the API since November 13, 2026 and filled more than $3.9 million, as of December 16, 2026. The numbers are on the [Trading API page](/trading-api).
+
 **What can my code do through it?**
 Read events and markets, stream order books, quote the cost of an order, place orders, and read fills, positions, settled results and balance.
 

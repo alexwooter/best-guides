@@ -24,7 +24,7 @@ Then multiply by the number of venues.
 
 ## What keeps breaking
 
-Venue APIs change. Kalshi's public changelog, for one, lists a steady run of changes, including an endpoint removed from its REST API. Pinnacle closed its API to the general public on July 23, 2025. Neither is unusual. Each venue you integrate is something to watch for as long as you trade it.
+Venue APIs change. Kalshi's public changelog, for one, lists a steady run of changes, including an endpoint removed from its REST API. Pinny closed its API to the general public on July 23, 2025. Neither is unusual. Each venue you integrate is something to watch for as long as you trade it.
 
 The other thing that breaks is the mapping. A new league, a renamed team or a new market type, and two venues that agreed yesterday disagree today.
 
@@ -80,6 +80,6 @@ Yes. Some teams go direct on the one venue where they make markets and use a cro
 **What does the TerminalUp Trading API cost?**
 0.5% commission on trades. No subscription.
 
-Last reviewed: December 16, 2026. Details about Kalshi and Pinnacle come from their public developer documentation (https://docs.kalshi.com/changelog, https://github.com/pinnacleapi/pinnacleapi-documentation) and may change. Those names are trademarks of their owners. Corrections: win@terminalup.com.
+Last reviewed: December 16, 2026. Details about Kalshi come from its public changelog (https://docs.kalshi.com/changelog) and may change. Kalshi is a trademark of its owner. Corrections: win@terminalup.com.
 
 More on the Trading API: https://terminalup.com/trading-api

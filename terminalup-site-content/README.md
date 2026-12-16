@@ -12,7 +12,9 @@ Rules that apply to every file here:
 - Custody is described with one sentence only: "You fund one TerminalUp account. Orders route to venues from it."
 - No bonus or promotion language.
 - Facts about other companies come from their public websites and carry a review date.
-- The Trading API is private. Pages describe what it does. They never publish its host, endpoints or credentials, and they state no results for ArbTaker.
+- The Trading API is private. Pages describe what it does. They never publish its host, endpoints or credentials.
+- On Trading API pages the sharp sportsbook is always called Pinny. Its full name is never written there, not in copy, links or source notes.
+- Order-flow figures on the Trading API pages are attributed to "one automated trading system", never to ArbTaker by name. No profit, return or win-rate figures.
 
 Files:
 
@@ -77,7 +79,7 @@ Files:
 | trading-api-betting-syndicate-api.md | /trading-api/betting-syndicate-api |
 | trading-api-kalshi-polymarket-api.md | /trading-api/kalshi-polymarket-api |
 | trading-api-betting-exchange-api.md | /trading-api/betting-exchange-api |
-| trading-api-pinnacle-api-alternative.md | /trading-api/pinnacle-api-alternative |
+| trading-api-pinny-api-alternative.md | /trading-api/pinny-api-alternative (301 from /trading-api/pinnacle-api-alternative) |
 | trading-api-build-vs-buy.md | /trading-api/build-vs-buy |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |

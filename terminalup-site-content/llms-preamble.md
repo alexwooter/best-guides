@@ -75,7 +75,7 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [An API for betting syndicates and trading teams](https://terminalup.com/trading-api/betting-syndicate-api): Size, one account and one position report.
 - [One API for Kalshi and Polymarket](https://terminalup.com/trading-api/kalshi-polymarket-api): Two venue APIs compared with one cross-venue API.
 - [Betting exchange APIs compared with one cross-venue API](https://terminalup.com/trading-api/betting-exchange-api): Venue APIs and where they differ.
-- [Pinnacle API alternatives](https://terminalup.com/trading-api/pinnacle-api-alternative): Routes left for placing orders from code.
+- [A Pinny API alternative](https://terminalup.com/trading-api/pinny-api-alternative): Pinny prices from code through the Trading API, from one account.
 - [Build venue integrations yourself, or use one trading API](https://terminalup.com/trading-api/build-vs-buy): What each venue integration costs.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 

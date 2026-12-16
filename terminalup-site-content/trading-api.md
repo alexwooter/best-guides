@@ -18,6 +18,21 @@ meta_description: A private sports trading API. One integration to read live ord
 | Pricing | 0.5% commission on trades. No subscription. |
 | Access | Private. By application. Highest-volume traders first. |
 
+## In production today
+
+One automated trading system runs on this API every day. Its numbers, from its own order records:
+
+| | |
+| --- | --- |
+| Orders sent through the API | More than 26,000 since November 13, 2026 |
+| Filled | More than $3.9 million |
+| December 2 to 15, 2026 | $2.7 million filled, about $190,000 a day |
+| Biggest day | $434,000 on December 13, 2026 |
+| Single orders filled across more than one venue | More than 2,500 |
+| In play | More than $550,000 of the total |
+
+Figures as of December 16, 2026. They describe one system's order flow. They are not a forecast and not a promise that any order fills.
+
 ## What you can do with it
 
 - **Read the whole board.** Every event and market, with one market id per market across venues. Your code never matches team names between books.
@@ -85,7 +100,7 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [An API for betting syndicates and trading teams](/trading-api/betting-syndicate-api)
 - [One API for Kalshi and Polymarket](/trading-api/kalshi-polymarket-api)
 - [Betting exchange APIs compared with one cross-venue API](/trading-api/betting-exchange-api)
-- [Pinnacle API alternatives](/trading-api/pinnacle-api-alternative)
+- [A Pinny API alternative](/trading-api/pinny-api-alternative)
 - [Build venue integrations yourself, or use one trading API](/trading-api/build-vs-buy)
 - [Trading API questions and answers](/trading-api/faq)
 
@@ -105,6 +120,9 @@ No. You fund one TerminalUp account. Orders route to venues from it.
 
 **Which venues does it reach?**
 The current directory of sportsbooks, betting exchanges and prediction markets is at https://terminalup.com/partners. Product eligibility and legal availability vary and are confirmed during onboarding.
+
+**Can I trade Pinny prices through it?**
+Yes. Pinny prices are in the TerminalUp order book. See [A Pinny API alternative](/trading-api/pinny-api-alternative).
 
 **Is there public documentation?**
 No. The documentation is shared with approved traders.
