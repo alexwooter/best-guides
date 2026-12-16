@@ -12,6 +12,7 @@ Rules that apply to every file here:
 - Custody is described with one sentence only: "You fund one TerminalUp account. Orders route to venues from it."
 - No bonus or promotion language.
 - Facts about other companies come from their public websites and carry a review date.
+- The Trading API is private. Pages describe what it does. They never publish its host, endpoints or credentials, and they state no results for ArbTaker.
 
 Files:
 
@@ -64,8 +65,23 @@ Files:
 | compare-betamapola.md | /compare/betamapola |
 | compare-overtime.md | /compare/overtime |
 | compare-hyperliquid.md | /compare/hyperliquid |
+| trading-api.md | /trading-api |
+| trading-api-apply.md | /trading-api/apply (copy for the application page; the form itself is built in the app) |
+| trading-api-what-is-a-sports-trading-api.md | /trading-api/what-is-a-sports-trading-api |
+| trading-api-odds-api-vs-trading-api.md | /trading-api/odds-api-vs-trading-api |
+| trading-api-place-bets-with-an-api.md | /trading-api/place-bets-with-an-api |
+| trading-api-live-betting-api.md | /trading-api/live-betting-api |
+| trading-api-sports-arbitrage-bot.md | /trading-api/sports-arbitrage-bot |
+| trading-api-automated-sports-betting.md | /trading-api/automated-sports-betting |
+| trading-api-betting-model-execution.md | /trading-api/betting-model-execution |
+| trading-api-betting-syndicate-api.md | /trading-api/betting-syndicate-api |
+| trading-api-kalshi-polymarket-api.md | /trading-api/kalshi-polymarket-api |
+| trading-api-betting-exchange-api.md | /trading-api/betting-exchange-api |
+| trading-api-pinnacle-api-alternative.md | /trading-api/pinnacle-api-alternative |
+| trading-api-build-vs-buy.md | /trading-api/build-vs-buy |
+| trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
 Each page file starts with a small header block (path, title, meta title, meta description), then the page body. Every "FAQ" section is also the page's FAQPage structured data, with the same questions and answers.
 
-Last reviewed: November 25, 2026.
+Last reviewed: December 16, 2026.

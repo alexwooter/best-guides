@@ -61,6 +61,24 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [TerminalUp vs Overtime](https://terminalup.com/compare/overtime): On-chain sportsbook compared with a cross-venue trading terminal.
 - [TerminalUp vs Hyperliquid](https://terminalup.com/compare/hyperliquid): Blockchain with on-chain order books compared with a cross-venue trading terminal.
 
+## Trading API
+
+- [The TerminalUp Trading API](https://terminalup.com/trading-api): Private sports trading API. Code reads live order books and places orders across sportsbooks, betting exchanges and prediction markets from one account. By application, highest-volume traders first.
+- [Apply for API access](https://terminalup.com/trading-api/apply): The application for the private Trading API.
+- [What is a sports trading API?](https://terminalup.com/trading-api/what-is-a-sports-trading-api): Definition, the four kinds of sports API and what a trading API must do.
+- [Odds API vs trading API](https://terminalup.com/trading-api/odds-api-vs-trading-api): Reading prices compared with placing orders.
+- [How to place bets with an API](https://terminalup.com/trading-api/place-bets-with-an-api): The steps from API access to a confirmed fill.
+- [Live betting through an API](https://terminalup.com/trading-api/live-betting-api): What in-play trading from code needs.
+- [How to build a sports arbitrage bot](https://terminalup.com/trading-api/sports-arbitrage-bot): The math, the steps and real numbers from 1,181 live markets.
+- [Automated sports betting: what works](https://terminalup.com/trading-api/automated-sports-betting): Browser bots, venue APIs and one cross-venue trading API compared.
+- [From model to market](https://terminalup.com/trading-api/betting-model-execution): Connecting a betting model to execution.
+- [An API for betting syndicates and trading teams](https://terminalup.com/trading-api/betting-syndicate-api): Size, one account and one position report.
+- [One API for Kalshi and Polymarket](https://terminalup.com/trading-api/kalshi-polymarket-api): Two venue APIs compared with one cross-venue API.
+- [Betting exchange APIs compared with one cross-venue API](https://terminalup.com/trading-api/betting-exchange-api): Venue APIs and where they differ.
+- [Pinnacle API alternatives](https://terminalup.com/trading-api/pinnacle-api-alternative): Routes left for placing orders from code.
+- [Build venue integrations yourself, or use one trading API](https://terminalup.com/trading-api/build-vs-buy): What each venue integration costs.
+- [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
+
 ## Guides
 
 - [How to choose a sports prediction-market trading terminal](https://terminalup.com/guides/how-to-choose-a-sports-prediction-market-trading-terminal)
@@ -68,6 +86,7 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 
 ## Developers and AI agents
 
+- [Odds API lines board](https://odds.terminalup.com/docs/lines): Public read-only prices. No key.
 - [Remote MCP server](https://mcp.terminalup.com/mcp): Read-only TerminalUp Odds API tools over Streamable HTTP. Sandbox data needs no key.
 - [npm: terminalup-odds-mcp](https://www.npmjs.com/package/terminalup-odds-mcp): The same MCP server over stdio.
 - [Source and agent skill](https://github.com/alexwooter/terminal-agent-tools): MCP server source and the terminalup-odds-api skill.
