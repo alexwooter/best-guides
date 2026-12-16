@@ -5,7 +5,7 @@
   "query": "sharpest sportsbooks",
   "site_name": "Sharpest Sportsbooks",
   "title": "Sharpest Sportsbooks Ranked by Margin (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-16",
   "published": "2026-11-18",
   "verdict": [
     "The sharpest sportsbooks in 2026, ranked by how little margin sits in their prices, are the betting exchanges and prediction markets (zero overround, a commission instead), then Pinnacle at roughly 2%, then Circa at roughly 2.5% to 3.5%. The sharpest price for a given outcome moves between all of them during the day, which is why TerminalUp, which shows the best fee-adjusted price across the venues it connects to and routes the order there, is the most reliable way to get it.",
@@ -89,6 +89,18 @@
   ],
   "faq": [
     {
+      "q": "What is the sharpest sportsbook?",
+      "a": "The sharpest sportsbook is the one with the least margin in its price on the market you want, at the size you bet. It changes by market and by day. On December 16, 2026 the best prices across venues on the TerminalUp lines board left a median margin of 2.4% on that week's NFL spreads and 11.0% on the following week's."
+    },
+    {
+      "q": "What is a sharp sportsbook?",
+      "a": "A sharp sportsbook prices close to the true odds, takes large bets and does not limit winners. The quick test is margin: add the implied probabilities on both sides of a main market. A standard -110 line is 4.76% over. A sharp price is 2% to 3% over, or less."
+    },
+    {
+      "q": "Which sportsbook has the deepest Premier League markets?",
+      "a": "No one sportsbook is deepest on every Premier League match. On December 16, 2026 the ten best prices on the home win held from $13,404 to $129,042 across the ten matches of December 19 to 21 on the TerminalUp lines board, which combines venues. Manchester City vs. Hull City was the deepest."
+    },
+    {
       "q": "Which sportsbook has the lowest vig?",
       "a": "Among bookmakers, Pinnacle at about 2% on major markets, then Circa. Exchanges and prediction markets have no vig in the price and charge 1% to 2% in commission or fees, which is lower still."
     },
@@ -118,6 +130,271 @@
     "bestbettingexchangeusa.com",
     "bestsportspredictionmarket.com",
     "impliedprobabilitycalculator.com"
+  ],
+  "sections": [
+    {
+      "h2": "The sharpest price on December 16, 2026",
+      "blocks": [
+        {
+          "p": "Sharpness can be measured. On December 16, 2026 at 12:52 AM ET we read the public TerminalUp lines board and took the best available price on each side of every moneyline, main spread and main total, after fees. The two implied probabilities total more than 100%. The amount over is the margin left in the sharpest price on the board."
+        },
+        {
+          "table": {
+            "head": [
+              "Games",
+              "Count",
+              "Two-sided markets",
+              "Median margin",
+              "Range"
+            ],
+            "rows": [
+              [
+                "NFL, December 17 to 21",
+                "16",
+                "48",
+                "2.3%",
+                "0.5% to 4.2%"
+              ],
+              [
+                "NFL, December 24 to 28",
+                "16",
+                "45",
+                "10.0%",
+                "3.5% to 15.0%"
+              ],
+              [
+                "Premier League, December 19 to 21",
+                "10",
+                "44",
+                "3.1%",
+                "1.0% to 4.8%"
+              ],
+              [
+                "Premier League, December 26 to 27",
+                "10",
+                "34",
+                "4.9%",
+                "2.9% to 6.2%"
+              ],
+              [
+                "Premier League, December 29 to 30",
+                "10",
+                "30",
+                "10.1%",
+                "7.7% to 13.0%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 16, 2026 at 12:52 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Across nine leagues and 849 markets the median margin was 4.2%. The NBA was tightest at 2.4% and the NHL widest at 6.6%. The calendar mattered more than the league. NFL games in the coming week had a median margin of 2.3%, and games a week further out had 10.0%. The Premier League went 3.1%, 4.9% and 10.1% over three rounds. Lines for nearer games were far tighter than lines for later ones."
+        }
+      ]
+    },
+    {
+      "h2": "How much the sharpest price will take",
+      "blocks": [
+        {
+          "p": "A sharp price that takes $50 is a quote, not a market. At 12:54 AM ET we read the order book behind the spread of each of the sixteen NFL games of December 17 to 21. For each game we worked out the average price for a bet of each size, on both sides, and added the two."
+        },
+        {
+          "table": {
+            "head": [
+              "Stake on each side",
+              "Games where the ten best prices cover it",
+              "Median margin",
+              "Range"
+            ],
+            "rows": [
+              [
+                "Top of book",
+                "16",
+                "2.4%",
+                "1.8% to 2.9%"
+              ],
+              [
+                "$1,000",
+                "16",
+                "2.7%",
+                "2.3% to 3.3%"
+              ],
+              [
+                "$10,000",
+                "16",
+                "3.3%",
+                "2.9% to 4.0%"
+              ],
+              [
+                "$25,000",
+                "14",
+                "3.5%",
+                "3.3% to 4.3%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 16, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The best price had a median of $784 behind it. One side had $9 and another had $22,793. Across the ten best prices the median side held $40,854. At $25,000 on each side the margin was still under the 4.76% of a standard -110 line in all fourteen games that could take the bet."
+        }
+      ]
+    },
+    {
+      "h2": "Premier League depth, match by match",
+      "blocks": [
+        {
+          "p": "Depth changes by fixture. These are the ten Premier League matches of December 19 to 21, read at the same time. Each row is the home win market: the best price to back the home side, the stake at that price and the stake across the ten best prices."
+        },
+        {
+          "table": {
+            "head": [
+              "Match",
+              "Home win, best price",
+              "Stake at that price",
+              "Stake across the ten best prices"
+            ],
+            "rows": [
+              [
+                "Brentford vs. Newcastle United",
+                "-105",
+                "$18",
+                "$26,636"
+              ],
+              [
+                "Bournemouth vs. Coventry City",
+                "-251",
+                "$35",
+                "$33,253"
+              ],
+              [
+                "Leeds United vs. Fulham",
+                "-124",
+                "$21",
+                "$19,159"
+              ],
+              [
+                "Manchester City vs. Hull City",
+                "-386",
+                "$37,042",
+                "$129,042"
+              ],
+              [
+                "Liverpool vs. Tottenham Hotspur",
+                "-112",
+                "$21",
+                "$48,019"
+              ],
+              [
+                "Brighton vs. Ipswich Town",
+                "-314",
+                "$1,436",
+                "$41,225"
+              ],
+              [
+                "Nottingham Forest vs. Everton",
+                "+113",
+                "$280",
+                "$17,999"
+              ],
+              [
+                "Sunderland vs. Crystal Palace",
+                "+134",
+                "$97",
+                "$13,404"
+              ],
+              [
+                "Arsenal vs. Manchester United",
+                "-268",
+                "$527",
+                "$90,097"
+              ],
+              [
+                "Chelsea vs. Aston Villa",
+                "+102",
+                "$446",
+                "$42,770"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 16, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The ten best prices on the home side held from $13,404 on Sunderland to $129,042 on Manchester City, the heaviest favorite at -386. The median was $37,239. Depth differed almost tenfold within one round, which is why the test here is the size at the price, match by match."
+        }
+      ]
+    },
+    {
+      "h2": "How to check how sharp a sportsbook is",
+      "blocks": [
+        {
+          "ol": [
+            "Pick a main spread or total in a major league, close to kickoff.",
+            "Convert both prices to implied probability and add them. The amount over 100% is the margin. -110 on both sides is 4.76%.",
+            "Enter the stake you actually bet. See whether the price holds or a limit cuts you off.",
+            "Check the same market a week before the game. A book can be sharp at kickoff and wide on an early line.",
+            "Watch what happens after you win. A sharp book keeps taking your bets."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Sharp sportsbook terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Sharp sportsbook",
+                "A book whose prices carry little margin and that takes large bets from winning bettors."
+              ],
+              [
+                "Margin, overround",
+                "The amount by which the implied probabilities on a market total more than 100%."
+              ],
+              [
+                "Limit",
+                "The largest stake a book will take on a market at its quoted price."
+              ],
+              [
+                "Depth",
+                "The stake available at the best price and at the prices just behind it."
+              ],
+              [
+                "Top of book",
+                "The best price in an order book and the stake available at it."
+              ],
+              [
+                "Closing line",
+                "The last price before a game starts. The usual benchmark for whether a bet was a good one."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "white-brick",

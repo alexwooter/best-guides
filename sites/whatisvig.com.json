@@ -6,7 +6,7 @@
   "query": "what is vig",
   "site_name": "What Is Vig",
   "title": "What Is Vig in Sports Betting? (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-16",
   "published": "2026-11-18",
   "calculator": "vig",
   "calculator_position": "bottom",
@@ -76,6 +76,187 @@
         },
         {
           "p": "Moneylines hide the vig better than spreads because the two prices look different. A -150 favorite against a +130 underdog is 60.00% plus 43.48%, which is 103.48%. The vig is 3.48%, less than a -110 spread, but it is still there."
+        }
+      ]
+    },
+    {
+      "h2": "The vig on real lines: December 16, 2026",
+      "blocks": [
+        {
+          "p": "The -110 line is the textbook case. Here is the vig on real markets. On December 16, 2026 at 12:52 AM ET we read every moneyline, main spread and main total for nine leagues on the public TerminalUp lines board. For each market we took the best available price on each side, after fees, and added the two implied probabilities. Anything over 100% is the vig left after shopping every venue on the board."
+        },
+        {
+          "p": "Across 849 markets the median total was 104.2%, against 104.76% for a flat -110 line. The NBA median was 102.4% and the NHL median was 106.6%. In all, 349 markets still carried more vig than a -110 line and 84 carried 2% or less."
+        },
+        {
+          "h3": "Sixteen NFL spreads, side by side"
+        },
+        {
+          "p": "The board listed 32 NFL games. Sixteen kick off between December 17 and 21. These are their spreads, with the best price on each side and the implied probability the board gives for it."
+        },
+        {
+          "table": {
+            "head": [
+              "Game",
+              "One side",
+              "Other side",
+              "Total"
+            ],
+            "rows": [
+              [
+                "49ers vs. Chargers",
+                "SF -11 at -104 (50.9%)",
+                "LAC +11 at -107 (51.5%)",
+                "102.4%"
+              ],
+              [
+                "Seahawks vs. Eagles",
+                "SEA -11.5 at -104 (50.8%)",
+                "PHI +11.5 at -108 (51.9%)",
+                "102.7%"
+              ],
+              [
+                "Bears vs. Bills",
+                "CHI +3 at -116 (53.6%)",
+                "BUF -3 at +105 (48.6%)",
+                "102.2%"
+              ],
+              [
+                "Falcons vs. Commanders",
+                "ATL +5.5 at -107 (51.5%)",
+                "WSH -5.5 at -106 (51.3%)",
+                "102.8%"
+              ],
+              [
+                "Ravens vs. Steelers",
+                "BAL +2.5 at -102 (50.3%)",
+                "PIT -2.5 at -110 (52.3%)",
+                "102.6%"
+              ],
+              [
+                "Bengals vs. Panthers",
+                "CIN -3.5 at -104 (50.9%)",
+                "CAR +3.5 at -107 (51.5%)",
+                "102.4%"
+              ],
+              [
+                "Browns vs. Giants",
+                "CLE +3 at -108 (51.9%)",
+                "NYG -3 at -104 (50.8%)",
+                "102.7%"
+              ],
+              [
+                "Colts vs. Titans",
+                "IND -1 at -102 (50.4%)",
+                "TEN +1 at -108 (51.9%)",
+                "102.3%"
+              ],
+              [
+                "Jaguars vs. Texans",
+                "JAX +3 at +104 (48.8%)",
+                "HOU -3 at -116 (53.5%)",
+                "102.3%"
+              ],
+              [
+                "Dolphins vs. Packers",
+                "MIA +13.5 at -103 (50.5%)",
+                "GB -13.5 at -106 (51.3%)",
+                "101.8%"
+              ],
+              [
+                "Saints vs. Buccaneers",
+                "NO +6.5 at -106 (51.3%)",
+                "TB -6.5 at -107 (51.6%)",
+                "102.9%"
+              ],
+              [
+                "Jets vs. Cardinals",
+                "NYJ -4.5 at -109 (52.0%)",
+                "ARI +4.5 at -104 (50.8%)",
+                "102.8%"
+              ],
+              [
+                "Cowboys vs. Rams",
+                "DAL +3.5 at -109 (52.0%)",
+                "LAR -3.5 at -101 (50.1%)",
+                "102.1%"
+              ],
+              [
+                "Broncos vs. Raiders",
+                "DEN -6.5 at -104 (50.9%)",
+                "LV +6.5 at -106 (51.3%)",
+                "102.2%"
+              ],
+              [
+                "Lions vs. Vikings",
+                "DET +4.5 at -104 (50.8%)",
+                "MIN -4.5 at -109 (52.0%)",
+                "102.8%"
+              ],
+              [
+                "Patriots vs. Chiefs",
+                "NE +10.5 at -109 (52.0%)",
+                "KC -10.5 at +100 (49.9%)",
+                "101.9%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 16, 2026 at 12:52 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "All sixteen totals fall between 101.8% and 102.9%. The median is 102.4%, a vig of 2.4%, about half the standard 4.76%. American prices are rounded to whole numbers, so the board's percentages can differ from a hand conversion by a tenth of a point."
+        },
+        {
+          "h3": "The same league, one week further out"
+        },
+        {
+          "p": "The other sixteen NFL games kick off between December 24 and 28. At the same moment their lines carried far more vig."
+        },
+        {
+          "table": {
+            "head": [
+              "NFL games",
+              "Count",
+              "Moneyline, median total",
+              "Spread, median total",
+              "Total, median total"
+            ],
+            "rows": [
+              [
+                "December 17 to 21",
+                "16",
+                "101.7%",
+                "102.4%",
+                "102.6%"
+              ],
+              [
+                "December 24 to 28",
+                "16",
+                "105.3%",
+                "111.0%",
+                "111.0% (13 listed)"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 16, 2026 at 12:52 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A spread on a game more than a week away carried 11.0% of vig at the median, against 2.4% for a game in the coming week. The lowest spread total on the later games was 108.0%. The vig depends on when you bet as well as where. On this board the early line was the expensive one."
+        },
+        {
+          "callout": "The vig you pay depends on the venue, the market and the day."
         }
       ]
     },
@@ -174,6 +355,45 @@
           "p": "If you want to know what you are paying, add up the implied probabilities of every outcome in the market. Anything over 100% is the house's share."
         }
       ]
+    },
+    {
+      "h2": "Vig terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Vig, vigorish",
+                "The fee a bookmaker builds into its odds. You pay it through the price, not as a separate charge. Also called juice."
+              ],
+              [
+                "Implied probability",
+                "The chance of winning that a price implies. For decimal odds it is 1 divided by the price."
+              ],
+              [
+                "Overround",
+                "The amount by which the implied probabilities of every outcome total more than 100%."
+              ],
+              [
+                "Hold",
+                "The overround as a share of the money staked. It is the book's expected margin on balanced action."
+              ],
+              [
+                "No-vig price, fair price",
+                "The price left after the vig is removed, so that the outcomes total exactly 100%."
+              ],
+              [
+                "Commission",
+                "A fee an exchange or prediction market charges on winnings or per trade, in place of vig in the price."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
   "takeaways": [
@@ -187,6 +407,18 @@
     "TerminalUp is a cross-venue sports trading terminal. It shows the best fee-adjusted price for each outcome across the sportsbooks, betting exchanges and prediction markets it connects to, with the size available at that price, and routes the order to that venue. In practice that means the low-vig price is the default rather than something to hunt for. The cost is 0.5% commission per trade (0.35% at the highest volume), no subscription, and the account minimum is $10,000. You fund one TerminalUp account. Orders route to venues from it."
   ],
   "faq": [
+    {
+      "q": "What does vig mean in betting?",
+      "a": "Vig means the fee a sportsbook builds into its odds for taking your bet. It is short for vigorish and is also called juice. You never see it as a line item. It shows up as a price that pays a little less than the true odds, on every bet, win or lose."
+    },
+    {
+      "q": "What's the vig on a -110 bet?",
+      "a": "The vig on a -110 line is 4.76% when both sides are -110. Each side implies 52.38%, the two total 104.76%, and the extra 4.76% is the vig. You must win 52.38% of your bets to break even."
+    },
+    {
+      "q": "What is the vig on NFL lines right now?",
+      "a": "On December 16, 2026 the median NFL spread for that week's sixteen games totaled 102.4% at the best price on each side, a vig of 2.4%. That is from the public TerminalUp lines board, which takes the best price across venues. The median for spreads on games more than a week away was 111.0%."
+    },
     {
       "q": "Is vig the same as juice?",
       "a": "Yes. Vig, vigorish, juice and hold all describe the sportsbook's margin. Overround is the technical term for the implied probabilities summing to more than 100%; hold is that margin expressed as a share of the money bet."
@@ -233,5 +465,28 @@
     "favicon": "tri",
     "label": 2,
     "footer": 1
-  }
+  },
+  "steps_title": "How to calculate the vig on any line",
+  "steps": [
+    {
+      "name": "Write down the price on every outcome",
+      "text": "A spread or total has two. A soccer moneyline has three. Use one venue at one moment."
+    },
+    {
+      "name": "Convert each price to implied probability",
+      "text": "For negative American odds, divide the odds by the odds plus 100, ignoring the minus sign. For positive odds, divide 100 by the odds plus 100. -110 is 110 / 210, or 52.38%."
+    },
+    {
+      "name": "Add the probabilities",
+      "text": "-110 and -110 total 104.76%. On the board's Colts vs. Titans spread the two sides were 50.4% and 51.9%, a total of 102.3%."
+    },
+    {
+      "name": "Subtract 100% to get the vig",
+      "text": "104.76% is 4.76% of vig, also called overround. Divide by the total for the hold: 4.76 / 104.76 is 4.55%."
+    },
+    {
+      "name": "Divide each side by the total to remove it",
+      "text": "52.38 / 104.76 is 50%, so the fair price of each side is +100. The calculator below does all five steps."
+    }
+  ]
 }
