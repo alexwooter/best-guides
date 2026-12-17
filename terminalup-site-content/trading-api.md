@@ -102,6 +102,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Betting exchange APIs compared with one cross-venue API](/trading-api/betting-exchange-api)
 - [A Pinny API alternative](/trading-api/pinny-api-alternative)
 - [Build venue integrations yourself, or use one trading API](/trading-api/build-vs-buy)
+- [How to choose a sports trading API](/trading-api/how-to-choose-a-sports-trading-api)
+- [Sports trading bot in Python: the structure](/trading-api/sports-trading-bot-python)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

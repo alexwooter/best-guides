@@ -77,6 +77,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Betting exchange APIs compared with one cross-venue API](https://terminalup.com/trading-api/betting-exchange-api): Venue APIs and where they differ.
 - [A Pinny API alternative](https://terminalup.com/trading-api/pinny-api-alternative): Pinny prices from code through the Trading API, from one account.
 - [Build venue integrations yourself, or use one trading API](https://terminalup.com/trading-api/build-vs-buy): What each venue integration costs.
+- [How to choose a sports trading API](https://terminalup.com/trading-api/how-to-choose-a-sports-trading-api): An eleven-question checklist, from order placement to cost and access.
+- [Sports trading bot in Python: the structure](https://terminalup.com/trading-api/sports-trading-bot-python): The five parts of a bot, with venue-neutral code.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

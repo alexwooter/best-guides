@@ -81,6 +81,8 @@ Files:
 | trading-api-betting-exchange-api.md | /trading-api/betting-exchange-api |
 | trading-api-pinny-api-alternative.md | /trading-api/pinny-api-alternative (301 from /trading-api/pinnacle-api-alternative) |
 | trading-api-build-vs-buy.md | /trading-api/build-vs-buy |
+| trading-api-how-to-choose-a-sports-trading-api.md | /trading-api/how-to-choose-a-sports-trading-api |
+| trading-api-sports-trading-bot-python.md | /trading-api/sports-trading-bot-python |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
