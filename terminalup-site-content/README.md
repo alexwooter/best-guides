@@ -83,6 +83,8 @@ Files:
 | trading-api-build-vs-buy.md | /trading-api/build-vs-buy |
 | trading-api-how-to-choose-a-sports-trading-api.md | /trading-api/how-to-choose-a-sports-trading-api |
 | trading-api-sports-trading-bot-python.md | /trading-api/sports-trading-bot-python |
+| trading-api-prediction-market-api.md | /trading-api/prediction-market-api |
+| trading-api-value-betting-bot.md | /trading-api/value-betting-bot |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 

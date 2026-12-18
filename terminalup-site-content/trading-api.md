@@ -104,6 +104,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Build venue integrations yourself, or use one trading API](/trading-api/build-vs-buy)
 - [How to choose a sports trading API](/trading-api/how-to-choose-a-sports-trading-api)
 - [Sports trading bot in Python: the structure](/trading-api/sports-trading-bot-python)
+- [Prediction market API: trading sports event contracts from code](/trading-api/prediction-market-api)
+- [Value betting bot: from fair price to filled order](/trading-api/value-betting-bot)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

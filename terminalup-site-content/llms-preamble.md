@@ -79,6 +79,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Build venue integrations yourself, or use one trading API](https://terminalup.com/trading-api/build-vs-buy): What each venue integration costs.
 - [How to choose a sports trading API](https://terminalup.com/trading-api/how-to-choose-a-sports-trading-api): An eleven-question checklist, from order placement to cost and access.
 - [Sports trading bot in Python: the structure](https://terminalup.com/trading-api/sports-trading-bot-python): The five parts of a bot, with venue-neutral code.
+- [Prediction market API: trading sports event contracts from code](https://terminalup.com/trading-api/prediction-market-api): Event contracts, prices as probabilities and the steps from order book to settlement.
+- [Value betting bot: from fair price to filled order](https://terminalup.com/trading-api/value-betting-bot): Fair price, edge, stake, order and fill, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides
