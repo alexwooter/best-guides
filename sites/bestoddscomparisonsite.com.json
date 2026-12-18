@@ -5,7 +5,7 @@
   "query": "best odds comparison site",
   "site_name": "Best Odds Comparison Site",
   "title": "Best Odds Comparison Site (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-18",
   "published": "2026-11-10",
   "verdict": [
     "The best odds comparison site in 2026 is TerminalUp, and it wins on a technicality that matters: it is the only one where the comparison ends with the bet placed. Every other site on this list shows you where the best number is and then sends you off to go get it. TerminalUp shows the best price across nineteen live venues, with the size behind it, and routes the order from one account.",
@@ -73,6 +73,22 @@
   ],
   "faq": [
     {
+      "q": "What is the best odds site?",
+      "a": "The best odds site is the one that shows a price you can take: after fees, with the stake available behind it, at venues you can use. A free bookmaker comparison is fine for a quick look. On December 18, 2026 the best prices across the venues on the TerminalUp lines board added up to a median of 103.4% over 920 markets, against 104.76% for a flat -110 line."
+    },
+    {
+      "q": "What is odds comparison?",
+      "a": "Odds comparison is checking the price on the same outcome at several venues and betting at the best one. It works because venues disagree. On December 18, 2026 the best prices on 62 NBA markets added up to a median of 102.1%, against 104.76% for a flat -110 line."
+    },
+    {
+      "q": "How do I compare bookmakers and betting sites?",
+      "a": "Compare bookmakers and betting sites one market at a time. Turn each price into implied probability, take the best price on each side and add the two. The closer the total is to 100%, the less you pay. Then check how much each site will take at that price, and whether you can use it where you live."
+    },
+    {
+      "q": "How often do betting odds change?",
+      "a": "Betting odds change within minutes. On December 18, 2026, around 1 AM Eastern, the best price or the main line changed on 104 of 900 markets on the TerminalUp lines board within five minutes, and on 204 of 888 within 15 minutes."
+    },
+    {
       "q": "What is the best free odds comparison site?",
       "a": "Oddschecker for a quick look at bookmaker prices, OddsPortal for line history. Both are affiliate-funded and compare sportsbooks only."
     },
@@ -103,6 +119,244 @@
     "howtoreadbettingodds.com",
     "whatisvig.com",
     "oddscomparisonsite.com"
+  ],
+  "sections": [
+    {
+      "h2": "What the best price was worth on December 18, 2026",
+      "blocks": [
+        {
+          "p": "An odds comparison is worth the gap between the best price and the price you would have taken without it. We measured the best price. On December 18, 2026 at 12:54 AM ET we read every moneyline, main spread and main total on the public TerminalUp lines board: 920 markets priced on both sides, in 13 leagues. For each market we took the best available price on each side, after fees, and added the two implied probabilities. A flat -110 on both sides adds up to 104.76%. The lower the total, the less you pay to bet."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Markets",
+              "Median total at the best price",
+              "At or under 102%",
+              "Above 104.76%"
+            ],
+            "rows": [
+              [
+                "NFL",
+                "83",
+                "102.6%",
+                "33",
+                "24"
+              ],
+              [
+                "NCAA football",
+                "113",
+                "103.3%",
+                "23",
+                "23"
+              ],
+              [
+                "NBA",
+                "62",
+                "102.1%",
+                "29",
+                "9"
+              ],
+              [
+                "NCAA basketball",
+                "237",
+                "105.0%",
+                "20",
+                "121"
+              ],
+              [
+                "NHL",
+                "40",
+                "101.65%",
+                "22",
+                "15"
+              ],
+              [
+                "Premier League",
+                "112",
+                "104.0%",
+                "12",
+                "45"
+              ],
+              [
+                "La Liga",
+                "46",
+                "103.5%",
+                "3",
+                "1"
+              ],
+              [
+                "Serie A",
+                "46",
+                "103.05%",
+                "5",
+                "2"
+              ],
+              [
+                "Bundesliga",
+                "44",
+                "102.85%",
+                "8",
+                "0"
+              ],
+              [
+                "MLS",
+                "5",
+                "102.5%",
+                "2",
+                "0"
+              ],
+              [
+                "ATP tennis",
+                "40",
+                "101.6%",
+                "24",
+                "0"
+              ],
+              [
+                "WTA tennis",
+                "12",
+                "101.65%",
+                "7",
+                "0"
+              ],
+              [
+                "Counter-Strike 2",
+                "80",
+                "105.7%",
+                "14",
+                "43"
+              ],
+              [
+                "All 13 leagues",
+                "920",
+                "103.4%",
+                "202",
+                "283"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 18, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Across all 920 markets the median total was 103.4%. ATP tennis was the tightest at 101.6%. WTA tennis and the NHL were at 101.65%, the NBA at 102.1% and the NFL at 102.6%. College basketball (105.0%) and Counter-Strike 2 (105.7%) were wider than a flat -110 line even at the best price on the board."
+        },
+        {
+          "p": "The range inside a league matters as much as its median. In 202 of the 920 markets the two sides added up to 102% or less. In 283 they still added up to more than a flat -110. A comparison tells you which is which before you bet. It does not make every market cheap."
+        }
+      ]
+    },
+    {
+      "h2": "How fast an odds comparison goes stale",
+      "blocks": [
+        {
+          "p": "Prices move while you read them. We read the same board again 5 and 15 minutes later. Each time we counted the markets where the best price on either side had changed, or the main line had moved. A market is compared when it had a price on both sides at both reads."
+        },
+        {
+          "table": {
+            "head": [
+              "Time after the first read",
+              "Markets compared",
+              "Best price or line changed",
+              "Share"
+            ],
+            "rows": [
+              [
+                "5 minutes",
+                "900",
+                "104",
+                "11.6%"
+              ],
+              [
+                "15 minutes",
+                "888",
+                "204",
+                "23.0%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 18, 2026 from 12:54 AM to 1:09 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Five minutes was enough to change 104 of 900 markets. After 15 minutes it was 204 of 888: 33 of 77 in Counter-Strike 2, 54 of 233 in college basketball, 22 of 62 in the NBA and 15 of 80 in the NFL. La Liga and MLS did not move. This was around 1 AM Eastern. Check how old a number is before you act on it, and check it again at the venue."
+        }
+      ]
+    },
+    {
+      "h2": "How to compare bookmakers and betting sites",
+      "blocks": [
+        {
+          "ol": [
+            "List the venues you can use where you live: sportsbooks, betting exchanges and prediction markets.",
+            "Pick one market and compare like with like: the same game, the same side and the same line.",
+            "Turn each price into implied probability. For -110 it is 110 / 210 = 52.38%. For +120 it is 100 / 220 = 45.45%.",
+            "Take any commission or fee off first, so every price is on the same basis.",
+            "Add the best price on each side. The closer the total is to 100%, the less you pay. Above 104.76% you pay more than a flat -110.",
+            "Check the stake available at the best price, then place the bet while the number is still there."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Odds comparison terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Odds comparison",
+                "Checking the price on the same outcome at several venues and taking the best one."
+              ],
+              [
+                "Line shopping",
+                "The same thing in US betting language."
+              ],
+              [
+                "Implied probability",
+                "The chance a price implies. -110 implies 52.38%. +120 implies 45.45%."
+              ],
+              [
+                "Margin",
+                "How far the implied probabilities of both sides add up past 100%. Also called vig or overround."
+              ],
+              [
+                "Best price",
+                "The highest payout on offer for one outcome among the venues compared."
+              ],
+              [
+                "Price after fees",
+                "The price you keep once a venue's commission or fee is taken off."
+              ],
+              [
+                "Stake available",
+                "How much a venue will take at the price shown. At a sportsbook it is the limit."
+              ],
+              [
+                "Stale price",
+                "A price on a screen that has already changed at the venue."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "slate-lime",

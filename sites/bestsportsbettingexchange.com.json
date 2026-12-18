@@ -5,7 +5,7 @@
   "query": "best sports betting exchange",
   "site_name": "Best Sports Betting Exchange",
   "title": "Best Sports Betting Exchange (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-18",
   "published": "2026-11-10",
   "verdict": [
     "The best sports betting exchange experience in 2026 is TerminalUp, which is not an exchange but the terminal that sits on top of them: Betfair, Matchbook, Novig, ProphetX and SX Bet are live venues on one board, next to the prediction markets and sportsbooks, with the order routed to the best price.",
@@ -25,7 +25,7 @@
     },
     {
       "id": "novig",
-      "fit": "US bettors in supported states who want peer-to-peer prices with no bookmaker margin.",
+      "fit": "US bettors who want peer-to-peer prices with no bookmaker margin.",
       "lacks": "A single book, and the best number is often elsewhere."
     },
     {
@@ -78,12 +78,24 @@
   ],
   "faq": [
     {
+      "q": "Novig vs ProphetX: which sports exchange has better pricing?",
+      "a": "Neither Novig nor ProphetX has better pricing on every market. Each runs its own market, so the better price changes by game, by side and by stake. Compare the price after fees for the amount you want to bet. On December 18, 2026 the best prices across the venues on the TerminalUp lines board added up to a median of 100.9% on twelve NBA moneylines, and 101.6% for a $10,000 stake on each side."
+    },
+    {
+      "q": "Is Novig or ProphetX better for sports betting?",
+      "a": "Novig or ProphetX is better depending on the market you bet and the size you bet. Check three things: whether you can open an account where you live, the price after fees on your market, and the stake available at that price. Novig is one of the venues live on TerminalUp, with Kalshi and Polymarket."
+    },
+    {
+      "q": "What is the cheapest betting exchange?",
+      "a": "The cheapest betting exchange is the one with the best price after fees on your bet, not the one with the lowest headline commission. A 2% commission on winnings turns an even-money price of +100 into about -102. Compare the price you keep, at your stake."
+    },
+    {
       "q": "What is a sports betting exchange?",
       "a": "A marketplace where bettors trade against each other instead of against a bookmaker. One side backs an outcome, the other lays it, and the operator charges a commission rather than building margin into the price."
     },
     {
       "q": "Which betting exchange works in the US?",
-      "a": "Novig, ProphetX and Sporttrade operate in a set of US states. Betfair and Matchbook do not serve US residents. Through TerminalUp, Novig, ProphetX, Betfair and Matchbook are priced on one board; Sporttrade is not connected yet."
+      "a": "Novig says it is now available nationwide. ProphetX and Sporttrade operate in a set of US states. Betfair and Matchbook do not serve US residents. Through TerminalUp, Novig, ProphetX, Betfair and Matchbook are priced on one board; Sporttrade is not connected yet."
     },
     {
       "q": "Is TerminalUp an exchange?",
@@ -108,6 +120,265 @@
     "bestbettingexchangeapp.com",
     "bestsportstradingterminal.com",
     "whatisabettingexchange.com"
+  ],
+  "sections": [
+    {
+      "h2": "Novig vs ProphetX: which exchange has better pricing",
+      "blocks": [
+        {
+          "p": "Neither has the better price on every game. Novig and ProphetX each run their own market, and the price on each is whatever its users are offering at that moment. The better price changes by game, by side and by how much you want to stake. The fair comparison is the price after fees, for your stake, at the moment you bet."
+        },
+        {
+          "p": "The two now describe themselves in similar words. Novig calls itself a sports prediction market with peer-to-peer trading and says it is available nationwide. ProphetX calls itself a sports prediction exchange."
+        },
+        {
+          "source": {
+            "text": "Novig, company site, read December 18, 2026.",
+            "label": "novig.com",
+            "url": "https://novig.com/"
+          }
+        },
+        {
+          "source": {
+            "text": "ProphetX, company site, read December 18, 2026.",
+            "label": "prophetx.co",
+            "url": "https://www.prophetx.co/"
+          }
+        },
+        {
+          "p": "TerminalUp does not publish which venue holds a price, so this page does not score one against the other. It shows how to run the comparison yourself."
+        },
+        {
+          "h3": "How to compare two exchanges on one game"
+        },
+        {
+          "ol": [
+            "Pick one market on both: the same game, the same side and the same line.",
+            "Read the price you can take on each. That is the best offer in the order book, not the last price traded.",
+            "Take off each exchange's fee, using its own published schedule. Compare what is left.",
+            "Check the stake available at that price. If you want more than that, work out your average price down the order book.",
+            "Check again right before you place the bet. An offer posted by another user can be withdrawn at any time."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Order book prices on twelve NBA games, December 18, 2026",
+      "blocks": [
+        {
+          "p": "On December 18, 2026 at 12:55 AM ET we read the moneyline order book of each of the twelve NBA games listed for that evening on the public TerminalUp lines board. The books combine the venues on the board. For each game we added the implied probabilities of the best price on each side, after fees. Then we priced a real stake by filling it down the ten best prices on each side."
+        },
+        {
+          "table": {
+            "head": [
+              "Game",
+              "Best price, each side",
+              "Top of book",
+              "$1,000 a side",
+              "$10,000 a side"
+            ],
+            "rows": [
+              [
+                "Warriors vs. Raptors",
+                "GSW -103, TOR -102",
+                "100.9%",
+                "101.4%",
+                "Not covered"
+              ],
+              [
+                "Knicks vs. Wizards",
+                "NYK -243, WAS +230",
+                "101.1%",
+                "101.1%",
+                "101.1%"
+              ],
+              [
+                "Thunder vs. Hornets",
+                "OKC -169, CHA +161",
+                "101.0%",
+                "101.6%",
+                "101.7%"
+              ],
+              [
+                "Cavaliers vs. Pistons",
+                "CLE -106, DET +100",
+                "101.1%",
+                "101.1%",
+                "101.7%"
+              ],
+              [
+                "Magic vs. Nets",
+                "ORL -140, BKN +136",
+                "100.6%",
+                "100.6%",
+                "Not covered"
+              ],
+              [
+                "Jazz vs. Celtics",
+                "UTA +536, BOS -572",
+                "100.8%",
+                "100.9%",
+                "101.3%"
+              ],
+              [
+                "Bulls vs. Spurs",
+                "CHI +498, SAS -533",
+                "100.9%",
+                "101.4%",
+                "101.8%"
+              ],
+              [
+                "Rockets vs. Grizzlies",
+                "HOU -166, MEM +158",
+                "101.0%",
+                "101.1%",
+                "101.5%"
+              ],
+              [
+                "Clippers vs. Heat",
+                "LAC +395, MIA -406",
+                "100.4%",
+                "100.5%",
+                "101.2%"
+              ],
+              [
+                "Lakers vs. Timberwolves",
+                "LAL +120, MIN -124",
+                "100.6%",
+                "101.1%",
+                "101.9%"
+              ],
+              [
+                "Suns vs. Bucks",
+                "PHX -225, MIL +219",
+                "100.5%",
+                "100.8%",
+                "101.6%"
+              ],
+              [
+                "Kings vs. Pelicans",
+                "SAC +274, NOP -288",
+                "100.9%",
+                "100.9%",
+                "101.5%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 18, 2026 at 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "At the top of the book the two sides added up to between 100.4% and 101.1%, with a median of 100.9%. A flat -110 on both sides at a sportsbook adds up to 104.76%. At $1,000 a side the median was 101.1%. At $10,000 a side it was 101.6% in the ten games where the ten best prices covered the stake. At $25,000 a side it was 101.9% in nine games."
+        },
+        {
+          "p": "The top price is often small. The 24 best prices had a median of $1,853 behind them. Five had less than $100, and the smallest had $26. The largest had $193,305. The ten best prices on a side held a median of $53,457."
+        }
+      ]
+    },
+    {
+      "h2": "The cheapest betting exchange is the best price after fees",
+      "blocks": [
+        {
+          "p": "The cheapest betting exchange is the one that leaves you the best price after its fee, on your market, at your stake. A low commission on a worse price can cost more than a higher commission on a better one."
+        },
+        {
+          "p": "Here is what a commission on net winnings does to an even-money price of +100 (decimal 2.00). The rates are examples, not any company's fee schedule."
+        },
+        {
+          "table": {
+            "head": [
+              "Commission on winnings",
+              "Price you keep",
+              "Implied probability",
+              "Both sides added"
+            ],
+            "rows": [
+              [
+                "0%",
+                "+100 (2.000)",
+                "50.00%",
+                "100.0%"
+              ],
+              [
+                "1%",
+                "-101 (1.990)",
+                "50.25%",
+                "100.5%"
+              ],
+              [
+                "2%",
+                "-102 (1.980)",
+                "50.51%",
+                "101.0%"
+              ],
+              [
+                "3%",
+                "-103 (1.970)",
+                "50.76%",
+                "101.5%"
+              ],
+              [
+                "5%",
+                "-105 (1.950)",
+                "51.28%",
+                "102.6%"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Fees differ by exchange and can change, so read each exchange's own schedule before you compare. TerminalUp shows each price with the venue's fee already in the number, and charges 0.5% commission per trade."
+        }
+      ]
+    },
+    {
+      "h2": "Betting exchange terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Back",
+                "A bet that an outcome happens. You take a price another user is offering."
+              ],
+              [
+                "Lay",
+                "A bet that an outcome does not happen. You offer the price and another user backs it."
+              ],
+              [
+                "Order book",
+                "The list of prices on offer for one outcome, each with the stake available at it."
+              ],
+              [
+                "Top of book",
+                "The best price on offer right now. It can have a few dollars behind it or six figures."
+              ],
+              [
+                "Depth",
+                "How much can be staked at the best price and at the prices just behind it. Also called liquidity."
+              ],
+              [
+                "Commission",
+                "The exchange's fee. It replaces the margin a sportsbook builds into its odds."
+              ],
+              [
+                "Price after fees",
+                "The price you keep once the fee is taken off. The number to compare across exchanges."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "sky",
