@@ -106,6 +106,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Sports trading bot in Python: the structure](/trading-api/sports-trading-bot-python)
 - [Prediction market API: trading sports event contracts from code](/trading-api/prediction-market-api)
 - [Value betting bot: from fair price to filled order](/trading-api/value-betting-bot)
+- [How to read a sports order book: depth, size and price levels](/trading-api/sports-order-book)
+- [Partial fills: what they are and how a bot should handle them](/trading-api/partial-fills)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

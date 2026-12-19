@@ -81,6 +81,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Sports trading bot in Python: the structure](https://terminalup.com/trading-api/sports-trading-bot-python): The five parts of a bot, with venue-neutral code.
 - [Prediction market API: trading sports event contracts from code](https://terminalup.com/trading-api/prediction-market-api): Event contracts, prices as probabilities and the steps from order book to settlement.
 - [Value betting bot: from fair price to filled order](https://terminalup.com/trading-api/value-betting-bot): Fair price, edge, stake, order and fill, with worked numbers.
+- [How to read a sports order book: depth, size and price levels](https://terminalup.com/trading-api/sports-order-book): Levels, depth and the real price for a stake, with worked numbers.
+- [Partial fills: what they are and how a bot should handle them](https://terminalup.com/trading-api/partial-fills): Why orders part fill, what to record and the rules for the unfilled part.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

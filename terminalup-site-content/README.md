@@ -85,6 +85,8 @@ Files:
 | trading-api-sports-trading-bot-python.md | /trading-api/sports-trading-bot-python |
 | trading-api-prediction-market-api.md | /trading-api/prediction-market-api |
 | trading-api-value-betting-bot.md | /trading-api/value-betting-bot |
+| trading-api-sports-order-book.md | /trading-api/sports-order-book |
+| trading-api-partial-fills.md | /trading-api/partial-fills |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
