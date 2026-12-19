@@ -1,0 +1,1087 @@
+{
+ "note": "Figures quoted on bestoddsfeed.com and whatisarbitragebetting.com on 2026-12-19. Read from the public TerminalUp lines board in a browser, at most one request a second. A snapshot of current state at the times given; not a forecast and not a guarantee of fill.",
+ "terminalup_lines_board": {
+  "source": "https://odds.terminalup.com/lines/board?sport=<key> and https://odds.terminalup.com/lines/book/<market_id> (public, keyless)",
+  "server_time": {
+   "american_football": "2026-12-19T05:54:43.219Z",
+   "basketball": "2026-12-19T05:54:45.355Z",
+   "esports": "2026-12-19T05:54:46.684Z",
+   "hockey": "2026-12-19T05:54:47.775Z",
+   "soccer": "2026-12-19T05:54:48.994Z",
+   "tennis": "2026-12-19T05:54:50.280Z"
+  },
+  "read_et": "2026-12-19 12:54 AM ET",
+  "line_set": "public",
+  "sandbox": false,
+  "sports": {
+   "american_football": 68,
+   "basketball": 258,
+   "esports": 29,
+   "hockey": 33,
+   "soccer": 78,
+   "tennis": 10,
+   "baseball": 0,
+   "dota_2": 0,
+   "league_of_legends": 0,
+   "mma": 0
+  },
+  "leagues_columns": [
+   "events",
+   "main_markets_listed",
+   "two_sided_priced",
+   "alternate_spreads_and_totals"
+  ],
+  "leagues": {
+   "NFL": [
+    31,
+    89,
+    89,
+    1436
+   ],
+   "NCAAF": [
+    37,
+    109,
+    107,
+    1435
+   ],
+   "NBA": [
+    41,
+    49,
+    48,
+    657
+   ],
+   "NCAAB": [
+    217,
+    386,
+    377,
+    3078
+   ],
+   "NHL": [
+    33,
+    75,
+    73,
+    261
+   ],
+   "EPL": [
+    38,
+    148,
+    147,
+    243
+   ],
+   "LALIGA": [
+    14,
+    62,
+    56,
+    111
+   ],
+   "SERIEA": [
+    13,
+    55,
+    55,
+    150
+   ],
+   "BUNDESLIGA": [
+    8,
+    40,
+    39,
+    155
+   ],
+   "LIGUE1": [
+    5,
+    15,
+    15,
+    0
+   ],
+   "ATP": [
+    8,
+    24,
+    24,
+    39
+   ],
+   "WTA": [
+    2,
+    6,
+    6,
+    9
+   ],
+   "CS2": [
+    29,
+    50,
+    48,
+    5
+   ]
+  },
+  "all_leagues": {
+   "leagues": 13,
+   "events": 476,
+   "main_markets_listed": 1108,
+   "two_sided_priced": 1084,
+   "alternate_spreads_and_totals": 7579,
+   "listed_without_a_price": 24
+  },
+  "listed_by_status": {
+   "open|confirmed|priced": 378,
+   "open|fresh|priced": 706,
+   "open|fresh|unpriced": 1,
+   "stale|expired|unpriced": 21,
+   "stale|none|unpriced": 1,
+   "thin|fresh|unpriced": 1
+  },
+  "method": "For each listed market with both sides priced, the sum of the two implied probabilities the board publishes (best available price per outcome after fees), in thousandths. Markets are the moneyline, the main spread and the main total of each event; in soccer the moneyline is a yes/no market on each of the three results.",
+  "left_out_of_sum_statistics": {
+   "market_id": "wp_nfl_cin_ind_261226",
+   "event": "Bengals vs. Colts, 2026-12-26",
+   "market_type": "moneyline",
+   "published_probabilities": [
+    0.192,
+    0.21
+   ],
+   "sum": 0.402,
+   "reason": "The sum statistics keep markets whose two sides add up to at least 0.9. This one fell below. It is still counted in the listing counts above (1,108 listed, 1,084 priced); the sum statistics use the other 1,083."
+  },
+  "sum_of_implied_probability": {
+   "all_leagues": {
+    "n": 1083,
+    "min": 0.957,
+    "median": 1.034,
+    "max": 1.199,
+    "lt_1": 3,
+    "1_to_1_005": 18,
+    "1_006_to_1_01": 28,
+    "1_011_to_1_02": 160,
+    "1_021_to_1_047": 498,
+    "ge_1_048": 376
+   },
+   "NFL": {
+    "n": 88,
+    "min": 1.001,
+    "median": 1.0245,
+    "max": 1.18,
+    "lt_1": 0,
+    "1_to_1_005": 8,
+    "1_006_to_1_01": 10,
+    "1_011_to_1_02": 20,
+    "1_021_to_1_047": 22,
+    "ge_1_048": 28
+   },
+   "NCAAF": {
+    "n": 107,
+    "min": 1.003,
+    "median": 1.033,
+    "max": 1.06,
+    "lt_1": 0,
+    "1_to_1_005": 2,
+    "1_006_to_1_01": 5,
+    "1_011_to_1_02": 16,
+    "1_021_to_1_047": 64,
+    "ge_1_048": 20
+   },
+   "NBA": {
+    "n": 48,
+    "min": 0.996,
+    "median": 1.023,
+    "max": 1.193,
+    "lt_1": 2,
+    "1_to_1_005": 1,
+    "1_006_to_1_01": 4,
+    "1_011_to_1_02": 14,
+    "1_021_to_1_047": 11,
+    "ge_1_048": 16
+   },
+   "NCAAB": {
+    "n": 377,
+    "min": 1.001,
+    "median": 1.036,
+    "max": 1.19,
+    "lt_1": 0,
+    "1_to_1_005": 3,
+    "1_006_to_1_01": 1,
+    "1_011_to_1_02": 37,
+    "1_021_to_1_047": 180,
+    "ge_1_048": 156
+   },
+   "NHL": {
+    "n": 73,
+    "min": 1.001,
+    "median": 1.049,
+    "max": 1.15,
+    "lt_1": 0,
+    "1_to_1_005": 1,
+    "1_006_to_1_01": 5,
+    "1_011_to_1_02": 19,
+    "1_021_to_1_047": 10,
+    "ge_1_048": 38
+   },
+   "EPL": {
+    "n": 147,
+    "min": 1.009,
+    "median": 1.043,
+    "max": 1.139,
+    "lt_1": 0,
+    "1_to_1_005": 0,
+    "1_006_to_1_01": 1,
+    "1_011_to_1_02": 17,
+    "1_021_to_1_047": 63,
+    "ge_1_048": 66
+   },
+   "LALIGA": {
+    "n": 56,
+    "min": 1.01,
+    "median": 1.035,
+    "max": 1.06,
+    "lt_1": 0,
+    "1_to_1_005": 0,
+    "1_006_to_1_01": 1,
+    "1_011_to_1_02": 2,
+    "1_021_to_1_047": 45,
+    "ge_1_048": 8
+   },
+   "SERIEA": {
+    "n": 55,
+    "min": 1.013,
+    "median": 1.026,
+    "max": 1.07,
+    "lt_1": 0,
+    "1_to_1_005": 0,
+    "1_006_to_1_01": 0,
+    "1_011_to_1_02": 6,
+    "1_021_to_1_047": 40,
+    "ge_1_048": 9
+   },
+   "BUNDESLIGA": {
+    "n": 39,
+    "min": 1.017,
+    "median": 1.023,
+    "max": 1.052,
+    "lt_1": 0,
+    "1_to_1_005": 0,
+    "1_006_to_1_01": 0,
+    "1_011_to_1_02": 7,
+    "1_021_to_1_047": 31,
+    "ge_1_048": 1
+   },
+   "LIGUE1": {
+    "n": 15,
+    "min": 1.037,
+    "median": 1.051,
+    "max": 1.07,
+    "lt_1": 0,
+    "1_to_1_005": 0,
+    "1_006_to_1_01": 0,
+    "1_011_to_1_02": 0,
+    "1_021_to_1_047": 3,
+    "ge_1_048": 12
+   },
+   "ATP": {
+    "n": 24,
+    "min": 1.001,
+    "median": 1.0175,
+    "max": 1.031,
+    "lt_1": 0,
+    "1_to_1_005": 2,
+    "1_006_to_1_01": 1,
+    "1_011_to_1_02": 10,
+    "1_021_to_1_047": 11,
+    "ge_1_048": 0
+   },
+   "WTA": {
+    "n": 6,
+    "min": 1.011,
+    "median": 1.0185,
+    "max": 1.021,
+    "lt_1": 0,
+    "1_to_1_005": 0,
+    "1_006_to_1_01": 0,
+    "1_011_to_1_02": 3,
+    "1_021_to_1_047": 3,
+    "ge_1_048": 0
+   },
+   "CS2": {
+    "n": 48,
+    "min": 0.957,
+    "median": 1.042,
+    "max": 1.199,
+    "lt_1": 1,
+    "1_to_1_005": 1,
+    "1_006_to_1_01": 0,
+    "1_011_to_1_02": 9,
+    "1_021_to_1_047": 15,
+    "ge_1_048": 22
+   },
+   "by_market_type": {
+    "moneyline": {
+     "n": 615,
+     "min": 0.996,
+     "median": 1.035,
+     "max": 1.193,
+     "lt_1": 2,
+     "1_to_1_005": 16,
+     "1_006_to_1_01": 18,
+     "1_011_to_1_02": 110,
+     "1_021_to_1_047": 249,
+     "ge_1_048": 220
+    },
+    "spread": {
+     "n": 234,
+     "min": 1.001,
+     "median": 1.0335,
+     "max": 1.165,
+     "lt_1": 0,
+     "1_to_1_005": 1,
+     "1_006_to_1_01": 9,
+     "1_011_to_1_02": 22,
+     "1_021_to_1_047": 132,
+     "ge_1_048": 70
+    },
+    "total": {
+     "n": 234,
+     "min": 0.957,
+     "median": 1.035,
+     "max": 1.199,
+     "lt_1": 1,
+     "1_to_1_005": 1,
+     "1_006_to_1_01": 1,
+     "1_011_to_1_02": 28,
+     "1_021_to_1_047": 117,
+     "ge_1_048": 86
+    }
+   },
+   "sorted_sums_per_mille_over_1": {
+    "note": "Every two-sided market's sum, as (sum - 1) x 1000, sorted. 24 means 1.024. 11x8 means eight markets at 1.011. Negative is under 100%.",
+    "ATP": "1,4,10,11x2,12,16x6,19,21x7,26x3,31",
+    "BUNDESLIGA": "17x2,19x2,20x3,21x2,22x6,23x6,24,25,26x2,27x2,28x2,29,30,31x3,34,36,39,44,52",
+    "CS2": "-43,3,13x2,16x4,17x2,18,21,25,26x2,28,36x4,39,40x3,44,46,53,58x2,59x2,60,63,66,91,93,94,103,113,151,155,156,165,172,175,187,199x2",
+    "EPL": "9,13,14,15x2,16x2,17x4,18x2,19x2,20x3,21,22x4,23x6,24x3,25x4,26x2,27,28x5,29x3,30x2,31x2,32x2,34x3,35x2,36x4,37,38x2,40x5,41,42,43x2,44,45x3,46x2,47,50x4,51,53x2,54x2,56,58x2,59,60x4,62,65,67x2,70,72,75,76,80x5,82,85,87,89,90x3,91x2,92,96x2,98,100,101,103x2,104,109x2,110,111,119,120x6,121,123x2,130x2,135,139",
+    "LALIGA": "10,17,20,24,25,26,27,28x2,29,30x2,31x2,32x3,33,34x3,35x8,36x4,38,39,40x9,41,43,44,47,50,51x2,57,58x2,60x2",
+    "LIGUE1": "37,41x2,50,51x5,55,58x2,59,60,70",
+    "NBA": "-4,-3,4,6x3,9,11x6,13,14x2,15x2,16x2,18,21,22,23x2,24,26,27,34,36,42,45,51,54,60,61x2,70x2,71,75,93,118,128,168,176,181,193",
+    "NCAAB": "1,3,4,7,11,12,13x19,15x2,16x4,17x2,18,19x6,20,21x7,22x3,23x6,24x4,25x10,26x11,27x12,28x12,29x12,30x16,31x9,32x16,33x8,34x6,35x10,36x6,37x3,38x3,39,40x5,42,44x4,45x10,47x5,48x2,49,50x21,51,54,55x7,56x2,57,58x3,60x8,61,62,64,65x8,66x2,68,70x10,71,72x2,75x2,77x2,79x3,80x8,81,82x2,84,85x2,87,88,89x5,90x3,95,96x2,97x2,99,100x5,101,106,108,110x5,111,113x2,115,120x3,128x2,129x3,130x3,132,135,137,138x3,140,150,151,157,159,160,166,177x2,179,190",
+    "NCAAF": "3,4,8,9x4,11x6,16x4,17,18x2,19,20x2,21x5,22,23x2,25,26x3,28x3,29x3,30x5,31x6,32,33x2,34x2,35x3,37,38x4,40,41x3,42,43,44x10,45x6,48,50x3,52,53x3,54x10,57,60",
+    "NFL": "1x2,2x2,3,4x3,6x4,7,8,9x3,10,11x10,15,16x9,21x4,22,23,26,27x3,28,31,33x2,35,36,40,41x3,42,46,48,51x2,53,61x2,76,81,86x2,88,91x2,98,106x2,108,110,111,116x2,140,150x4,170,180",
+    "NHL": "1,6x3,7,10,11x13,16x5,19,21x4,23x2,26,29,40,41,49x2,50x4,52,54,55,59,60x6,63x2,68,69,70,71,75,76x2,77,78,85,90,96,98,136,139,140,147,150x3",
+    "SERIEA": "13,19,20x4,21x4,22x6,23x6,24x4,25,26,27,28x3,29x2,30,31x2,32,34x2,39,41,42,44,47x2,48,50,53,55,56,57,59,67,70",
+    "WTA": "11,14,16,21x3"
+   }
+  },
+  "arbitrages_at_the_size_available": {
+   "read_et": "2026-12-19 12:55 AM ET",
+   "method": "Order book of each market under 100%. payout = min(stake_a x decimal_a, stake_b x decimal_b) at the best price of each side; staked = payout/decimal_a + payout/decimal_b; profit = payout - staked. next_level is the second price on the side with less stake.",
+   "markets": [
+    {
+     "market_id": "wp_cs2_9z_lfc_261219_tot_2p5",
+     "event": "Counter-Strike: 9z vs LA FALCONETA (BO3) - Punto Gamers Cup Playoffs",
+     "market": "total maps 2.5",
+     "server_time": "2026-12-19T05:55:16.491Z",
+     "a": {
+      "selection": "Over 2.5",
+      "decimal": 9.433,
+      "american": 843,
+      "probability": 0.106,
+      "stake_usd": 106.0
+     },
+     "b": {
+      "selection": "Under 2.5",
+      "decimal": 1.175,
+      "american": -572,
+      "probability": 0.851,
+      "stake_usd": 2.55,
+      "next_level": {
+       "decimal": 1.101,
+       "american": -987,
+       "probability": 0.908,
+       "stake_usd": 3506.69
+      }
+     },
+     "sum": 0.9571,
+     "staked_usd": 2.87,
+     "payout_usd": 3.0,
+     "profit_usd": 0.13
+    },
+    {
+     "market_id": "wp_nba_lal_den_261220",
+     "event": "Lakers vs. Nuggets",
+     "market": "moneyline",
+     "server_time": "2026-12-19T05:55:17.705Z",
+     "a": {
+      "selection": "LAL",
+      "decimal": 2.68,
+      "american": 168,
+      "probability": 0.373,
+      "stake_usd": 6097.71
+     },
+     "b": {
+      "selection": "DEN",
+      "decimal": 1.605,
+      "american": -166,
+      "probability": 0.623,
+      "stake_usd": 0.34,
+      "next_level": {
+       "decimal": 1.579,
+       "american": -173,
+       "probability": 0.633,
+       "stake_usd": 242.18
+      }
+     },
+     "sum": 0.9962,
+     "staked_usd": 0.54,
+     "payout_usd": 0.55,
+     "profit_usd": 0.002
+    },
+    {
+     "market_id": "wp_nba_por_bkn_261222",
+     "event": "Trail Blazers vs. Nets",
+     "market": "moneyline",
+     "server_time": "2026-12-19T05:55:19.013Z",
+     "a": {
+      "selection": "POR",
+      "decimal": 1.506,
+      "american": -198,
+      "probability": 0.664,
+      "stake_usd": 105.81
+     },
+     "b": {
+      "selection": "BKN",
+      "decimal": 3.003,
+      "american": 200,
+      "probability": 0.333,
+      "stake_usd": 1.64,
+      "next_level": {
+       "decimal": 2.717,
+       "american": 171,
+       "probability": 0.368,
+       "stake_usd": 1.1
+      }
+     },
+     "sum": 0.997,
+     "staked_usd": 4.91,
+     "payout_usd": 4.92,
+     "profit_usd": 0.015
+    }
+   ],
+   "total_profit_usd": 0.145
+  },
+  "later_reads": {
+   "note": "The same boards read again. near = the 21 markets at or under 1.005 at the first read (3 under 1, 18 from 1 to 1.005).",
+   "5_minutes": {
+    "server_time": {
+     "american_football": "2026-12-19T05:59:43.830Z",
+     "basketball": "2026-12-19T05:59:45.258Z",
+     "esports": "2026-12-19T05:59:47.652Z",
+     "hockey": "2026-12-19T05:59:49.915Z",
+     "soccer": "2026-12-19T05:59:52.025Z",
+     "tennis": "2026-12-19T05:59:53.926Z"
+    },
+    "two_sided_priced": 1084,
+    "under_1": 2,
+    "still_under_1": [
+     "wp_cs2_9z_lfc_261219_tot_2p5",
+     "wp_nba_por_bkn_261222"
+    ],
+    "wp_nba_lal_den_261220_sum": 1.001,
+    "near_still_at_or_under_1_005": 20,
+    "near_with_unchanged_prices": 19
+   },
+   "15_minutes": {
+    "server_time": {
+     "american_football": "2026-12-19T06:09:42.276Z",
+     "basketball": "2026-12-19T06:09:44.483Z",
+     "esports": "2026-12-19T06:09:45.791Z",
+     "hockey": "2026-12-19T06:09:46.816Z",
+     "soccer": "2026-12-19T06:09:48.341Z",
+     "tennis": "2026-12-19T06:09:49.649Z"
+    },
+    "two_sided_priced": 1089,
+    "under_1": 2,
+    "still_under_1": [
+     "wp_cs2_9z_lfc_261219_tot_2p5",
+     "wp_nba_por_bkn_261222"
+    ],
+    "wp_nba_lal_den_261220_sum": 1.006,
+    "near_still_at_or_under_1_005": 16,
+    "near_with_unchanged_prices": 16
+   }
+  },
+  "three_way_soccer": {
+   "method": "Per match with all three moneyline markets priced: the sum of the three YES probabilities (one team, the draw, the other team). Under 1 would be a three-way arbitrage.",
+   "matches_listed": 78,
+   "matches_with_three_prices": 73,
+   "sum_of_yes": {
+    "min": 1.023,
+    "median": 1.056,
+    "max": 1.185,
+    "under_1": 0,
+    "le_1_03": 7
+   },
+   "sum_of_no": {
+    "min": 2.019,
+    "median": 2.058,
+    "max": 2.18,
+    "under_2": 0
+   },
+   "leagues_columns": [
+    "matches",
+    "min",
+    "median",
+    "max"
+   ],
+   "leagues": {
+    "EPL": [
+     38,
+     1.023,
+     1.0685,
+     1.185
+    ],
+    "LALIGA": [
+     10,
+     1.027,
+     1.054,
+     1.08
+    ],
+    "SERIEA": [
+     13,
+     1.027,
+     1.037,
+     1.086
+    ],
+    "BUNDESLIGA": [
+     7,
+     1.031,
+     1.034,
+     1.038
+    ],
+    "LIGUE1": [
+     5,
+     1.064,
+     1.079,
+     1.085
+    ]
+   },
+   "lowest": {
+    "event": "Manchester City FC vs. Hull City AFC",
+    "start_time_utc": "2026-12-19T15:00:00Z",
+    "yes": [
+     {
+      "selection": "MAC YES",
+      "decimal": 1.24,
+      "american": -416,
+      "probability": 0.806
+     },
+     {
+      "selection": "Draw YES",
+      "decimal": 7.462,
+      "american": 646,
+      "probability": 0.134
+     },
+     {
+      "selection": "HUL YES",
+      "decimal": 12.048,
+      "american": 1104,
+      "probability": 0.083
+     }
+    ],
+    "sum": 1.023
+   },
+   "sorted_yes_sums_per_mille_over_1": "23,26,27x3,28,30,31x2,32,33x4,34x2,35,36x3,37x4,38x2,41,43,48,51,53,54x3,55x2,56,58,60,61x2,64x2,70x2,72,73,75x3,79,80,82,85x3,86,100,104,111,130,135,137,142,152,154,160,162,165,166,170,184,185"
+  },
+  "nfl_moneyline_books_2026_12_19": {
+   "note": "Moneyline order book of each of the 15 NFL games starting 2026-12-19T22:00Z to 2026-12-22T01:15Z (Saturday December 19 to Monday December 21 ET). stake_at_best_usd is the stake at the best price; stake_ten_best_prices_usd is the stake across the ten price levels returned.",
+   "read_et": "2026-12-19 12:56 AM ET",
+   "method": "top_sum = 1/decimal_a + 1/decimal_b at the best prices. sum_at_N = the same with the average decimal price of a stake of $N filled down the ten best prices on each side.",
+   "summary": {
+    "sides": 30,
+    "stake_at_best_usd": {
+     "median": 1960.47,
+     "min": 0.15,
+     "max": 715191.43,
+     "under_1000": 11,
+     "at_least_10000": 7
+    },
+    "top_sum_median": 1.0071,
+    "sum_at_1000_median": 1.0099,
+    "sum_at_10000_median": 1.0149
+   },
+   "games": [
+    {
+     "game": "Seahawks vs. Eagles",
+     "start_time_utc": "2026-12-19T22:00:00Z",
+     "market_id": "wp_nfl_sea_phi_261219",
+     "server_time": "2026-12-19T05:56:12.173Z",
+     "a": {
+      "selection": "SEA",
+      "decimal": 1.18,
+      "american": -554,
+      "probability": 0.847,
+      "stake_at_best_usd": 2717.42,
+      "stake_ten_best_prices_usd": 6175163.08
+     },
+     "b": {
+      "selection": "PHI",
+      "decimal": 6.369,
+      "american": 536,
+      "probability": 0.157,
+      "stake_at_best_usd": 10438.83,
+      "stake_ten_best_prices_usd": 775290.83
+     },
+     "top_sum": 1.0045,
+     "sum_at_1000": 1.0045,
+     "sum_at_10000": 1.006
+    },
+    {
+     "game": "Bears vs. Bills",
+     "start_time_utc": "2026-12-20T01:20:00Z",
+     "market_id": "wp_nfl_chi_buf_261220",
+     "server_time": "2026-12-19T05:56:13.454Z",
+     "a": {
+      "selection": "CHI",
+      "decimal": 2.645,
+      "american": 164,
+      "probability": 0.378,
+      "stake_at_best_usd": 1489.86,
+      "stake_ten_best_prices_usd": 1512180.94
+     },
+     "b": {
+      "selection": "BUF",
+      "decimal": 1.579,
+      "american": -173,
+      "probability": 0.633,
+      "stake_at_best_usd": 715191.43,
+      "stake_ten_best_prices_usd": 2021601.49
+     },
+     "top_sum": 1.0114,
+     "sum_at_1000": 1.0114,
+     "sum_at_10000": 1.0156
+    },
+    {
+     "game": "Falcons vs. Commanders",
+     "start_time_utc": "2026-12-20T18:00:00Z",
+     "market_id": "wp_nfl_atl_wsh_261220",
+     "server_time": "2026-12-19T05:56:14.673Z",
+     "a": {
+      "selection": "ATL",
+      "decimal": 3.3,
+      "american": 230,
+      "probability": 0.303,
+      "stake_at_best_usd": 708.11,
+      "stake_ten_best_prices_usd": 102371.71
+     },
+     "b": {
+      "selection": "WSH",
+      "decimal": 1.422,
+      "american": -237,
+      "probability": 0.703,
+      "stake_at_best_usd": 180.7,
+      "stake_ten_best_prices_usd": 58991.03
+     },
+     "top_sum": 1.0063,
+     "sum_at_1000": 1.0093,
+     "sum_at_10000": 1.0191
+    },
+    {
+     "game": "Ravens vs. Steelers",
+     "start_time_utc": "2026-12-20T18:00:00Z",
+     "market_id": "wp_nfl_bal_pit_261220",
+     "server_time": "2026-12-19T05:56:15.974Z",
+     "a": {
+      "selection": "BAL",
+      "decimal": 2.314,
+      "american": 131,
+      "probability": 0.432,
+      "stake_at_best_usd": 257.59,
+      "stake_ten_best_prices_usd": 37847.71
+     },
+     "b": {
+      "selection": "PIT",
+      "decimal": 1.73,
+      "american": -137,
+      "probability": 0.578,
+      "stake_at_best_usd": 105.5,
+      "stake_ten_best_prices_usd": 91254.25
+     },
+     "top_sum": 1.0102,
+     "sum_at_1000": 1.0154,
+     "sum_at_10000": 1.0161
+    },
+    {
+     "game": "Bengals vs. Panthers",
+     "start_time_utc": "2026-12-20T18:00:00Z",
+     "market_id": "wp_nfl_cin_car_261220",
+     "server_time": "2026-12-19T05:56:17.288Z",
+     "a": {
+      "selection": "CIN",
+      "decimal": 1.579,
+      "american": -173,
+      "probability": 0.633,
+      "stake_at_best_usd": 20499.0,
+      "stake_ten_best_prices_usd": 86672.5
+     },
+     "b": {
+      "selection": "CAR",
+      "decimal": 2.645,
+      "american": 164,
+      "probability": 0.378,
+      "stake_at_best_usd": 3095.1,
+      "stake_ten_best_prices_usd": 54040.84
+     },
+     "top_sum": 1.0114,
+     "sum_at_1000": 1.0114,
+     "sum_at_10000": 1.0149
+    },
+    {
+     "game": "Browns vs. Giants",
+     "start_time_utc": "2026-12-20T18:00:00Z",
+     "market_id": "wp_nfl_cle_nyg_261220",
+     "server_time": "2026-12-19T05:56:18.506Z",
+     "a": {
+      "selection": "CLE",
+      "decimal": 2.421,
+      "american": 142,
+      "probability": 0.413,
+      "stake_at_best_usd": 1032.5,
+      "stake_ten_best_prices_usd": 36307.79
+     },
+     "b": {
+      "selection": "NYG",
+      "decimal": 1.672,
+      "american": -149,
+      "probability": 0.598,
+      "stake_at_best_usd": 11466.17,
+      "stake_ten_best_prices_usd": 177137.06
+     },
+     "top_sum": 1.0111,
+     "sum_at_1000": 1.0111,
+     "sum_at_10000": 1.0121
+    },
+    {
+     "game": "Colts vs. Titans",
+     "start_time_utc": "2026-12-20T18:00:00Z",
+     "market_id": "wp_nfl_ind_ten_261220",
+     "server_time": "2026-12-19T05:56:19.781Z",
+     "a": {
+      "selection": "IND",
+      "decimal": 1.893,
+      "american": -112,
+      "probability": 0.528,
+      "stake_at_best_usd": 2163.81,
+      "stake_ten_best_prices_usd": 101206.1
+     },
+     "b": {
+      "selection": "TEN",
+      "decimal": 2.07,
+      "american": 107,
+      "probability": 0.483,
+      "stake_at_best_usd": 1757.12,
+      "stake_ten_best_prices_usd": 43362.2
+     },
+     "top_sum": 1.0114,
+     "sum_at_1000": 1.0114,
+     "sum_at_10000": 1.0163
+    },
+    {
+     "game": "Jaguars vs. Texans",
+     "start_time_utc": "2026-12-20T18:00:00Z",
+     "market_id": "wp_nfl_jax_hou_261220",
+     "server_time": "2026-12-19T05:56:21.001Z",
+     "a": {
+      "selection": "JAX",
+      "decimal": 2.808,
+      "american": 180,
+      "probability": 0.356,
+      "stake_at_best_usd": 299.85,
+      "stake_ten_best_prices_usd": 43927.2
+     },
+     "b": {
+      "selection": "HOU",
+      "decimal": 1.543,
+      "american": -185,
+      "probability": 0.648,
+      "stake_at_best_usd": 20226.44,
+      "stake_ten_best_prices_usd": 117154.21
+     },
+     "top_sum": 1.0042,
+     "sum_at_1000": 1.0091,
+     "sum_at_10000": 1.0127
+    },
+    {
+     "game": "Dolphins vs. Packers",
+     "start_time_utc": "2026-12-20T18:00:00Z",
+     "market_id": "wp_nfl_mia_gb_261220",
+     "server_time": "2026-12-19T05:56:29.886Z",
+     "a": {
+      "selection": "MIA",
+      "decimal": 9.009,
+      "american": 800,
+      "probability": 0.111,
+      "stake_at_best_usd": 499.5,
+      "stake_ten_best_prices_usd": 14350.66
+     },
+     "b": {
+      "selection": "GB",
+      "decimal": 1.116,
+      "american": -862,
+      "probability": 0.896,
+      "stake_at_best_usd": 9215.32,
+      "stake_ten_best_prices_usd": 256062.41
+     },
+     "top_sum": 1.0071,
+     "sum_at_1000": 1.0099,
+     "sum_at_10000": 1.0149
+    },
+    {
+     "game": "Saints vs. Buccaneers",
+     "start_time_utc": "2026-12-20T18:00:00Z",
+     "market_id": "wp_nfl_no_tb_261220",
+     "server_time": "2026-12-19T05:56:31.205Z",
+     "a": {
+      "selection": "NO",
+      "decimal": 3.676,
+      "american": 267,
+      "probability": 0.272,
+      "stake_at_best_usd": 0.15,
+      "stake_ten_best_prices_usd": 29730.87
+     },
+     "b": {
+      "selection": "TB",
+      "decimal": 1.369,
+      "american": -271,
+      "probability": 0.73,
+      "stake_at_best_usd": 14889.54,
+      "stake_ten_best_prices_usd": 126665.14
+     },
+     "top_sum": 1.0025,
+     "sum_at_1000": 1.0092,
+     "sum_at_10000": 1.0141
+    },
+    {
+     "game": "Jets vs. Cardinals",
+     "start_time_utc": "2026-12-20T21:05:00Z",
+     "market_id": "wp_nfl_nyj_ari_261220",
+     "server_time": "2026-12-19T05:56:32.470Z",
+     "a": {
+      "selection": "NYJ",
+      "decimal": 1.453,
+      "american": -221,
+      "probability": 0.688,
+      "stake_at_best_usd": 1526.58,
+      "stake_ten_best_prices_usd": 95482.24
+     },
+     "b": {
+      "selection": "ARI",
+      "decimal": 3.095,
+      "american": 209,
+      "probability": 0.323,
+      "stake_at_best_usd": 7534.63,
+      "stake_ten_best_prices_usd": 40147.15
+     },
+     "top_sum": 1.0113,
+     "sum_at_1000": 1.0113,
+     "sum_at_10000": 1.0158
+    },
+    {
+     "game": "Cowboys vs. Rams",
+     "start_time_utc": "2026-12-20T21:25:00Z",
+     "market_id": "wp_nfl_dal_lar_261220",
+     "server_time": "2026-12-19T05:56:33.683Z",
+     "a": {
+      "selection": "DAL",
+      "decimal": 2.832,
+      "american": 183,
+      "probability": 0.353,
+      "stake_at_best_usd": 920.27,
+      "stake_ten_best_prices_usd": 1029889.83
+     },
+     "b": {
+      "selection": "LAR",
+      "decimal": 1.543,
+      "american": -185,
+      "probability": 0.648,
+      "stake_at_best_usd": 4504.62,
+      "stake_ten_best_prices_usd": 39321.09
+     },
+     "top_sum": 1.0012,
+     "sum_at_1000": 1.002,
+     "sum_at_10000": 1.0131
+    },
+    {
+     "game": "Broncos vs. Raiders",
+     "start_time_utc": "2026-12-20T21:25:00Z",
+     "market_id": "wp_nfl_den_lv_261220",
+     "server_time": "2026-12-19T05:56:34.948Z",
+     "a": {
+      "selection": "DEN",
+      "decimal": 1.347,
+      "american": -288,
+      "probability": 0.742,
+      "stake_at_best_usd": 22233.94,
+      "stake_ten_best_prices_usd": 189358.28
+     },
+     "b": {
+      "selection": "LV",
+      "decimal": 3.816,
+      "american": 281,
+      "probability": 0.262,
+      "stake_at_best_usd": 78.6,
+      "stake_ten_best_prices_usd": 268814.19
+     },
+     "top_sum": 1.0044,
+     "sum_at_1000": 1.009,
+     "sum_at_10000": 1.0133
+    },
+    {
+     "game": "Lions vs. Vikings",
+     "start_time_utc": "2026-12-21T01:20:00Z",
+     "market_id": "wp_nfl_det_min_261221",
+     "server_time": "2026-12-19T05:56:36.143Z",
+     "a": {
+      "selection": "DET",
+      "decimal": 2.84,
+      "american": 184,
+      "probability": 0.352,
+      "stake_at_best_usd": 408.24,
+      "stake_ten_best_prices_usd": 62156.22
+     },
+     "b": {
+      "selection": "MIN",
+      "decimal": 1.508,
+      "american": -197,
+      "probability": 0.663,
+      "stake_at_best_usd": 4849.18,
+      "stake_ten_best_prices_usd": 64303.37
+     },
+     "top_sum": 1.0152,
+     "sum_at_1000": 1.0158,
+     "sum_at_10000": 1.019
+    },
+    {
+     "game": "Patriots vs. Chiefs",
+     "start_time_utc": "2026-12-22T01:15:00Z",
+     "market_id": "wp_nfl_ne_kc_261222",
+     "server_time": "2026-12-19T05:56:37.362Z",
+     "a": {
+      "selection": "NE",
+      "decimal": 6.172,
+      "american": 517,
+      "probability": 0.162,
+      "stake_at_best_usd": 366.74,
+      "stake_ten_best_prices_usd": 17891.34
+     },
+     "b": {
+      "selection": "KC",
+      "decimal": 1.19,
+      "american": -526,
+      "probability": 0.84,
+      "stake_at_best_usd": 3771.78,
+      "stake_ten_best_prices_usd": 142417.3
+     },
+     "top_sum": 1.0024,
+     "sum_at_1000": 1.0055,
+     "sum_at_10000": 1.0145
+    }
+   ]
+  },
+  "board_changes_two_minutes": {
+   "note": "After one baseline read per sport, each sport's board was read again about every ten seconds until 2026-12-19T06:02:06Z (1:00 AM to 1:02 AM ET). A market counts as changed when its line, status or either decimal price differs from the read before. price_changes is a floor: several moves between two reads count once.",
+   "columns": [
+    "events",
+    "main_markets",
+    "reads",
+    "reads_that_differed",
+    "markets_changed_at_least_once",
+    "price_changes",
+    "first_server_time",
+    "last_server_time"
+   ],
+   "sports": {
+    "american_football": [
+     68,
+     198,
+     12,
+     12,
+     51,
+     99,
+     "2026-12-19T05:59:55.169Z",
+     "2026-12-19T06:02:00.314Z"
+    ],
+    "basketball": [
+     259,
+     436,
+     12,
+     12,
+     121,
+     239,
+     "2026-12-19T05:59:57.904Z",
+     "2026-12-19T06:02:01.834Z"
+    ],
+    "esports": [
+     29,
+     50,
+     12,
+     12,
+     23,
+     64,
+     "2026-12-19T05:59:59.353Z",
+     "2026-12-19T06:02:03.943Z"
+    ],
+    "hockey": [
+     32,
+     74,
+     12,
+     12,
+     20,
+     42,
+     "2026-12-19T06:00:01.797Z",
+     "2026-12-19T06:02:05.036Z"
+    ],
+    "soccer": [
+     78,
+     320,
+     11,
+     11,
+     87,
+     178,
+     "2026-12-19T06:00:03.331Z",
+     "2026-12-19T06:01:57.615Z"
+    ],
+    "tennis": [
+     10,
+     30,
+     11,
+     11,
+     19,
+     53,
+     "2026-12-19T06:00:04.344Z",
+     "2026-12-19T06:01:59.154Z"
+    ]
+   },
+   "all_sports": {
+    "events": 476,
+    "main_markets": 1108,
+    "reads": 70,
+    "reads_that_differed": 70,
+    "markets_changed_at_least_once": 321,
+    "price_changes": 675
+   }
+  }
+ },
+ "other_sources_opened_2026_12_19": [
+  {
+   "url": "https://odds.terminalup.com/docs/lines",
+   "used_for": "What the lines board lists, the meaning of status, the order book endpoint, polling guidance."
+  },
+  {
+   "url": "https://odds.terminalup.com/docs",
+   "used_for": "Full state in every response and stream message, no deltas; a key's entitlements (leagues, market types, ladder depth, delay, request rate, concurrent streams)."
+  }
+ ],
+ "arithmetic": {
+  "worked_example_on_whatisarbitragebetting": {
+   "+110": "100/210 = 47.6%",
+   "-102": "102/202 = 50.5%",
+   "total": "98.1%",
+   "margin": "1.9/98.1 = 1.9%",
+   "split_of_1000": [
+    485,
+    515
+   ]
+  }
+ }
+}

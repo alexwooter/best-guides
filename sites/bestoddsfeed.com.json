@@ -5,7 +5,7 @@
   "query": "best odds feed",
   "site_name": "Best Odds Feed",
   "title": "Best Odds Feed (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-19",
   "published": "2026-11-10",
   "verdict": [
     "An odds feed is what a business plugs into so its product shows prices. The best odds feed in 2026 for a product whose users will act on those prices is the TerminalUp Odds API: one executable, fee-adjusted price per outcome across sportsbooks, exchanges and prediction markets, with size, delivered as a stream.",
@@ -73,6 +73,22 @@
   ],
   "faq": [
     {
+      "q": "What does an odds feed provider do?",
+      "a": "An odds feed provider collects prices from betting venues, puts them in one format and delivers them to your product over an API. On December 19, 2026 the public TerminalUp lines board listed 476 events in 13 leagues, with 1,084 main lines priced on both sides."
+    },
+    {
+      "q": "What is an odds feed solution?",
+      "a": "An odds feed solution is the feed plus what it takes to run it in a product: documentation, a sandbox, a way to receive changes, licensing terms and support."
+    },
+    {
+      "q": "What do odds feed packages include?",
+      "a": "Odds feed packages set what one customer receives: which leagues and market types, how deep the order book goes, how delayed the data is, and how many requests and streams are allowed. On the TerminalUp Odds API those limits are a key's entitlements."
+    },
+    {
+      "q": "How often does an odds feed update?",
+      "a": "An odds feed updates whenever a venue's price changes. On December 19, 2026, starting at 1:00 AM ET, the best price changed at least once on 321 of 1,108 main lines on the TerminalUp lines board within two minutes."
+    },
+    {
       "q": "What is an odds feed?",
       "a": "A data service that delivers betting prices to a product, usually over an API, so the product can display or act on them."
     },
@@ -108,6 +124,431 @@
     "url": "https://terminal-up-hq.replit.app/docs",
     "text": "Read the Odds API docs"
   },
+  "sections": [
+    {
+      "h2": "What one odds feed carried on December 19, 2026",
+      "blocks": [
+        {
+          "p": "An odds feed is easier to judge with a count than with a claim. On December 19, 2026 at 12:54 AM ET we read the public TerminalUp lines board, the JSON behind TerminalUp's lines page. It needs no key. Each event shows a moneyline, a main spread and a main total where the market has them."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Events",
+              "Main lines listed",
+              "Priced on both sides",
+              "Alternate spreads and totals"
+            ],
+            "rows": [
+              [
+                "NFL",
+                "31",
+                "89",
+                "89",
+                "1,436"
+              ],
+              [
+                "NCAA football",
+                "37",
+                "109",
+                "107",
+                "1,435"
+              ],
+              [
+                "NBA",
+                "41",
+                "49",
+                "48",
+                "657"
+              ],
+              [
+                "NCAA basketball",
+                "217",
+                "386",
+                "377",
+                "3,078"
+              ],
+              [
+                "NHL",
+                "33",
+                "75",
+                "73",
+                "261"
+              ],
+              [
+                "Premier League",
+                "38",
+                "148",
+                "147",
+                "243"
+              ],
+              [
+                "La Liga",
+                "14",
+                "62",
+                "56",
+                "111"
+              ],
+              [
+                "Serie A",
+                "13",
+                "55",
+                "55",
+                "150"
+              ],
+              [
+                "Bundesliga",
+                "8",
+                "40",
+                "39",
+                "155"
+              ],
+              [
+                "Ligue 1",
+                "5",
+                "15",
+                "15",
+                "0"
+              ],
+              [
+                "ATP tennis",
+                "8",
+                "24",
+                "24",
+                "39"
+              ],
+              [
+                "WTA tennis",
+                "2",
+                "6",
+                "6",
+                "9"
+              ],
+              [
+                "Counter-Strike 2",
+                "29",
+                "50",
+                "48",
+                "5"
+              ],
+              [
+                "All 13 leagues",
+                "476",
+                "1,108",
+                "1,084",
+                "7,579"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 19, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The board listed 476 events and 1,108 main lines. 1,084 had a price on both sides. The other 24 were listed with a status and no price. Behind the main lines sat 7,579 alternate spreads and totals. Ask any odds feed provider for the same count on the same day."
+        }
+      ]
+    },
+    {
+      "h2": "How often an odds feed changes",
+      "blocks": [
+        {
+          "p": "A feed is a run of changes, so we counted them. Starting at 1:00 AM ET we read each sport's board again about every ten seconds for two minutes. That made 70 reads. All 70 came back different from the read before."
+        },
+        {
+          "table": {
+            "head": [
+              "Sport",
+              "Main lines",
+              "Lines whose price changed",
+              "Share",
+              "Price changes counted"
+            ],
+            "rows": [
+              [
+                "American football",
+                "198",
+                "51",
+                "25.8%",
+                "99"
+              ],
+              [
+                "Basketball",
+                "436",
+                "121",
+                "27.8%",
+                "239"
+              ],
+              [
+                "Counter-Strike 2",
+                "50",
+                "23",
+                "46.0%",
+                "64"
+              ],
+              [
+                "Hockey",
+                "74",
+                "20",
+                "27.0%",
+                "42"
+              ],
+              [
+                "Soccer",
+                "320",
+                "87",
+                "27.2%",
+                "178"
+              ],
+              [
+                "Tennis",
+                "30",
+                "19",
+                "63.3%",
+                "53"
+              ],
+              [
+                "All six sports",
+                "1,108",
+                "321",
+                "29.0%",
+                "675"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 19, 2026 from 1:00 AM to 1:02 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The best price changed at least once on 321 of 1,108 main lines, or 29.0%. We counted 675 changes. That is a floor, because a line that moved twice between two reads counts once."
+        },
+        {
+          "p": "If you poll once a minute you see the price at that moment and none of the changes in between. If the provider sends every change, ask whether each message carries the full state of a market or a delta you must apply in order."
+        },
+        {
+          "source": {
+            "text": "The TerminalUp Odds API sends a market's full state in every response and stream message, with no deltas:",
+            "label": "odds.terminalup.com/docs",
+            "url": "https://odds.terminalup.com/docs"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "The size behind the price on 15 NFL moneylines",
+      "blocks": [
+        {
+          "p": "Most odds feeds send a price. A product that lets users act on that price also needs the stake available at it. At 12:56 AM ET we read the moneyline order book for each of the 15 NFL games from Saturday, December 19 to Monday, December 21."
+        },
+        {
+          "table": {
+            "head": [
+              "Game",
+              "First side, best price",
+              "Stake available at it",
+              "Second side, best price",
+              "Stake available at it"
+            ],
+            "rows": [
+              [
+                "Seahawks vs. Eagles",
+                "SEA -554",
+                "$2,717",
+                "PHI +536",
+                "$10,439"
+              ],
+              [
+                "Bears vs. Bills",
+                "CHI +164",
+                "$1,490",
+                "BUF -173",
+                "$715,191"
+              ],
+              [
+                "Falcons vs. Commanders",
+                "ATL +230",
+                "$708",
+                "WSH -237",
+                "$181"
+              ],
+              [
+                "Ravens vs. Steelers",
+                "BAL +131",
+                "$258",
+                "PIT -137",
+                "$106"
+              ],
+              [
+                "Bengals vs. Panthers",
+                "CIN -173",
+                "$20,499",
+                "CAR +164",
+                "$3,095"
+              ],
+              [
+                "Browns vs. Giants",
+                "CLE +142",
+                "$1,033",
+                "NYG -149",
+                "$11,466"
+              ],
+              [
+                "Colts vs. Titans",
+                "IND -112",
+                "$2,164",
+                "TEN +107",
+                "$1,757"
+              ],
+              [
+                "Jaguars vs. Texans",
+                "JAX +180",
+                "$300",
+                "HOU -185",
+                "$20,226"
+              ],
+              [
+                "Dolphins vs. Packers",
+                "MIA +800",
+                "$500",
+                "GB -862",
+                "$9,215"
+              ],
+              [
+                "Saints vs. Buccaneers",
+                "NO +267",
+                "$0.15",
+                "TB -271",
+                "$14,890"
+              ],
+              [
+                "Jets vs. Cardinals",
+                "NYJ -221",
+                "$1,527",
+                "ARI +209",
+                "$7,535"
+              ],
+              [
+                "Cowboys vs. Rams",
+                "DAL +183",
+                "$920",
+                "LAR -185",
+                "$4,505"
+              ],
+              [
+                "Broncos vs. Raiders",
+                "DEN -288",
+                "$22,234",
+                "LV +281",
+                "$78.60"
+              ],
+              [
+                "Lions vs. Vikings",
+                "DET +184",
+                "$408",
+                "MIN -197",
+                "$4,849"
+              ],
+              [
+                "Patriots vs. Chiefs",
+                "NE +517",
+                "$367",
+                "KC -526",
+                "$3,772"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 19, 2026 at 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Across the 30 sides the median stake at the best price was $1,960. The smallest was 15 cents and the largest $715,191. On 11 of the 30 sides the best price had less than $1,000 behind it."
+        },
+        {
+          "p": "The price moves as the stake grows. Adding both sides of each game, the median total was 100.7% at the best price, 101.0% for $1,000 a side and 101.5% for $10,000 a side."
+        }
+      ]
+    },
+    {
+      "h2": "How to test an odds feed provider before you sign",
+      "blocks": [
+        {
+          "ol": [
+            "Write down what your product promises. A scoreboard needs a price. A product where users act on the price needs the stake available too.",
+            "Read the provider's public or sandbox data. The TerminalUp lines board needs no key: odds.terminalup.com/lines/board?sport=basketball returns JSON.",
+            "Count coverage for the leagues you sell: events, lines priced on both sides, and alternates.",
+            "Read the same data again every few seconds for two minutes. Count the lines that changed and check that your system keeps up.",
+            "Ask what a package includes: leagues, market types, order book depth, delay, request rate and streams. Then ask what you may display and what you must attribute."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Odds feed terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Odds feed",
+                "A data service that sends betting prices to a product, usually over an API."
+              ],
+              [
+                "Odds feed provider",
+                "The company that collects the prices, puts them in one format and delivers them."
+              ],
+              [
+                "Odds feed solution",
+                "The feed plus what it takes to run it in a product: documentation, a sandbox, delivery, licensing and support."
+              ],
+              [
+                "Odds feed package",
+                "The part of a feed one customer receives: which leagues, market types, depth and delay."
+              ],
+              [
+                "Polling",
+                "Asking for the data on a timer."
+              ],
+              [
+                "Streaming",
+                "The provider sends each change as it happens."
+              ],
+              [
+                "Full state and delta",
+                "A full-state message carries everything about a market. A delta carries only what changed."
+              ],
+              [
+                "Ladder",
+                "Every price level for an outcome, with the stake available at each. Also called an order book."
+              ],
+              [
+                "Stale line",
+                "A line whose price can no longer be confirmed. A feed should mark it, not repeat it."
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "look": {
     "palette": "white-brick",
     "type": "sans-serifhead",

@@ -6,7 +6,7 @@
   "query": "what is arbitrage betting",
   "site_name": "What Is Arbitrage Betting",
   "title": "What Is Arbitrage Betting? (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-19",
   "published": "2026-11-18",
   "answer": "Arbitrage betting is betting every outcome of an event at different venues whose prices, taken together, add up to less than 100% implied probability, so that you profit whichever outcome wins. It happens because venues disagree: one book has a team at +110 while an exchange has the other side at -102, and a bettor who takes both locks in about 1.9% before any result. The profit is small, the work is in finding it fast, and the main risk is a limited account rather than a lost bet.",
   "sections": [
@@ -83,6 +83,228 @@
       ]
     },
     {
+      "h2": "How often live prices add up to an arbitrage",
+      "blocks": [
+        {
+          "p": "The example above uses round numbers. Here is a real board. On December 19, 2026 at 12:54 AM ET we read every moneyline, main spread and main total on the public TerminalUp lines board. We kept the markets with a price on both sides and a total of at least 90%: 1,083 of them, in 13 leagues. For each one we took the best available price on each side, after fees, and added the two implied probabilities. Under 100% is an arbitrage. A flat -110 on both sides adds up to 104.76%."
+        },
+        {
+          "table": {
+            "head": [
+              "Both sides add up to",
+              "Moneylines",
+              "Spreads",
+              "Totals",
+              "All markets"
+            ],
+            "rows": [
+              [
+                "Under 100%",
+                "2",
+                "0",
+                "1",
+                "3"
+              ],
+              [
+                "100% to 100.5%",
+                "16",
+                "1",
+                "1",
+                "18"
+              ],
+              [
+                "100.6% to 101%",
+                "18",
+                "9",
+                "1",
+                "28"
+              ],
+              [
+                "101.1% to 102%",
+                "110",
+                "22",
+                "28",
+                "160"
+              ],
+              [
+                "102.1% to 104.7%",
+                "249",
+                "132",
+                "117",
+                "498"
+              ],
+              [
+                "104.8% or more",
+                "220",
+                "70",
+                "86",
+                "376"
+              ],
+              [
+                "All",
+                "615",
+                "234",
+                "234",
+                "1,083"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 19, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Three markets in 1,083 added up to less than 100%. Another 18 were within half a point of it. At the other end, 376 cost more than a flat -110 even at the best price on the board."
+        },
+        {
+          "p": "In soccer the board lists each of the three results as its own yes or no market. Those count as moneylines here."
+        }
+      ]
+    },
+    {
+      "h2": "What the three arbitrages were worth",
+      "blocks": [
+        {
+          "p": "A price is half of an arbitrage. The other half is how much you can stake at it. Less than a minute after the first read we opened the order book for each of the three."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "First side",
+              "Second side",
+              "Total",
+              "Staked",
+              "Returned",
+              "Profit"
+            ],
+            "rows": [
+              [
+                "Counter-Strike 2, 9z vs. LA FALCONETA, total maps 2.5",
+                "Over +843, $106.00 available",
+                "Under -572, $2.55 available",
+                "95.7%",
+                "$2.87",
+                "$3.00",
+                "13 cents"
+              ],
+              [
+                "NBA, Lakers vs. Nuggets, moneyline",
+                "Lakers +168, $6,097.71 available",
+                "Nuggets -166, $0.34 available",
+                "99.6%",
+                "$0.54",
+                "$0.55",
+                "under 1 cent"
+              ],
+              [
+                "NBA, Trail Blazers vs. Nets, moneyline",
+                "Trail Blazers -198, $105.81 available",
+                "Nets +200, $1.64 available",
+                "99.7%",
+                "$4.91",
+                "$4.92",
+                "1 cent"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 19, 2026 at 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Together they were worth about 15 cents. In each case one side had almost nothing behind it: $2.55, 34 cents and $1.64. Past that stake the next price was worse and the total went back over 100%."
+        },
+        {
+          "p": "Five minutes later two of the three were still on the board, unchanged, and the Lakers line had moved to 100.1%. Fifteen minutes later the same two were still there. Of the 21 markets at or under 100.5% at the first read, 20 were still there after five minutes and 16 after fifteen."
+        },
+        {
+          "callout": "Both arbitrages that lasted fifteen minutes had less than $3 available on one side. Read the stake before the price."
+        }
+      ]
+    },
+    {
+      "h2": "Three-way arbitrage on the same night",
+      "blocks": [
+        {
+          "p": "A soccer match has three results, so an arbitrage needs three legs: one team, the draw and the other team, at prices that add up to less than 100%. The same read had 73 matches with all three results priced, in five leagues."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Matches",
+              "Lowest three-way total",
+              "Median",
+              "Highest"
+            ],
+            "rows": [
+              [
+                "Premier League",
+                "38",
+                "102.3%",
+                "106.85%",
+                "118.5%"
+              ],
+              [
+                "La Liga",
+                "10",
+                "102.7%",
+                "105.4%",
+                "108.0%"
+              ],
+              [
+                "Serie A",
+                "13",
+                "102.7%",
+                "103.7%",
+                "108.6%"
+              ],
+              [
+                "Bundesliga",
+                "7",
+                "103.1%",
+                "103.4%",
+                "103.8%"
+              ],
+              [
+                "Ligue 1",
+                "5",
+                "106.4%",
+                "107.9%",
+                "108.5%"
+              ],
+              [
+                "All five leagues",
+                "73",
+                "102.3%",
+                "105.6%",
+                "118.5%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 19, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "No match was under 100%. The closest was Manchester City vs. Hull City at 102.3%: City -416, the draw +646 and Hull +1104. The median match cost 105.6% to cover."
+        }
+      ]
+    },
+    {
       "h2": "The risks, since it is not free money",
       "blocks": [
         {
@@ -136,6 +358,57 @@
           }
         }
       ]
+    },
+    {
+      "h2": "Arbitrage betting terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Arbitrage bet",
+                "A set of bets on every outcome of one market, at prices that add up to less than 100%. Also called an arb."
+              ],
+              [
+                "Sure bet",
+                "The same thing. The name is common in Europe."
+              ],
+              [
+                "Leg",
+                "One of the bets in the set."
+              ],
+              [
+                "Implied probability",
+                "The chance a price implies. +110 implies 47.6%. -102 implies 50.5%."
+              ],
+              [
+                "Total",
+                "The implied probabilities of all outcomes added together. Under 100% is an arbitrage."
+              ],
+              [
+                "Margin",
+                "What the arbitrage returns: 100% minus the total, divided by the total."
+              ],
+              [
+                "Three-way market",
+                "A market with three outcomes, such as a soccer match with the draw."
+              ],
+              [
+                "Stake available",
+                "How much a venue will take at the price shown. The smaller side sets the size of the whole arbitrage."
+              ],
+              [
+                "Voided leg",
+                "A bet a venue cancels after it was placed. The other leg is then an ordinary bet."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
   "takeaways": [
@@ -143,12 +416,25 @@
     "The margin is usually 0.5% to 3%. Returns come from turnover and speed.",
     "Arbs come from venues disagreeing; more independent venues means more arbs.",
     "The real risks are a voided leg, an unfilled leg and a limited account.",
-    "Exchanges, prediction markets and sharp books take arb action without limiting; retail books do not."
+    "Exchanges, prediction markets and sharp books take arb action without limiting; retail books do not.",
+    "On December 19, 2026, 3 of 1,083 live markets added up to under 100%. At the stake available they were worth about 15 cents together."
   ],
   "terminalup": [
     "TerminalUp shows the best fee-adjusted price for each outcome across the sportsbooks, betting exchanges and prediction markets it connects to on one board, with the size available at each price, and routes each order to its venue from one account. When two venues' prices on opposite sides add to less than 100%, both legs are on the same screen and both are placed from the same balance. TerminalUp never takes a position against you, so there is nothing to limit. Commission is 0.5% per trade (0.35% at the highest volume), no subscription; the account minimum is $10,000. You fund one TerminalUp account. Orders route to venues from it."
   ],
   "faq": [
+    {
+      "q": "How often does a sports betting arbitrage appear?",
+      "a": "A sports betting arbitrage appears in a small share of markets at any moment. On December 19, 2026 at 12:54 AM ET, 3 of 1,083 two-sided markets on the public TerminalUp lines board added up to less than 100% after fees, and 18 more were within half a point."
+    },
+    {
+      "q": "How much is a betting arbitrage worth?",
+      "a": "A betting arbitrage is worth its margin times the stake the smaller side will take. The three found on December 19, 2026 had $2.55, 34 cents and $1.64 available on the smaller side, and were worth about 15 cents together."
+    },
+    {
+      "q": "How does arbitrage sports betting work with three outcomes?",
+      "a": "Arbitrage sports betting on a three-outcome market needs three legs, one on each result, at prices that add up to less than 100%. On December 19, 2026 none of 73 soccer matches on the TerminalUp lines board met that test. The closest added up to 102.3%."
+    },
     {
       "q": "Is arbitrage betting legal?",
       "a": "In the US and most countries, yes: it is placing legal bets at legal venues. Sportsbooks may limit or close accounts under their terms of service, which is a commercial decision, not a legal one."
@@ -183,6 +469,29 @@
     "whatisevinbetting.com",
     "whatisabettingexchange.com",
     "impliedprobabilitycalculator.com"
+  ],
+  "steps_title": "How to check two prices for an arbitrage",
+  "steps": [
+    {
+      "name": "Find the best price on each side",
+      "text": "Look at the same market at every venue you can use. Take the highest price on each outcome, after fees."
+    },
+    {
+      "name": "Turn each price into implied probability",
+      "text": "For a plus price: 100 / (price + 100). For a minus price, drop the sign: price / (price + 100). +110 is 47.6%. -102 is 50.5%."
+    },
+    {
+      "name": "Add them up",
+      "text": "Under 100% is an arbitrage. 47.6% + 50.5% = 98.1%. The margin is 1.9 / 98.1, or 1.9% of the total stake."
+    },
+    {
+      "name": "Read the stake available",
+      "text": "Check how much each venue will take at that price. The smaller side sets the size. On December 19, 2026 the three arbitrages on the board had $2.55, 34 cents and $1.64 on the smaller side."
+    },
+    {
+      "name": "Split the stake and place both legs",
+      "text": "Stake each side in proportion to its implied probability, so the payout is the same either way. On $1,000 that is $485 and $515. Place the side with less available first."
+    }
   ],
   "look": {
     "palette": "gray-violet",
