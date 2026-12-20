@@ -87,6 +87,8 @@ Files:
 | trading-api-value-betting-bot.md | /trading-api/value-betting-bot |
 | trading-api-sports-order-book.md | /trading-api/sports-order-book |
 | trading-api-partial-fills.md | /trading-api/partial-fills |
+| trading-api-closing-line-value.md | /trading-api/closing-line-value |
+| trading-api-kelly-staking.md | /trading-api/kelly-staking |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 

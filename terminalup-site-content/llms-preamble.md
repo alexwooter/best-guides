@@ -83,6 +83,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Value betting bot: from fair price to filled order](https://terminalup.com/trading-api/value-betting-bot): Fair price, edge, stake, order and fill, with worked numbers.
 - [How to read a sports order book: depth, size and price levels](https://terminalup.com/trading-api/sports-order-book): Levels, depth and the real price for a stake, with worked numbers.
 - [Partial fills: what they are and how a bot should handle them](https://terminalup.com/trading-api/partial-fills): Why orders part fill, what to record and the rules for the unfilled part.
+- [Closing line value for API traders](https://terminalup.com/trading-api/closing-line-value): The formula, the margin fix and how to measure CLV from fill records, with worked numbers.
+- [Kelly staking in an automated betting system](https://terminalup.com/trading-api/kelly-staking): The Kelly formula, fractional Kelly, event caps and the size on the book, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

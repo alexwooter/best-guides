@@ -108,6 +108,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Value betting bot: from fair price to filled order](/trading-api/value-betting-bot)
 - [How to read a sports order book: depth, size and price levels](/trading-api/sports-order-book)
 - [Partial fills: what they are and how a bot should handle them](/trading-api/partial-fills)
+- [Closing line value for API traders](/trading-api/closing-line-value)
+- [Kelly staking in an automated betting system](/trading-api/kelly-staking)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ
