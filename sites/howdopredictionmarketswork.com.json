@@ -6,7 +6,7 @@
   "query": "how do prediction markets work",
   "site_name": "How Do Prediction Markets Work",
   "title": "How Do Prediction Markets Work? (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-20",
   "published": "2026-11-18",
   "answer": "A prediction market trades contracts that pay $1 if an event happens and $0 if it does not. The price, between 1 and 99 cents, is the market's probability: a contract at 62 cents means traders collectively put the chance at 62%. Buyers and sellers meet on an order book, like a stock exchange, so there is no bookmaker setting odds or taking the other side. When the event settles, winning contracts pay out and the exchange keeps a small fee.",
   "sections": [
@@ -64,6 +64,158 @@
       ]
     },
     {
+      "h2": "A real order book, December 20, 2026",
+      "blocks": [
+        {
+          "p": "Here is the book for one contract: the San Antonio Spurs to beat the New Orleans Pelicans on December 20, 2026. We read it from the public TerminalUp lines board at 12:55 AM ET, about 18 hours before the game. Prices are cents per $1 of payout, after fees."
+        },
+        {
+          "table": {
+            "head": [
+              "Order",
+              "Price",
+              "Contracts",
+              "Dollars"
+            ],
+            "rows": [
+              [
+                "Offer",
+                "80.7 cents",
+                "17,060",
+                "$13,768"
+              ],
+              [
+                "Offer",
+                "80.6 cents",
+                "5,293",
+                "$4,266"
+              ],
+              [
+                "Offer",
+                "80.5 cents",
+                "1,463",
+                "$1,178"
+              ],
+              [
+                "Offer",
+                "80.3 cents",
+                "3,790",
+                "$3,044"
+              ],
+              [
+                "Best offer",
+                "80.2 cents",
+                "61,298",
+                "$49,161"
+              ],
+              [
+                "Best bid",
+                "79.0 cents",
+                "15,687",
+                "$12,393"
+              ],
+              [
+                "Bid",
+                "78.9 cents",
+                "619",
+                "$488"
+              ],
+              [
+                "Bid",
+                "78.7 cents",
+                "365",
+                "$287"
+              ],
+              [
+                "Bid",
+                "78.5 cents",
+                "16,408",
+                "$12,881"
+              ],
+              [
+                "Bid",
+                "78.4 cents",
+                "13",
+                "$10"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 20, 2026 at 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "No bookmaker set this price. A buyer in a hurry paid 80.2 cents and a seller in a hurry got 79.0. The 1.2 cents between them is the spread. At 80.2 cents the market gave the Spurs about an 80% chance, the same price as -406 at a sportsbook."
+        },
+        {
+          "p": "The Pelicans side is the same book seen from the other end. The best offer on the Pelicans was 21.2 cents for 15,687 contracts, the same size as the best bid on the Spurs. The two best offers added up to 101.4 cents."
+        }
+      ]
+    },
+    {
+      "h2": "What a bigger order pays",
+      "blocks": [
+        {
+          "p": "The best price holds only for the stake behind it. We walked the offers on two games with the same start time: the Spurs book above and the Oklahoma City Thunder to beat the Atlanta Hawks."
+        },
+        {
+          "table": {
+            "head": [
+              "Order",
+              "Spurs, average price",
+              "Spurs, last price paid",
+              "Thunder, average price",
+              "Thunder, last price paid"
+            ],
+            "rows": [
+              [
+                "$100",
+                "80.2 cents",
+                "80.2 cents",
+                "52.85 cents",
+                "52.9 cents"
+              ],
+              [
+                "$1,000",
+                "80.2 cents",
+                "80.2 cents",
+                "53.34 cents",
+                "53.8 cents"
+              ],
+              [
+                "$10,000",
+                "80.2 cents",
+                "80.2 cents",
+                "54.11 cents",
+                "54.3 cents"
+              ],
+              [
+                "$100,000",
+                "80.54 cents",
+                "81.1 cents",
+                "Not enough offered",
+                "$11,043 in the ten best prices"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 20, 2026 at 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The Spurs had $49,161 offered at the best price, so a $10,000 order did not move it. The Thunder had $45.93 at 52.8 cents, and a $1,000 order went five prices deep. That is how a large order moves the price on a thin book: $10,000 took the Thunder from 52.8 cents to 54.3."
+        }
+      ]
+    },
+    {
       "h2": "Settlement and resolution",
       "blocks": [
         {
@@ -80,6 +232,60 @@
       ]
     },
     {
+      "h2": "What both sides cost on 847 live markets",
+      "blocks": [
+        {
+          "p": "The $1.00 in the contract example is the middle of the book. To buy both sides you pay each offer, so the total is $1 plus the spread and the fees. At 12:53 AM ET the board listed 875 moneylines, main spreads and main totals in 13 leagues. We added the two best prices on the 847 that had a usable price on both sides."
+        },
+        {
+          "table": {
+            "head": [
+              "Starts within",
+              "Markets",
+              "Median cost of both sides",
+              "At $1.02 or less"
+            ],
+            "rows": [
+              [
+                "24 hours",
+                "298",
+                "$1.024",
+                "111"
+              ],
+              [
+                "1 to 3 days",
+                "182",
+                "$1.050",
+                "40"
+              ],
+              [
+                "More than 3 days",
+                "365",
+                "$1.050",
+                "16"
+              ],
+              [
+                "All, with 2 already started",
+                "847",
+                "$1.038",
+                "168"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 20, 2026 at 12:52 and 12:53 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Markets close to their start are the cheapest to trade, because that is where the orders are."
+        }
+      ]
+    },
+    {
       "h2": "Who sets the price",
       "blocks": [
         {
@@ -87,6 +293,54 @@
         },
         {
           "callout": "A prediction market price and a sportsbook line are two estimates of the same event by different crowds. They disagree constantly by a point or two and occasionally by much more. Seeing both at once is worth more than either alone."
+        }
+      ]
+    },
+    {
+      "h2": "The same markets ten minutes later",
+      "blocks": [
+        {
+          "p": "Prices move when someone trades or changes an order. We read the board again at 1:03 AM ET, ten minutes after the first read."
+        },
+        {
+          "table": {
+            "head": [
+              "After ten minutes",
+              "Markets"
+            ],
+            "rows": [
+              [
+                "Still listed with a price on both sides",
+                "821 of 847"
+              ],
+              [
+                "Same price on both sides",
+                "672"
+              ],
+              [
+                "Moved by less than half a cent",
+                "44"
+              ],
+              [
+                "Moved by half a cent or more, under one cent",
+                "32"
+              ],
+              [
+                "Moved by one cent or more",
+                "73"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 20, 2026 at 12:53 and 1:03 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "149 of the 821 had a different price after ten minutes. The largest move was 10.3 cents, on a Counter-Strike match."
         }
       ]
     },
@@ -143,6 +397,45 @@
           }
         }
       ]
+    },
+    {
+      "h2": "Prediction market terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Contract",
+                "A position that pays $1 if a stated event happens and nothing if it does not."
+              ],
+              [
+                "Price",
+                "What one contract costs, from 1 to 99 cents. It is the market's probability."
+              ],
+              [
+                "Bid",
+                "The highest price a buyer is offering."
+              ],
+              [
+                "Offer",
+                "The lowest price a seller will take. Also called the ask."
+              ],
+              [
+                "Spread",
+                "The offer minus the bid. The Spurs were 79.0 bid and 80.2 offered, a spread of 1.2 cents."
+              ],
+              [
+                "Depth",
+                "The dollars available at a price. Thin depth means a large order moves the price."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
   "takeaways": [
@@ -150,7 +443,8 @@
     "Prices form on an order book between traders; no bookmaker sets them or takes the other side.",
     "You can sell before settlement, which is how traders lock gains and hedge.",
     "Costs are the spread plus a small fee, with no overround in the price.",
-    "US venues are CFTC-regulated; sports contracts are contested by some states."
+    "US venues are CFTC-regulated; sports contracts are contested by some states.",
+    "On December 20, 2026 both sides of 298 sports markets starting within a day cost a median $1.024 at the best prices, and 149 of 821 markets changed price within ten minutes."
   ],
   "terminalup": [
     "TerminalUp connects prediction markets, betting exchanges and sportsbooks on one board, converts every price to the same basis after fees, and shows the best available price for each outcome with the size behind it. Orders route to that venue from one account, so a contract at 60 cents on one market and a -140 line at a book are compared and traded from the same place. Commission is 0.5% per trade (0.35% at the highest volume), no subscription; the account minimum is $10,000. You fund one TerminalUp account. Orders route to venues from it."
@@ -179,6 +473,18 @@
     {
       "q": "What is the difference between Kalshi and Polymarket?",
       "a": "Both are CFTC-designated US exchanges listing event contracts. Polymarket also runs an international crypto-settled market. Markets, fees and liquidity differ by contract; the mechanics are the same."
+    },
+    {
+      "q": "How do sports prediction markets work?",
+      "a": "Sports prediction markets work like any other prediction market: each game is a yes or no contract that pays $1 if a team wins, and traders set the price on an order book. On December 20, 2026 the Spurs traded at 80.2 cents to beat the Pelicans, about an 80% chance."
+    },
+    {
+      "q": "How do prediction markets set prices?",
+      "a": "Prediction markets do not set prices; traders do. The price is the best bid and the best offer on the order book, and it moves when someone trades or changes an order. On December 20, 2026, 149 of 821 live sports markets had a new price ten minutes after we first read them."
+    },
+    {
+      "q": "What is a prediction market, explained simply?",
+      "a": "A prediction market is an exchange where people buy and sell contracts that pay $1 if a stated event happens. The price, from 1 to 99 cents, is the crowd's estimate of the chance."
     }
   ],
   "related": [
@@ -190,6 +496,29 @@
     "bestsportspredictionmarket.com",
     "nflpredictionmarket.com",
     "howtoreadbettingodds.com"
+  ],
+  "steps_title": "How to read and trade a sports prediction market",
+  "steps": [
+    {
+      "name": "Find the question and the rule",
+      "text": "Each market is a yes or no question with a stated source for the result. Read both."
+    },
+    {
+      "name": "Read the price as a probability",
+      "text": "The price in cents is the chance the market gives the outcome. On December 20, 2026 the Spurs were 80.2 cents to beat the Pelicans, about 80%."
+    },
+    {
+      "name": "Look at the bid and the offer",
+      "text": "The offer is what you pay to buy now. The bid is what you get if you sell now. The Spurs were 79.0 bid and 80.2 offered."
+    },
+    {
+      "name": "Check the size at the price",
+      "text": "Count the dollars at the best offer. The Spurs had $49,161 there. The Thunder had $45.93, and a $1,000 order paid 53.34 cents on average against 52.8 at the top."
+    },
+    {
+      "name": "Take the offer or post a bid",
+      "text": "Take the offer to trade now, or post your own bid inside the spread and wait for a seller. A winning contract pays $1. You can also sell before the result at the best bid."
+    }
   ],
   "look": {
     "palette": "cream-navy",
