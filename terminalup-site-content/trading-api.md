@@ -110,6 +110,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Partial fills: what they are and how a bot should handle them](/trading-api/partial-fills)
 - [Closing line value for API traders](/trading-api/closing-line-value)
 - [Kelly staking in an automated betting system](/trading-api/kelly-staking)
+- [Fee-adjusted prices: why headline odds mislead](/trading-api/fee-adjusted-prices)
+- [Implied probability and no-vig price, in code](/trading-api/implied-probability-no-vig)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

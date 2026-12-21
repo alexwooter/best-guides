@@ -89,6 +89,8 @@ Files:
 | trading-api-partial-fills.md | /trading-api/partial-fills |
 | trading-api-closing-line-value.md | /trading-api/closing-line-value |
 | trading-api-kelly-staking.md | /trading-api/kelly-staking |
+| trading-api-fee-adjusted-prices.md | /trading-api/fee-adjusted-prices |
+| trading-api-implied-probability-no-vig.md | /trading-api/implied-probability-no-vig |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 

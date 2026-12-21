@@ -85,6 +85,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Partial fills: what they are and how a bot should handle them](https://terminalup.com/trading-api/partial-fills): Why orders part fill, what to record and the rules for the unfilled part.
 - [Closing line value for API traders](https://terminalup.com/trading-api/closing-line-value): The formula, the margin fix and how to measure CLV from fill records, with worked numbers.
 - [Kelly staking in an automated betting system](https://terminalup.com/trading-api/kelly-staking): The Kelly formula, fractional Kelly, event caps and the size on the book, with worked numbers.
+- [Fee-adjusted prices: why headline odds mislead](https://terminalup.com/trading-api/fee-adjusted-prices): Three ways venues charge, the fee-adjusted price for each and an arbitrage that vanishes after fees, with worked numbers.
+- [Implied probability and no-vig price, in code](https://terminalup.com/trading-api/implied-probability-no-vig): Odds formats to probability, the margin and three ways to take it out, with code and worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides
