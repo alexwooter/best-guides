@@ -6,7 +6,7 @@
   "query": "positive ev betting",
   "site_name": "Positive EV Betting",
   "title": "Positive EV Betting: How It Works and How to Do It (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-21",
   "published": "2026-11-18",
   "calculator": "ev",
   "calculator_position": "bottom",
@@ -78,6 +78,232 @@
       ]
     },
     {
+      "h2": "What a bet costs before you have an edge: 704 markets on December 21, 2026",
+      "blocks": [
+        {
+          "p": "Positive EV starts from a negative number. Add the implied probability of the best price on each side of a market. Whatever sits above 100% is the cost built into the two prices. With no edge, the expected return of a bet is 1 divided by that total, minus 1."
+        },
+        {
+          "p": "On December 21, 2026 at 12:53 AM ET we ran that sum on the public TerminalUp lines board. 706 moneylines, spreads and totals in 10 leagues had a price on both sides. We left out two whose prices added up to less than 54%, which left 704. A soccer moneyline counts as three yes-or-no markets."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Markets",
+              "Both sides add up to (median)",
+              "Expected return with no edge"
+            ],
+            "rows": [
+              [
+                "NBA",
+                "58",
+                "101.85%",
+                "-1.8%"
+              ],
+              [
+                "NCAA football",
+                "105",
+                "102.6%",
+                "-2.5%"
+              ],
+              [
+                "NFL",
+                "49",
+                "103.1%",
+                "-3.0%"
+              ],
+              [
+                "La Liga",
+                "35",
+                "104.0%",
+                "-3.8%"
+              ],
+              [
+                "Counter-Strike 2",
+                "18",
+                "104.25%",
+                "-4.1%"
+              ],
+              [
+                "Premier League",
+                "114",
+                "104.3%",
+                "-4.1%"
+              ],
+              [
+                "Serie A",
+                "30",
+                "104.45%",
+                "-4.3%"
+              ],
+              [
+                "NCAA basketball",
+                "205",
+                "104.5%",
+                "-4.3%"
+              ],
+              [
+                "Ligue 1",
+                "27",
+                "104.7%",
+                "-4.5%"
+              ],
+              [
+                "NHL",
+                "63",
+                "105.9%",
+                "-5.6%"
+              ],
+              [
+                "All 10 leagues",
+                "704",
+                "104.0%",
+                "-3.8%"
+              ],
+              [
+                "A flat -110 on both sides",
+                "",
+                "104.76%",
+                "-4.5%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 21, 2026 at 12:53 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Read the last column as the hurdle. An NBA bet that night needed an edge of about 2% over the no-vig price to break even at the best price. An NHL bet needed more than 5%."
+        },
+        {
+          "p": "38 of the 704 markets added up to 101% or less. 254 cost more than a flat -110 on both sides. Positive EV betting is the search for the first kind, and for a venue that is slow to follow it."
+        }
+      ]
+    },
+    {
+      "h2": "Ten NBA moneylines, worked through",
+      "blocks": [
+        {
+          "p": "Here is the devig step on real prices: the ten NBA games of Monday, December 21, 2026, read in the same minute. Prices are cents on the dollar, with the American price in brackets. The fair price is a side's price divided by the total. A 2% edge needs the fair price divided by 1.02."
+        },
+        {
+          "table": {
+            "head": [
+              "Game",
+              "Favorite, best price in cents",
+              "Underdog, best price in cents",
+              "Both sides add up to",
+              "Favorite, fair price in cents",
+              "Favorite at a 2% edge, in cents"
+            ],
+            "rows": [
+              [
+                "Knicks vs. Cavaliers",
+                "CLE 54.3 (-119)",
+                "NYK 46.3 (+115)",
+                "100.6%",
+                "54.0",
+                "52.9"
+              ],
+              [
+                "76ers vs. Hornets",
+                "PHI 54.3 (-119)",
+                "CHA 46.3 (+115)",
+                "100.6%",
+                "54.0",
+                "52.9"
+              ],
+              [
+                "Kings vs. Magic",
+                "ORL 81.2 (-432)",
+                "SAC 19.7 (+407)",
+                "100.9%",
+                "80.5",
+                "78.9"
+              ],
+              [
+                "Bulls vs. Heat",
+                "MIA 72.3 (-262)",
+                "CHI 28.3 (+253)",
+                "100.6%",
+                "71.9",
+                "70.5"
+              ],
+              [
+                "Trail Blazers vs. Nets",
+                "POR 70.0 (-234)",
+                "BKN 31.3 (+219)",
+                "101.3%",
+                "69.1",
+                "67.7"
+              ],
+              [
+                "Grizzlies vs. Pelicans",
+                "MEM 62.5 (-167)",
+                "NOP 38.3 (+161)",
+                "100.8%",
+                "62.0",
+                "60.8"
+              ],
+              [
+                "Bucks vs. Spurs",
+                "SAS 85.2 (-576)",
+                "MIL 15.2 (+557)",
+                "100.4%",
+                "84.9",
+                "83.2"
+              ],
+              [
+                "Suns vs. Timberwolves",
+                "MIN 76.2 (-321)",
+                "PHX 24.2 (+313)",
+                "100.4%",
+                "75.9",
+                "74.4"
+              ],
+              [
+                "Pacers vs. Lakers",
+                "LAL 78.2 (-359)",
+                "IND 23.2 (+331)",
+                "101.4%",
+                "77.1",
+                "75.6"
+              ],
+              [
+                "Nuggets vs. Clippers",
+                "DEN 76.2 (-321)",
+                "LAC 25.2 (+296)",
+                "101.4%",
+                "75.1",
+                "73.7"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 21, 2026 from 12:53 AM to 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The ten totals ran from 100.4% to 101.4%, with a median of 100.7%. A bet at the best price with no edge was expected to lose about 0.7%."
+        },
+        {
+          "p": "Take Knicks vs. Cavaliers. Cleveland's best price was 54.3 cents and its fair price 54.0. A 2% edge needed 52.9 cents or less, about -112. Other buyers were already bidding 54.0 cents, so an order at 52.9 would have waited behind them. A liquid market rarely offers a +EV price until one venue lags or news lands."
+        },
+        {
+          "p": "Size differed too. $85 was offered at Cleveland's best price and $6,765 at New York's."
+        }
+      ]
+    },
+    {
       "h2": "What it earns, honestly",
       "blocks": [
         {
@@ -109,6 +335,49 @@
           "p": "Arbitrage locks in a profit by betting both sides at prices that add to less than 100%. +EV betting takes one side at a good price and accepts variance. Arbitrage edges are smaller and rarer; +EV opportunities are everywhere but each one can lose. Most professionals do both: arb when the numbers line up, +EV the rest of the time, and track CLV on all of it."
         }
       ]
+    },
+    {
+      "h2": "Positive EV betting terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Expected value (EV)",
+                "The average result of a bet if you could place it many times."
+              ],
+              [
+                "Positive EV (+EV)",
+                "A bet whose price pays more than the true chance of the outcome justifies."
+              ],
+              [
+                "Fair price",
+                "The price with no margin in it. Also called the no-vig price."
+              ],
+              [
+                "Vig",
+                "The margin built into a pair of prices. It is why both sides add up to more than 100%."
+              ],
+              [
+                "Devig",
+                "Removing the vig from a two-sided price to estimate the fair probability."
+              ],
+              [
+                "Edge",
+                "How much better your price is than the fair price, as a share of the stake."
+              ],
+              [
+                "Closing line value (CLV)",
+                "The price you took compared with the last price before the game starts."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
   "takeaways": [
@@ -122,6 +391,18 @@
     "The hard part of +EV betting at volume is seeing every venue's price at once and getting the order in before it moves. TerminalUp is built for that: one board showing the best fee-adjusted price for each outcome across the sportsbooks, betting exchanges and prediction markets it connects to, with the size available, and an order that routes to that venue from one account. It never takes a position against you, so there is nothing to limit. Commission is 0.5% per trade (0.35% at the highest volume), no subscription; the account minimum is $10,000. You fund one TerminalUp account. Orders route to venues from it."
   ],
   "faq": [
+    {
+      "q": "What are positive EV bets?",
+      "a": "Positive EV bets, or positive expected value bets, are bets whose price pays more than the true chance of the outcome justifies, so the average result over many bets is a profit. A 54% chance bought at a price that implies 52.9% is worth about 2% of the stake."
+    },
+    {
+      "q": "How do you find positive EV bets?",
+      "a": "You find positive EV bets by taking the no-vig price from the sharpest market and looking for a venue that pays more than it. On December 21, 2026 the best prices on 704 markets added up to a median 104.0%, so the hurdle a +EV price had to clear was about 3.8%."
+    },
+    {
+      "q": "How much does a small price move change expected value?",
+      "a": "A one-cent move on a 50-cent price changes expected value by about 2 points, the size of a typical edge. On December 21, 2026 the best price moved by a cent or more on 23 of 690 markets within five minutes and on 60 of 680 within fifteen."
+    },
     {
       "q": "Is positive EV betting profitable?",
       "a": "Yes, at volume and with discipline. Edges of 2% to 3% on turnover are typical for people who do it well. The profit shows up over thousands of bets, not dozens."
@@ -156,6 +437,29 @@
     "whatisvig.com",
     "sharpsportsbooks.com",
     "bestsharpbettingtools.com"
+  ],
+  "steps_title": "How to check one price for positive EV",
+  "steps": [
+    {
+      "name": "Write down both prices of the reference market",
+      "text": "Use the sharpest two-sided market you can see. Example from December 21, 2026: Cavaliers 54.3 cents and Knicks 46.3 cents on the dollar."
+    },
+    {
+      "name": "Convert American prices to implied probability",
+      "text": "For a minus price, drop the sign: price / (price + 100). For a plus price: 100 / (price + 100). -119 is 119 / 219, or 54.3%. +150 is 100 / 250, or 40%."
+    },
+    {
+      "name": "Remove the vig",
+      "text": "Add the two probabilities and divide each by the total. 54.3 plus 46.3 is 100.6. Cleveland's fair probability is 54.3 / 100.6, or 54.0%."
+    },
+    {
+      "name": "Compare the price you are offered",
+      "text": "EV per dollar staked is the fair probability divided by the price's implied probability, minus 1. At 52.9 cents that is about +2%. At 54.3 cents it is about -0.6%."
+    },
+    {
+      "name": "Check the size and the clock",
+      "text": "Read the stake available at the price and confirm it is still there. Then size the bet with a fraction of Kelly and record the closing price."
+    }
   ],
   "look": {
     "palette": "ice-indigo",

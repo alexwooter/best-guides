@@ -1,0 +1,2593 @@
+{
+ "note": "Figures quoted on positiveevbetting.com and bestevbettingtool.com on 2026-12-21. Read from the public TerminalUp lines board in a browser, at most one request a second. A snapshot of current state at the times given; not a forecast and not a guarantee of fill.",
+ "terminalup_lines_board": {
+  "source": "https://odds.terminalup.com/lines/board?sport=<key> and https://odds.terminalup.com/lines/book/<market_id> (public, keyless)",
+  "line_set": "public",
+  "sandbox": false,
+  "read_et": {
+   "board_first_read": "2026-12-21 12:53 AM ET",
+   "order_books": "2026-12-21 12:54 to 12:55 AM ET",
+   "board_second_read": "2026-12-21 12:58 AM ET",
+   "board_third_read": "2026-12-21 1:08 AM ET"
+  },
+  "method": "Prices are the probability the board publishes for each outcome: the best available price after fees, as a share of a $1 payout (0.543 is 54.3 cents). American prices are the board's own. Both sides add up to: the sum of the two published probabilities of one market. Sum statistics keep markets with a price on both sides whose two prices add up to at least 0.9. Expected return with no edge: 1 / sum - 1 for each market, then the median. Fair price: a side's probability divided by the sum of both. Price for a 2% edge: fair price / 1.02. A flat -110 on both sides is 2 x 110/210. Later reads: markets kept in the first read matched by market id; a side costs more when its probability rose. Order books: the published offers for an outcome, best first, at most ten levels. Walking an order: spend it at the offers, best first, until it is filled or the levels run out; average price is dollars spent divided by contracts bought; paid above best is average price / best price - 1. Medians of order book figures are taken over sides.",
+  "first_read": {
+   "server_time": {
+    "american_football": "2026-12-21T05:53:18.131Z",
+    "basketball": "2026-12-21T05:53:19.285Z",
+    "esports": "2026-12-21T05:53:20.501Z",
+    "hockey": "2026-12-21T05:53:21.564Z",
+    "soccer": "2026-12-21T05:53:22.999Z"
+   },
+   "sports_events": {
+    "american_football": 52,
+    "basketball": 163,
+    "esports": 13,
+    "hockey": 34,
+    "soccer": 61,
+    "baseball": 0,
+    "dota_2": 0,
+    "league_of_legends": 0,
+    "mma": 0,
+    "tennis": 0
+   },
+   "events_in_league_lists": 323,
+   "leagues": 10,
+   "markets_listed": 719,
+   "priced_both_sides": 706,
+   "kept_for_sums": 704,
+   "alternate_spreads_and_totals": 5731,
+   "alternates_by_league": {
+    "NCAAF": 1600,
+    "NFL": 989,
+    "NBA": 1041,
+    "NCAAB": 1722,
+    "CS2": 2,
+    "NHL": 198,
+    "EPL": 169,
+    "LALIGA": 10,
+    "LIGUE1": 0,
+    "SERIEA": 0
+   },
+   "left_out_of_sums": [
+    [
+     "wp_nfl_cin_ind_261226",
+     "Bengals vs. Colts",
+     "moneyline",
+     [
+      0.266,
+      0.262
+     ],
+     0.528
+    ],
+    [
+     "wp_ncaab_vul_ecu_261221",
+     "VU of Lynchburg Dragons vs. East Carolina Pirates",
+     "moneyline",
+     [
+      0.011,
+      0.525
+     ],
+     0.536
+    ]
+   ],
+   "listed_by_status": {
+    "open|fresh|priced": 433,
+    "open|confirmed|priced": 273,
+    "stale|expired|unpriced": 11,
+    "open|confirmed|unpriced": 1,
+    "stale|none|unpriced": 1
+   },
+   "league_counts": {
+    "NCAAF": {
+     "events": 35,
+     "listed": 105,
+     "priced": 105
+    },
+    "NFL": {
+     "events": 17,
+     "listed": 51,
+     "priced": 50
+    },
+    "NBA": {
+     "events": 39,
+     "listed": 59,
+     "priced": 58
+    },
+    "NCAAB": {
+     "events": 124,
+     "listed": 213,
+     "priced": 206
+    },
+    "CS2": {
+     "events": 13,
+     "listed": 18,
+     "priced": 18
+    },
+    "NHL": {
+     "events": 34,
+     "listed": 66,
+     "priced": 63
+    },
+    "EPL": {
+     "events": 31,
+     "listed": 115,
+     "priced": 114
+    },
+    "LALIGA": {
+     "events": 11,
+     "listed": 35,
+     "priced": 35
+    },
+    "LIGUE1": {
+     "events": 9,
+     "listed": 27,
+     "priced": 27
+    },
+    "SERIEA": {
+     "events": 10,
+     "listed": 30,
+     "priced": 30
+    }
+   },
+   "flat_110_sum": 1.04762,
+   "flat_110_ev": -0.04545,
+   "sum_all": {
+    "n": 704,
+    "min": 0.982,
+    "median": 1.04,
+    "max": 1.199,
+    "median_ev_no_edge": -0.03846,
+    "le_1_01": 38,
+    "le_1_02": 127,
+    "lt_1": 2,
+    "gt_flat_110": 254
+   },
+   "sum_by_league": {
+    "NCAAF": {
+     "n": 105,
+     "min": 0.999,
+     "median": 1.026,
+     "max": 1.062,
+     "median_ev_no_edge": -0.02534,
+     "le_1_01": 5,
+     "le_1_02": 30,
+     "lt_1": 1,
+     "gt_flat_110": 12
+    },
+    "NFL": {
+     "n": 49,
+     "min": 1.002,
+     "median": 1.031,
+     "max": 1.135,
+     "median_ev_no_edge": -0.03007,
+     "le_1_01": 6,
+     "le_1_02": 13,
+     "lt_1": 0,
+     "gt_flat_110": 4
+    },
+    "NBA": {
+     "n": 58,
+     "min": 0.982,
+     "median": 1.0185,
+     "max": 1.199,
+     "median_ev_no_edge": -0.01816,
+     "le_1_01": 10,
+     "le_1_02": 31,
+     "lt_1": 1,
+     "gt_flat_110": 10
+    },
+    "NCAAB": {
+     "n": 205,
+     "min": 1.001,
+     "median": 1.045,
+     "max": 1.189,
+     "median_ev_no_edge": -0.04306,
+     "le_1_01": 14,
+     "le_1_02": 32,
+     "lt_1": 0,
+     "gt_flat_110": 94
+    },
+    "CS2": {
+     "n": 18,
+     "min": 1.008,
+     "median": 1.0425,
+     "max": 1.163,
+     "median_ev_no_edge": -0.04075,
+     "le_1_01": 1,
+     "le_1_02": 2,
+     "lt_1": 0,
+     "gt_flat_110": 8
+    },
+    "NHL": {
+     "n": 63,
+     "min": 1.005,
+     "median": 1.059,
+     "max": 1.09,
+     "median_ev_no_edge": -0.05571,
+     "le_1_01": 2,
+     "le_1_02": 16,
+     "lt_1": 0,
+     "gt_flat_110": 38
+    },
+    "EPL": {
+     "n": 114,
+     "min": 1.011,
+     "median": 1.043,
+     "max": 1.13,
+     "median_ev_no_edge": -0.04123,
+     "le_1_01": 0,
+     "le_1_02": 2,
+     "lt_1": 0,
+     "gt_flat_110": 51
+    },
+    "LALIGA": {
+     "n": 35,
+     "min": 1.017,
+     "median": 1.04,
+     "max": 1.07,
+     "median_ev_no_edge": -0.03846,
+     "le_1_01": 0,
+     "le_1_02": 1,
+     "lt_1": 0,
+     "gt_flat_110": 13
+    },
+    "LIGUE1": {
+     "n": 27,
+     "min": 1.031,
+     "median": 1.047,
+     "max": 1.069,
+     "median_ev_no_edge": -0.04489,
+     "le_1_01": 0,
+     "le_1_02": 0,
+     "lt_1": 0,
+     "gt_flat_110": 13
+    },
+    "SERIEA": {
+     "n": 30,
+     "min": 1.022,
+     "median": 1.0445,
+     "max": 1.072,
+     "median_ev_no_edge": -0.0426,
+     "le_1_01": 0,
+     "le_1_02": 0,
+     "lt_1": 0,
+     "gt_flat_110": 11
+    }
+   },
+   "sum_by_type": {
+    "moneyline": {
+     "n": 423,
+     "min": 0.982,
+     "median": 1.038,
+     "max": 1.199,
+     "median_ev_no_edge": -0.03661,
+     "le_1_01": 33,
+     "le_1_02": 94,
+     "lt_1": 2,
+     "gt_flat_110": 146
+    },
+    "spread": {
+     "n": 138,
+     "min": 1.006,
+     "median": 1.043,
+     "max": 1.189,
+     "median_ev_no_edge": -0.04123,
+     "le_1_01": 3,
+     "le_1_02": 15,
+     "lt_1": 0,
+     "gt_flat_110": 46
+    },
+    "total": {
+     "n": 143,
+     "min": 1.006,
+     "median": 1.045,
+     "max": 1.163,
+     "median_ev_no_edge": -0.04306,
+     "le_1_01": 2,
+     "le_1_02": 18,
+     "lt_1": 0,
+     "gt_flat_110": 62
+    }
+   },
+   "sum_by_time_to_start": {
+    "0-24h": {
+     "n": 214,
+     "min": 0.999,
+     "median": 1.04,
+     "max": 1.189,
+     "median_ev_no_edge": -0.03846,
+     "le_1_01": 23,
+     "le_1_02": 57,
+     "lt_1": 1,
+     "gt_flat_110": 68
+    },
+    "24-72h": {
+     "n": 142,
+     "min": 1.002,
+     "median": 1.0365,
+     "max": 1.097,
+     "median_ev_no_edge": -0.03521,
+     "le_1_01": 8,
+     "le_1_02": 41,
+     "lt_1": 0,
+     "gt_flat_110": 56
+    },
+    "72h+": {
+     "n": 348,
+     "min": 0.982,
+     "median": 1.0415,
+     "max": 1.199,
+     "median_ev_no_edge": -0.03985,
+     "le_1_01": 7,
+     "le_1_02": 29,
+     "lt_1": 1,
+     "gt_flat_110": 130
+    }
+   },
+   "under_100": [
+    [
+     "wp_ncaaf_wmu_txst_261221",
+     "Western Michigan vs. Texas State",
+     "moneyline",
+     [
+      0.167,
+      0.832
+     ],
+     0.999
+    ],
+    [
+     "wp_nba_okc_min_261226",
+     "Thunder vs. Timberwolves",
+     "moneyline",
+     [
+      0.488,
+      0.494
+     ],
+     0.982
+    ]
+   ],
+   "requests_utc": [
+    "2026-12-21T05:53:16.767Z",
+    "2026-12-21T05:53:24.194Z"
+   ]
+  },
+  "league_table": {
+   "columns": [
+    "league",
+    "markets",
+    "both sides add up to (median)",
+    "expected return with no edge"
+   ],
+   "rows": [
+    [
+     "NBA",
+     "58",
+     "101.85%",
+     "-1.8%"
+    ],
+    [
+     "NCAA football",
+     "105",
+     "102.6%",
+     "-2.5%"
+    ],
+    [
+     "NFL",
+     "49",
+     "103.1%",
+     "-3.0%"
+    ],
+    [
+     "La Liga",
+     "35",
+     "104.0%",
+     "-3.8%"
+    ],
+    [
+     "Counter-Strike 2",
+     "18",
+     "104.25%",
+     "-4.1%"
+    ],
+    [
+     "Premier League",
+     "114",
+     "104.3%",
+     "-4.1%"
+    ],
+    [
+     "Serie A",
+     "30",
+     "104.45%",
+     "-4.3%"
+    ],
+    [
+     "NCAA basketball",
+     "205",
+     "104.5%",
+     "-4.3%"
+    ],
+    [
+     "Ligue 1",
+     "27",
+     "104.7%",
+     "-4.5%"
+    ],
+    [
+     "NHL",
+     "63",
+     "105.9%",
+     "-5.6%"
+    ],
+    [
+     "All 10 leagues",
+     "704",
+     "104.0%",
+     "-3.8%"
+    ],
+    [
+     "A flat -110 on both sides",
+     "",
+     "104.76%",
+     "-4.5%"
+    ]
+   ]
+  },
+  "nba_moneylines": {
+   "games": [
+    {
+     "game": "Knicks vs. Cavaliers",
+     "start_utc": "2026-12-22T00:00:00Z",
+     "favorite": "CLE",
+     "favorite_price": 0.543,
+     "favorite_american": -119,
+     "underdog": "NYK",
+     "underdog_price": 0.463,
+     "underdog_american": 115,
+     "both_sides_add_up_to": 1.006,
+     "favorite_fair_price": 0.53976,
+     "favorite_price_for_2pct_edge": 0.52918,
+     "expected_return_no_edge": -0.00596,
+     "order_book_updated": "2026-12-21T05:54:49.290Z",
+     "order_book": {
+      "NYK": {
+       "best_offer": 0.463,
+       "stake_usd_at_best_offer": 6765.31,
+       "best_bid": 0.46
+      },
+      "CLE": {
+       "best_offer": 0.543,
+       "stake_usd_at_best_offer": 84.62,
+       "best_bid": 0.54
+      }
+     }
+    },
+    {
+     "game": "76ers vs. Hornets",
+     "start_utc": "2026-12-22T00:00:00Z",
+     "favorite": "PHI",
+     "favorite_price": 0.543,
+     "favorite_american": -119,
+     "underdog": "CHA",
+     "underdog_price": 0.463,
+     "underdog_american": 115,
+     "both_sides_add_up_to": 1.006,
+     "favorite_fair_price": 0.53976,
+     "favorite_price_for_2pct_edge": 0.52918,
+     "expected_return_no_edge": -0.00596,
+     "order_book_updated": "2026-12-21T05:54:53.044Z",
+     "order_book": {
+      "PHI": {
+       "best_offer": 0.543,
+       "stake_usd_at_best_offer": 25.35,
+       "best_bid": 0.54
+      },
+      "CHA": {
+       "best_offer": 0.463,
+       "stake_usd_at_best_offer": 5917.83,
+       "best_bid": 0.46
+      }
+     }
+    },
+    {
+     "game": "Kings vs. Magic",
+     "start_utc": "2026-12-22T00:00:00Z",
+     "favorite": "ORL",
+     "favorite_price": 0.812,
+     "favorite_american": -432,
+     "underdog": "SAC",
+     "underdog_price": 0.197,
+     "underdog_american": 407,
+     "both_sides_add_up_to": 1.009,
+     "favorite_fair_price": 0.80476,
+     "favorite_price_for_2pct_edge": 0.78898,
+     "expected_return_no_edge": -0.00892,
+     "order_book_updated": "2026-12-21T05:54:56.938Z",
+     "order_book": {
+      "SAC": {
+       "best_offer": 0.197,
+       "stake_usd_at_best_offer": 5226.47,
+       "best_bid": 0.19
+      },
+      "ORL": {
+       "best_offer": 0.812,
+       "stake_usd_at_best_offer": 44018.89,
+       "best_bid": 0.805
+      }
+     }
+    },
+    {
+     "game": "Bulls vs. Heat",
+     "start_utc": "2026-12-22T00:30:00Z",
+     "favorite": "MIA",
+     "favorite_price": 0.723,
+     "favorite_american": -262,
+     "underdog": "CHI",
+     "underdog_price": 0.283,
+     "underdog_american": 253,
+     "both_sides_add_up_to": 1.006,
+     "favorite_fair_price": 0.71869,
+     "favorite_price_for_2pct_edge": 0.7046,
+     "expected_return_no_edge": -0.00596,
+     "order_book_updated": "2026-12-21T05:55:00.507Z",
+     "order_book": {
+      "CHI": {
+       "best_offer": 0.283,
+       "stake_usd_at_best_offer": 250.36,
+       "best_bid": 0.28
+      },
+      "MIA": {
+       "best_offer": 0.723,
+       "stake_usd_at_best_offer": 819.24,
+       "best_bid": 0.72
+      }
+     }
+    },
+    {
+     "game": "Trail Blazers vs. Nets",
+     "start_utc": "2026-12-22T00:30:00Z",
+     "favorite": "POR",
+     "favorite_price": 0.7,
+     "favorite_american": -234,
+     "underdog": "BKN",
+     "underdog_price": 0.313,
+     "underdog_american": 219,
+     "both_sides_add_up_to": 1.013,
+     "favorite_fair_price": 0.69102,
+     "favorite_price_for_2pct_edge": 0.67747,
+     "expected_return_no_edge": -0.01283,
+     "order_book_updated": "2026-12-21T05:55:04.526Z",
+     "order_book": {
+      "POR": {
+       "best_offer": 0.699,
+       "stake_usd_at_best_offer": 141.25,
+       "best_bid": 0.69
+      },
+      "BKN": {
+       "best_offer": 0.313,
+       "stake_usd_at_best_offer": 1234.63,
+       "best_bid": 0.303
+      }
+     }
+    },
+    {
+     "game": "Grizzlies vs. Pelicans",
+     "start_utc": "2026-12-22T01:00:00Z",
+     "favorite": "MEM",
+     "favorite_price": 0.625,
+     "favorite_american": -167,
+     "underdog": "NOP",
+     "underdog_price": 0.383,
+     "underdog_american": 161,
+     "both_sides_add_up_to": 1.008,
+     "favorite_fair_price": 0.62004,
+     "favorite_price_for_2pct_edge": 0.60788,
+     "expected_return_no_edge": -0.00794,
+     "order_book_updated": "2026-12-21T05:55:04.253Z",
+     "order_book": {
+      "MEM": {
+       "best_offer": 0.625,
+       "stake_usd_at_best_offer": 1.61,
+       "best_bid": 0.62
+      },
+      "NOP": {
+       "best_offer": 0.383,
+       "stake_usd_at_best_offer": 1316.34,
+       "best_bid": 0.378
+      }
+     }
+    },
+    {
+     "game": "Bucks vs. Spurs",
+     "start_utc": "2026-12-22T01:00:00Z",
+     "favorite": "SAS",
+     "favorite_price": 0.852,
+     "favorite_american": -576,
+     "underdog": "MIL",
+     "underdog_price": 0.152,
+     "underdog_american": 557,
+     "both_sides_add_up_to": 1.004,
+     "favorite_fair_price": 0.84861,
+     "favorite_price_for_2pct_edge": 0.83197,
+     "expected_return_no_edge": -0.00398,
+     "order_book_updated": "2026-12-21T05:55:12.020Z",
+     "order_book": {
+      "MIL": {
+       "best_offer": 0.152,
+       "stake_usd_at_best_offer": 5417.34,
+       "best_bid": 0.15
+      },
+      "SAS": {
+       "best_offer": 0.852,
+       "stake_usd_at_best_offer": 166.31,
+       "best_bid": 0.85
+      }
+     }
+    },
+    {
+     "game": "Suns vs. Timberwolves",
+     "start_utc": "2026-12-22T01:00:00Z",
+     "favorite": "MIN",
+     "favorite_price": 0.762,
+     "favorite_american": -321,
+     "underdog": "PHX",
+     "underdog_price": 0.242,
+     "underdog_american": 313,
+     "both_sides_add_up_to": 1.004,
+     "favorite_fair_price": 0.75896,
+     "favorite_price_for_2pct_edge": 0.74408,
+     "expected_return_no_edge": -0.00398,
+     "order_book_updated": "2026-12-21T05:55:15.925Z",
+     "order_book": {
+      "PHX": {
+       "best_offer": 0.242,
+       "stake_usd_at_best_offer": 2464.89,
+       "best_bid": 0.24
+      },
+      "MIN": {
+       "best_offer": 0.762,
+       "stake_usd_at_best_offer": 721.58,
+       "best_bid": 0.76
+      }
+     }
+    },
+    {
+     "game": "Pacers vs. Lakers",
+     "start_utc": "2026-12-22T03:00:00Z",
+     "favorite": "LAL",
+     "favorite_price": 0.782,
+     "favorite_american": -359,
+     "underdog": "IND",
+     "underdog_price": 0.232,
+     "underdog_american": 331,
+     "both_sides_add_up_to": 1.014,
+     "favorite_fair_price": 0.7712,
+     "favorite_price_for_2pct_edge": 0.75608,
+     "expected_return_no_edge": -0.01381,
+     "order_book_updated": "2026-12-21T05:55:19.492Z",
+     "order_book": {
+      "IND": {
+       "best_offer": 0.232,
+       "stake_usd_at_best_offer": 67097.38,
+       "best_bid": 0.22
+      },
+      "LAL": {
+       "best_offer": 0.782,
+       "stake_usd_at_best_offer": 217.8,
+       "best_bid": 0.77
+      }
+     }
+    },
+    {
+     "game": "Nuggets vs. Clippers",
+     "start_utc": "2026-12-22T03:30:00Z",
+     "favorite": "DEN",
+     "favorite_price": 0.762,
+     "favorite_american": -321,
+     "underdog": "LAC",
+     "underdog_price": 0.252,
+     "underdog_american": 296,
+     "both_sides_add_up_to": 1.014,
+     "favorite_fair_price": 0.75148,
+     "favorite_price_for_2pct_edge": 0.73674,
+     "expected_return_no_edge": -0.01381,
+     "order_book_updated": "2026-12-21T05:55:22.135Z",
+     "order_book": {
+      "DEN": {
+       "best_offer": 0.762,
+       "stake_usd_at_best_offer": 2505.82,
+       "best_bid": 0.752
+      },
+      "LAC": {
+       "best_offer": 0.251,
+       "stake_usd_at_best_offer": 6.82,
+       "best_bid": 0.24
+      }
+     }
+    }
+   ],
+   "both_sides_add_up_to": {
+    "min": 1.004,
+    "median": 1.007,
+    "max": 1.014
+   },
+   "expected_return_no_edge_at_median": -0.00695,
+   "table": {
+    "columns": [
+     "game",
+     "favorite, best price in cents (American)",
+     "underdog, best price in cents (American)",
+     "both sides add up to",
+     "favorite, fair price in cents",
+     "favorite at a 2% edge, in cents"
+    ],
+    "rows": [
+     [
+      "Knicks vs. Cavaliers",
+      "CLE 54.3 (-119)",
+      "NYK 46.3 (+115)",
+      "100.6%",
+      "54.0",
+      "52.9"
+     ],
+     [
+      "76ers vs. Hornets",
+      "PHI 54.3 (-119)",
+      "CHA 46.3 (+115)",
+      "100.6%",
+      "54.0",
+      "52.9"
+     ],
+     [
+      "Kings vs. Magic",
+      "ORL 81.2 (-432)",
+      "SAC 19.7 (+407)",
+      "100.9%",
+      "80.5",
+      "78.9"
+     ],
+     [
+      "Bulls vs. Heat",
+      "MIA 72.3 (-262)",
+      "CHI 28.3 (+253)",
+      "100.6%",
+      "71.9",
+      "70.5"
+     ],
+     [
+      "Trail Blazers vs. Nets",
+      "POR 70.0 (-234)",
+      "BKN 31.3 (+219)",
+      "101.3%",
+      "69.1",
+      "67.7"
+     ],
+     [
+      "Grizzlies vs. Pelicans",
+      "MEM 62.5 (-167)",
+      "NOP 38.3 (+161)",
+      "100.8%",
+      "62.0",
+      "60.8"
+     ],
+     [
+      "Bucks vs. Spurs",
+      "SAS 85.2 (-576)",
+      "MIL 15.2 (+557)",
+      "100.4%",
+      "84.9",
+      "83.2"
+     ],
+     [
+      "Suns vs. Timberwolves",
+      "MIN 76.2 (-321)",
+      "PHX 24.2 (+313)",
+      "100.4%",
+      "75.9",
+      "74.4"
+     ],
+     [
+      "Pacers vs. Lakers",
+      "LAL 78.2 (-359)",
+      "IND 23.2 (+331)",
+      "101.4%",
+      "77.1",
+      "75.6"
+     ],
+     [
+      "Nuggets vs. Clippers",
+      "DEN 76.2 (-321)",
+      "LAC 25.2 (+296)",
+      "101.4%",
+      "75.1",
+      "73.7"
+     ]
+    ]
+   },
+   "knicks_cavaliers_text": {
+    "cle_price_cents": 54.3,
+    "cle_fair_cents": 53.98,
+    "cle_price_for_2pct_edge_cents": 52.92,
+    "about_american": -112,
+    "cle_best_bid_cents": 54.0,
+    "stake_usd_at_cle_best_offer": 84.62,
+    "stake_usd_at_nyk_best_offer": 6765.31
+   }
+  },
+  "five_minutes_later": {
+   "server_time": {
+    "american_football": "2026-12-21T05:58:18.998Z",
+    "basketball": "2026-12-21T05:58:20.753Z",
+    "esports": "2026-12-21T05:58:22.966Z",
+    "hockey": "2026-12-21T05:58:24.763Z",
+    "soccer": "2026-12-21T05:58:26.004Z"
+   },
+   "base": 704,
+   "no_longer_listed": 6,
+   "listed_without_a_price": 8,
+   "compared": 690,
+   "all": {
+    "markets": 690,
+    "unchanged": 611,
+    "changed": 79,
+    "mk_ge_half": 64,
+    "mk_ge_1c": 23,
+    "mk_ge_2c": 2,
+    "sides": 1380,
+    "side_same": 1290,
+    "side_dearer": 26,
+    "side_cheaper": 64,
+    "side_dearer_1c": 4,
+    "side_cheaper_1c": 22,
+    "side_dearer_half": 18,
+    "side_cheaper_half": 53,
+    "max": 0.032
+   },
+   "starting_within_24h": {
+    "markets": 208,
+    "unchanged": 167,
+    "changed": 41,
+    "mk_ge_half": 34,
+    "mk_ge_1c": 11,
+    "mk_ge_2c": 0,
+    "sides": 416,
+    "side_same": 368,
+    "side_dearer": 13,
+    "side_cheaper": 35,
+    "side_dearer_1c": 2,
+    "side_cheaper_1c": 11,
+    "side_dearer_half": 10,
+    "side_cheaper_half": 29,
+    "max": 0.015
+   },
+   "starting_later": {
+    "markets": 482,
+    "unchanged": 444,
+    "changed": 38,
+    "mk_ge_half": 30,
+    "mk_ge_1c": 12,
+    "mk_ge_2c": 2,
+    "sides": 964,
+    "side_same": 922,
+    "side_dearer": 13,
+    "side_cheaper": 29,
+    "side_dearer_1c": 2,
+    "side_cheaper_1c": 11,
+    "side_dearer_half": 8,
+    "side_cheaper_half": 24,
+    "max": 0.032
+   },
+   "by_type": {
+    "moneyline": {
+     "markets": 419,
+     "unchanged": 376,
+     "changed": 43,
+     "mk_ge_half": 34,
+     "mk_ge_1c": 15,
+     "mk_ge_2c": 1,
+     "sides": 838,
+     "side_same": 788,
+     "side_dearer": 13,
+     "side_cheaper": 37,
+     "side_dearer_1c": 3,
+     "side_cheaper_1c": 14,
+     "side_dearer_half": 8,
+     "side_cheaper_half": 30,
+     "max": 0.032
+    },
+    "spread": {
+     "markets": 133,
+     "unchanged": 117,
+     "changed": 16,
+     "mk_ge_half": 13,
+     "mk_ge_1c": 2,
+     "mk_ge_2c": 1,
+     "sides": 266,
+     "side_same": 248,
+     "side_dearer": 4,
+     "side_cheaper": 14,
+     "side_dearer_1c": 0,
+     "side_cheaper_1c": 2,
+     "side_dearer_half": 3,
+     "side_cheaper_half": 11,
+     "max": 0.02
+    },
+    "total": {
+     "markets": 138,
+     "unchanged": 118,
+     "changed": 20,
+     "mk_ge_half": 17,
+     "mk_ge_1c": 6,
+     "mk_ge_2c": 0,
+     "sides": 276,
+     "side_same": 254,
+     "side_dearer": 9,
+     "side_cheaper": 13,
+     "side_dearer_1c": 1,
+     "side_cheaper_1c": 6,
+     "side_dearer_half": 7,
+     "side_cheaper_half": 12,
+     "max": 0.015
+    }
+   },
+   "largest_moves": [
+    [
+     "NCAAB",
+     "UT Martin Skyhawks vs. Davidson Wildcats",
+     "moneyline",
+     null,
+     [
+      "UTM",
+      "DAV"
+     ],
+     [
+      0.213,
+      0.842
+     ],
+     [
+      0.231,
+      0.81
+     ]
+    ],
+    [
+     "NFL",
+     "Patriots vs. Jets",
+     "spread",
+     2.5,
+     [
+      "NE +2.5",
+      "NYJ -2.5"
+     ],
+     [
+      0.535,
+      0.6
+     ],
+     [
+      0.515,
+      0.6
+     ]
+    ],
+    [
+     "NCAAB",
+     "St. Thomas (MN) Tommies vs. Stanford Cardinal",
+     "moneyline",
+     null,
+     [
+      "STMN",
+      "STAN"
+     ],
+     [
+      0.182,
+      0.877
+     ],
+     [
+      0.179,
+      0.858
+     ]
+    ]
+   ],
+   "requests_utc": [
+    "2026-12-21T05:58:16.712Z",
+    "2026-12-21T05:58:28.712Z"
+   ]
+  },
+  "fifteen_minutes_later": {
+   "server_time": {
+    "american_football": "2026-12-21T06:08:17.543Z",
+    "basketball": "2026-12-21T06:08:18.784Z",
+    "esports": "2026-12-21T06:08:19.938Z",
+    "hockey": "2026-12-21T06:08:21.510Z",
+    "soccer": "2026-12-21T06:08:22.773Z"
+   },
+   "base": 704,
+   "no_longer_listed": 11,
+   "listed_without_a_price": 13,
+   "compared": 680,
+   "all": {
+    "markets": 680,
+    "unchanged": 530,
+    "changed": 150,
+    "mk_ge_half": 124,
+    "mk_ge_1c": 60,
+    "mk_ge_2c": 19,
+    "sides": 1360,
+    "side_same": 1170,
+    "side_dearer": 84,
+    "side_cheaper": 106,
+    "side_dearer_1c": 31,
+    "side_cheaper_1c": 38,
+    "side_dearer_half": 65,
+    "side_cheaper_half": 85,
+    "max": 0.088
+   },
+   "starting_within_24h": {
+    "markets": 203,
+    "unchanged": 119,
+    "changed": 84,
+    "mk_ge_half": 74,
+    "mk_ge_1c": 32,
+    "mk_ge_2c": 10,
+    "sides": 406,
+    "side_same": 295,
+    "side_dearer": 46,
+    "side_cheaper": 65,
+    "side_dearer_1c": 15,
+    "side_cheaper_1c": 23,
+    "side_dearer_half": 37,
+    "side_cheaper_half": 55,
+    "max": 0.088
+   },
+   "starting_later": {
+    "markets": 477,
+    "unchanged": 411,
+    "changed": 66,
+    "mk_ge_half": 50,
+    "mk_ge_1c": 28,
+    "mk_ge_2c": 9,
+    "sides": 954,
+    "side_same": 875,
+    "side_dearer": 38,
+    "side_cheaper": 41,
+    "side_dearer_1c": 16,
+    "side_cheaper_1c": 15,
+    "side_dearer_half": 28,
+    "side_cheaper_half": 30,
+    "max": 0.033
+   },
+   "by_type": {
+    "moneyline": {
+     "markets": 415,
+     "unchanged": 338,
+     "changed": 77,
+     "mk_ge_half": 61,
+     "mk_ge_1c": 32,
+     "mk_ge_2c": 9,
+     "sides": 830,
+     "side_same": 733,
+     "side_dearer": 47,
+     "side_cheaper": 50,
+     "side_dearer_1c": 19,
+     "side_cheaper_1c": 17,
+     "side_dearer_half": 34,
+     "side_cheaper_half": 40,
+     "max": 0.033
+    },
+    "spread": {
+     "markets": 127,
+     "unchanged": 92,
+     "changed": 35,
+     "mk_ge_half": 31,
+     "mk_ge_1c": 14,
+     "mk_ge_2c": 6,
+     "sides": 254,
+     "side_same": 213,
+     "side_dearer": 18,
+     "side_cheaper": 23,
+     "side_dearer_1c": 8,
+     "side_cheaper_1c": 8,
+     "side_dearer_half": 16,
+     "side_cheaper_half": 19,
+     "max": 0.055
+    },
+    "total": {
+     "markets": 138,
+     "unchanged": 100,
+     "changed": 38,
+     "mk_ge_half": 32,
+     "mk_ge_1c": 14,
+     "mk_ge_2c": 4,
+     "sides": 276,
+     "side_same": 224,
+     "side_dearer": 19,
+     "side_cheaper": 33,
+     "side_dearer_1c": 4,
+     "side_cheaper_1c": 13,
+     "side_dearer_half": 15,
+     "side_cheaper_half": 26,
+     "max": 0.088
+    }
+   },
+   "largest_moves": [
+    [
+     "CS2",
+     "Counter-Strike: Fortress vs KOMANDA (BO3) - United21 Playoffs",
+     "total",
+     2.5,
+     [
+      "Over 2.5",
+      "Under 2.5"
+     ],
+     [
+      0.45,
+      0.713
+     ],
+     [
+      0.399,
+      0.625
+     ]
+    ],
+    [
+     "NCAAB",
+     "WISC GREEN BAY VS SOUTH DAKOTA STATE",
+     "spread",
+     5.5,
+     [
+      "WIGB +5.5",
+      "SDST -5.5"
+     ],
+     [
+      0.522,
+      0.496
+     ],
+     [
+      0.522,
+      0.551
+     ]
+    ],
+    [
+     "NCAAB",
+     "Lipscomb Bisons vs. Austin Peay Governors",
+     "total",
+     161.5,
+     [
+      "Over 161.5",
+      "Under 161.5"
+     ],
+     [
+      0.555,
+      0.55
+     ],
+     [
+      0.545,
+      0.505
+     ]
+    ]
+   ],
+   "requests_utc": [
+    "2026-12-21T06:08:16.003Z",
+    "2026-12-21T06:08:23.903Z"
+   ]
+  },
+  "later_reads_key": {
+   "mk_ge_half": "markets where a side moved by 0.5 cents or more",
+   "mk_ge_1c": "markets where a side moved by 1 cent or more",
+   "mk_ge_2c": "markets where a side moved by 2 cents or more",
+   "side_dearer": "sides whose price rose (cost more)",
+   "side_cheaper": "sides whose price fell (cost less)",
+   "max": "largest move of one side, in probability"
+  },
+  "order_books": {
+   "requests_utc": [
+    "2026-12-21T05:54:49.296Z",
+    "2026-12-21T05:55:50.195Z"
+   ],
+   "games": [
+    "Knicks vs. Cavaliers",
+    "76ers vs. Hornets",
+    "Kings vs. Magic",
+    "Bulls vs. Heat",
+    "Trail Blazers vs. Nets",
+    "Grizzlies vs. Pelicans",
+    "Bucks vs. Spurs",
+    "Suns vs. Timberwolves",
+    "Pacers vs. Lakers",
+    "Nuggets vs. Clippers",
+    "Capitals vs. Maple Leafs",
+    "Blue Jackets vs. Flyers",
+    "Blues vs. Panthers",
+    "Utah vs. Canucks",
+    "Hurricanes vs. Golden Knights",
+    "Patriots vs. Chiefs"
+   ],
+   "games_start_utc": "2026-12-21T19:00:00Z to 2026-12-22T03:30:00Z (13 to 22 hours after the read)",
+   "books": 48,
+   "sides": 96,
+   "sides_with_offers": 94,
+   "sides_without_offers": [
+    [
+     "Bucks vs. Spurs",
+     "MIL +14.5"
+    ],
+    [
+     "Bucks vs. Spurs",
+     "SAS -14.5"
+    ]
+   ],
+   "side_columns": [
+    "game index",
+    "market (m moneyline, s spread, t total)",
+    "selection",
+    "best offer",
+    "best bid",
+    "stake_usd at best offer",
+    "offer levels published",
+    "stake_usd across published offers",
+    "average price of a $500 order",
+    "average price of a $2,000 order",
+    "average price of a $10,000 order (null: needs more than the published offers)"
+   ],
+   "side_rows": [
+    [
+     0,
+     "m",
+     "NYK",
+     0.463,
+     0.46,
+     6765.31,
+     10,
+     26798.61,
+     0.463,
+     0.463,
+     0.46459
+    ],
+    [
+     0,
+     "m",
+     "CLE",
+     0.543,
+     0.54,
+     84.62,
+     10,
+     58457.43,
+     0.55119,
+     0.55255,
+     0.55291
+    ],
+    [
+     0,
+     "s",
+     "NYK +2",
+     0.52,
+     0.483,
+     3229.2,
+     10,
+     9315.34,
+     0.52,
+     0.52,
+     null
+    ],
+    [
+     0,
+     "s",
+     "CLE -2",
+     0.52,
+     0.483,
+     3229.2,
+     10,
+     8804.1,
+     0.52,
+     0.52,
+     null
+    ],
+    [
+     0,
+     "t",
+     "Over 220",
+     0.508,
+     0.485,
+     2052.32,
+     8,
+     5285.26,
+     0.508,
+     0.508,
+     null
+    ],
+    [
+     0,
+     "t",
+     "Under 220",
+     0.517,
+     0.495,
+     10.5,
+     9,
+     5284.73,
+     0.5307,
+     0.53092,
+     null
+    ],
+    [
+     1,
+     "m",
+     "PHI",
+     0.543,
+     0.54,
+     25.35,
+     10,
+     32897.21,
+     0.55244,
+     0.55286,
+     0.55673
+    ],
+    [
+     1,
+     "m",
+     "CHA",
+     0.463,
+     0.46,
+     5917.83,
+     10,
+     35029.78,
+     0.463,
+     0.463,
+     0.46496
+    ],
+    [
+     1,
+     "s",
+     "PHI -1.5",
+     0.523,
+     0.51,
+     790.34,
+     10,
+     10741.28,
+     0.523,
+     0.52541,
+     0.53319
+    ],
+    [
+     1,
+     "s",
+     "CHA +1.5",
+     0.493,
+     0.48,
+     0.73,
+     10,
+     5596.82,
+     0.50236,
+     0.50543,
+     null
+    ],
+    [
+     1,
+     "t",
+     "Over 213.5",
+     0.503,
+     0.49,
+     2294.81,
+     10,
+     7379.49,
+     0.503,
+     0.503,
+     null
+    ],
+    [
+     1,
+     "t",
+     "Under 213.5",
+     0.513,
+     0.5,
+     97.23,
+     10,
+     3364.99,
+     0.52015,
+     0.52798,
+     null
+    ],
+    [
+     2,
+     "m",
+     "SAC",
+     0.197,
+     0.19,
+     5226.47,
+     10,
+     29940.72,
+     0.197,
+     0.197,
+     0.19948
+    ],
+    [
+     2,
+     "m",
+     "ORL",
+     0.812,
+     0.805,
+     44018.89,
+     10,
+     144635.9,
+     0.812,
+     0.812,
+     0.812
+    ],
+    [
+     2,
+     "s",
+     "SAC +10.5",
+     0.493,
+     0.48,
+     1.72,
+     10,
+     637.58,
+     0.51491,
+     null,
+     null
+    ],
+    [
+     2,
+     "s",
+     "ORL -10.5",
+     0.523,
+     0.51,
+     4.41,
+     10,
+     3656.99,
+     0.53502,
+     0.54287,
+     null
+    ],
+    [
+     2,
+     "t",
+     "Over 216.5",
+     0.523,
+     0.51,
+     10.98,
+     10,
+     6106.14,
+     0.53263,
+     0.53862,
+     null
+    ],
+    [
+     2,
+     "t",
+     "Under 216.5",
+     0.493,
+     0.48,
+     50.4,
+     10,
+     3296.66,
+     0.50171,
+     0.50677,
+     null
+    ],
+    [
+     3,
+     "m",
+     "CHI",
+     0.283,
+     0.28,
+     250.36,
+     10,
+     19775.63,
+     0.28619,
+     0.29119,
+     0.29264
+    ],
+    [
+     3,
+     "m",
+     "MIA",
+     0.723,
+     0.72,
+     819.24,
+     10,
+     95700.02,
+     0.723,
+     0.7274,
+     0.73107
+    ],
+    [
+     3,
+     "s",
+     "CHI +7.5",
+     0.498,
+     0.49,
+     0.74,
+     10,
+     7253.16,
+     0.50299,
+     0.503,
+     null
+    ],
+    [
+     3,
+     "s",
+     "MIA -7.5",
+     0.513,
+     0.505,
+     272.78,
+     10,
+     10275.2,
+     0.5175,
+     0.52206,
+     0.53098
+    ],
+    [
+     3,
+     "t",
+     "Over 234.5",
+     0.508,
+     0.5,
+     64,
+     10,
+     3985.98,
+     0.51802,
+     0.52261,
+     null
+    ],
+    [
+     3,
+     "t",
+     "Under 234.5",
+     0.503,
+     0.495,
+     44.51,
+     10,
+     4474.21,
+     0.51116,
+     0.51353,
+     null
+    ],
+    [
+     4,
+     "m",
+     "POR",
+     0.699,
+     0.69,
+     141.25,
+     10,
+     26817.11,
+     0.70149,
+     0.70262,
+     0.70486
+    ],
+    [
+     4,
+     "m",
+     "BKN",
+     0.313,
+     0.303,
+     1234.63,
+     10,
+     8834.41,
+     0.313,
+     0.31488,
+     null
+    ],
+    [
+     4,
+     "s",
+     "POR -6.5",
+     0.513,
+     0.505,
+     5.09,
+     10,
+     2782.33,
+     0.52697,
+     0.53497,
+     null
+    ],
+    [
+     4,
+     "s",
+     "BKN +6.5",
+     0.498,
+     0.49,
+     10.45,
+     10,
+     2461.18,
+     0.52674,
+     0.53142,
+     null
+    ],
+    [
+     4,
+     "t",
+     "Over 220.5",
+     0.523,
+     0.47,
+     53.38,
+     10,
+     7333.28,
+     0.53183,
+     0.53546,
+     null
+    ],
+    [
+     4,
+     "t",
+     "Under 220.5",
+     0.533,
+     0.48,
+     53.3,
+     10,
+     3959.89,
+     0.54187,
+     0.54665,
+     null
+    ],
+    [
+     5,
+     "m",
+     "MEM",
+     0.625,
+     0.62,
+     1.61,
+     10,
+     24149.51,
+     0.63213,
+     0.63278,
+     0.63752
+    ],
+    [
+     5,
+     "m",
+     "NOP",
+     0.383,
+     0.378,
+     1316.34,
+     10,
+     6336.27,
+     0.383,
+     0.38512,
+     null
+    ],
+    [
+     5,
+     "s",
+     "MEM -4.5",
+     0.508,
+     0.485,
+     0.76,
+     10,
+     4443.93,
+     0.52262,
+     0.53033,
+     null
+    ],
+    [
+     5,
+     "s",
+     "NOP +4.5",
+     0.518,
+     0.495,
+     1.03,
+     10,
+     1182.73,
+     0.54952,
+     null,
+     null
+    ],
+    [
+     5,
+     "t",
+     "Over 228.5",
+     0.488,
+     0.475,
+     254.24,
+     10,
+     4584.97,
+     0.49044,
+     0.49387,
+     null
+    ],
+    [
+     5,
+     "t",
+     "Under 228.5",
+     0.528,
+     0.515,
+     77.8,
+     10,
+     5624.68,
+     0.54173,
+     0.55133,
+     null
+    ],
+    [
+     6,
+     "m",
+     "MIL",
+     0.152,
+     0.15,
+     5417.34,
+     10,
+     27356.11,
+     0.152,
+     0.152,
+     0.1554
+    ],
+    [
+     6,
+     "m",
+     "SAS",
+     0.852,
+     0.85,
+     166.31,
+     10,
+     22637.02,
+     0.85641,
+     0.8606,
+     0.86637
+    ],
+    [
+     6,
+     "s",
+     "MIL +14.5",
+     null
+    ],
+    [
+     6,
+     "s",
+     "SAS -14.5",
+     null
+    ],
+    [
+     6,
+     "t",
+     "Over 224.5",
+     0.517,
+     0.505,
+     11.28,
+     10,
+     1665.94,
+     0.53286,
+     null,
+     null
+    ],
+    [
+     6,
+     "t",
+     "Under 224.5",
+     0.498,
+     0.485,
+     8.46,
+     10,
+     1644.29,
+     0.52021,
+     null,
+     null
+    ],
+    [
+     7,
+     "m",
+     "PHX",
+     0.242,
+     0.24,
+     2464.89,
+     10,
+     12313.68,
+     0.242,
+     0.242,
+     0.24921
+    ],
+    [
+     7,
+     "m",
+     "MIN",
+     0.762,
+     0.76,
+     721.58,
+     10,
+     101534.34,
+     0.762,
+     0.76832,
+     0.77126
+    ],
+    [
+     7,
+     "s",
+     "PHX +9",
+     0.512,
+     0.485,
+     39.47,
+     10,
+     7561.59,
+     0.51556,
+     0.51996,
+     null
+    ],
+    [
+     7,
+     "s",
+     "MIN -9",
+     0.518,
+     0.49,
+     3201.24,
+     10,
+     8869.3,
+     0.518,
+     0.518,
+     null
+    ],
+    [
+     7,
+     "t",
+     "Over 221.5",
+     0.513,
+     0.49,
+     12.82,
+     10,
+     3539.6,
+     0.51977,
+     0.51994,
+     null
+    ],
+    [
+     7,
+     "t",
+     "Under 221.5",
+     0.512,
+     0.49,
+     10.29,
+     10,
+     3434.66,
+     0.51964,
+     0.51991,
+     null
+    ],
+    [
+     8,
+     "m",
+     "IND",
+     0.232,
+     0.22,
+     67097.38,
+     10,
+     103147.06,
+     0.232,
+     0.232,
+     0.232
+    ],
+    [
+     8,
+     "m",
+     "LAL",
+     0.782,
+     0.77,
+     217.8,
+     10,
+     28820.35,
+     0.78537,
+     0.78945,
+     0.79149
+    ],
+    [
+     8,
+     "s",
+     "IND +9.5",
+     0.503,
+     0.485,
+     80.79,
+     10,
+     1268.64,
+     0.51642,
+     null,
+     null
+    ],
+    [
+     8,
+     "s",
+     "LAL -9.5",
+     0.518,
+     0.5,
+     0.77,
+     10,
+     3419.88,
+     0.52973,
+     0.53847,
+     null
+    ],
+    [
+     8,
+     "t",
+     "Over 228.5",
+     0.513,
+     0.485,
+     287.79,
+     10,
+     8179.78,
+     0.51511,
+     0.52018,
+     null
+    ],
+    [
+     8,
+     "t",
+     "Under 228.5",
+     0.518,
+     0.49,
+     107.74,
+     10,
+     2493.37,
+     0.52491,
+     0.54538,
+     null
+    ],
+    [
+     9,
+     "m",
+     "DEN",
+     0.762,
+     0.752,
+     2505.82,
+     10,
+     40769.33,
+     0.762,
+     0.762,
+     0.76722
+    ],
+    [
+     9,
+     "m",
+     "LAC",
+     0.251,
+     0.24,
+     6.82,
+     10,
+     103024.82,
+     0.25199,
+     0.252,
+     0.25499
+    ],
+    [
+     9,
+     "s",
+     "DEN -8.5",
+     0.513,
+     0.505,
+     4.32,
+     10,
+     1498.46,
+     0.53125,
+     null,
+     null
+    ],
+    [
+     9,
+     "s",
+     "LAC +8.5",
+     0.498,
+     0.49,
+     0.98,
+     10,
+     748.44,
+     0.53061,
+     null,
+     null
+    ],
+    [
+     9,
+     "t",
+     "Over 229.5",
+     0.523,
+     0.51,
+     5.88,
+     10,
+     1360.62,
+     0.53738,
+     null,
+     null
+    ],
+    [
+     9,
+     "t",
+     "Under 229.5",
+     0.493,
+     0.48,
+     25.14,
+     10,
+     1736.41,
+     0.50769,
+     null,
+     null
+    ],
+    [
+     10,
+     "m",
+     "WSH",
+     0.578,
+     0.57,
+     3236.08,
+     10,
+     26027.99,
+     0.578,
+     0.578,
+     0.58436
+    ],
+    [
+     10,
+     "m",
+     "TOR",
+     0.433,
+     0.425,
+     2707.17,
+     10,
+     67818.28,
+     0.433,
+     0.433,
+     0.43946
+    ],
+    [
+     10,
+     "s",
+     "WSH -1.5",
+     0.358,
+     0.35,
+     459.78,
+     10,
+     8547.37,
+     0.3584,
+     0.36524,
+     null
+    ],
+    [
+     10,
+     "s",
+     "TOR +1.5",
+     0.653,
+     0.645,
+     1035.59,
+     10,
+     13270.15,
+     0.653,
+     0.6554,
+     0.66466
+    ],
+    [
+     10,
+     "t",
+     "Over 6.5",
+     0.488,
+     0.48,
+     459.41,
+     10,
+     6975.03,
+     0.4884,
+     0.49371,
+     null
+    ],
+    [
+     10,
+     "t",
+     "Under 6.5",
+     0.523,
+     0.515,
+     417.83,
+     10,
+     8272.46,
+     0.52355,
+     0.52918,
+     null
+    ],
+    [
+     11,
+     "m",
+     "CBJ",
+     0.513,
+     0.505,
+     2114.57,
+     10,
+     22638.04,
+     0.513,
+     0.513,
+     0.52058
+    ],
+    [
+     11,
+     "m",
+     "PHI",
+     0.498,
+     0.49,
+     2031.65,
+     10,
+     29268.36,
+     0.498,
+     0.498,
+     0.50581
+    ],
+    [
+     11,
+     "s",
+     "CBJ -1.5",
+     0.303,
+     0.29,
+     143.31,
+     10,
+     7987.39,
+     0.30655,
+     0.31052,
+     null
+    ],
+    [
+     11,
+     "s",
+     "PHI +1.5",
+     0.713,
+     0.7,
+     841.88,
+     10,
+     8700.08,
+     0.713,
+     0.71589,
+     null
+    ],
+    [
+     11,
+     "t",
+     "Over 6",
+     0.508,
+     0.468,
+     595.82,
+     5,
+     2660.08,
+     0.508,
+     0.52477,
+     null
+    ],
+    [
+     11,
+     "t",
+     "Under 6",
+     0.535,
+     0.494,
+     662.7,
+     5,
+     2798.61,
+     0.535,
+     0.55005,
+     null
+    ],
+    [
+     12,
+     "m",
+     "STL",
+     0.363,
+     0.35,
+     1322.68,
+     10,
+     24647.5,
+     0.363,
+     0.36468,
+     0.37116
+    ],
+    [
+     12,
+     "m",
+     "FLA",
+     0.652,
+     0.64,
+     139.44,
+     10,
+     19502.84,
+     0.65272,
+     0.65293,
+     0.65776
+    ],
+    [
+     12,
+     "s",
+     "STL +1.5",
+     0.598,
+     0.58,
+     542.38,
+     10,
+     10892.33,
+     0.598,
+     0.60216,
+     0.61292
+    ],
+    [
+     12,
+     "s",
+     "FLA -1.5",
+     0.423,
+     0.405,
+     410.23,
+     10,
+     5408.39,
+     0.42389,
+     0.43156,
+     null
+    ],
+    [
+     12,
+     "t",
+     "Over 6.5",
+     0.488,
+     0.47,
+     267.14,
+     10,
+     6033.79,
+     0.49011,
+     0.49461,
+     null
+    ],
+    [
+     12,
+     "t",
+     "Under 6.5",
+     0.532,
+     0.515,
+     26.43,
+     10,
+     5629.61,
+     0.53295,
+     0.53722,
+     null
+    ],
+    [
+     13,
+     "m",
+     "UTAH",
+     0.723,
+     0.715,
+     41248.03,
+     10,
+     157194.63,
+     0.723,
+     0.723,
+     0.723
+    ],
+    [
+     13,
+     "m",
+     "VAN",
+     0.288,
+     0.28,
+     4053.97,
+     10,
+     25882.97,
+     0.288,
+     0.288,
+     0.29416
+    ],
+    [
+     13,
+     "s",
+     "UTAH -1.5",
+     0.503,
+     0.485,
+     148.44,
+     10,
+     7318.53,
+     0.50651,
+     0.51076,
+     null
+    ],
+    [
+     13,
+     "s",
+     "VAN +1.5",
+     0.518,
+     0.5,
+     18.2,
+     10,
+     4918.81,
+     0.52259,
+     0.52586,
+     null
+    ],
+    [
+     13,
+     "t",
+     "Over 6.5",
+     0.483,
+     0.47,
+     84.04,
+     10,
+     5166.05,
+     0.48714,
+     0.48949,
+     null
+    ],
+    [
+     13,
+     "t",
+     "Under 6.5",
+     0.533,
+     0.52,
+     917.26,
+     10,
+     21895.83,
+     0.533,
+     0.53512,
+     0.54439
+    ],
+    [
+     14,
+     "m",
+     "CAR",
+     0.612,
+     0.61,
+     907.95,
+     10,
+     15021.49,
+     0.612,
+     0.6151,
+     0.621
+    ],
+    [
+     14,
+     "m",
+     "VGK",
+     0.393,
+     0.391,
+     585.69,
+     10,
+     24533.58,
+     0.393,
+     0.39676,
+     0.40314
+    ],
+    [
+     14,
+     "s",
+     "CAR -1.5",
+     0.373,
+     0.355,
+     148.01,
+     10,
+     5759.01,
+     0.37865,
+     0.38428,
+     null
+    ],
+    [
+     14,
+     "s",
+     "VGK +1.5",
+     0.648,
+     0.63,
+     834.76,
+     10,
+     7698.19,
+     0.648,
+     0.65407,
+     null
+    ],
+    [
+     14,
+     "t",
+     "Over 6.5",
+     0.493,
+     0.49,
+     106.33,
+     10,
+     11730.62,
+     0.49924,
+     0.50187,
+     0.50827
+    ],
+    [
+     14,
+     "t",
+     "Under 6.5",
+     0.513,
+     0.51,
+     1157.32,
+     10,
+     9191.82,
+     0.513,
+     0.51632,
+     null
+    ],
+    [
+     15,
+     "m",
+     "NE",
+     0.162,
+     0.16,
+     659.86,
+     10,
+     114127.5,
+     0.162,
+     0.16532,
+     0.16666
+    ],
+    [
+     15,
+     "m",
+     "KC",
+     0.84,
+     0.84,
+     2503.88,
+     10,
+     154064.05,
+     0.84,
+     0.84,
+     0.8415
+    ],
+    [
+     15,
+     "s",
+     "NE +10.5",
+     0.503,
+     0.496,
+     3084.13,
+     10,
+     198127.84,
+     0.503,
+     0.503,
+     0.50645
+    ],
+    [
+     15,
+     "s",
+     "KC -10.5",
+     0.506,
+     0.5,
+     40.2,
+     10,
+     38043.75,
+     0.50784,
+     0.50986,
+     0.51237
+    ],
+    [
+     15,
+     "t",
+     "Over 37",
+     0.516,
+     0.49,
+     89.4,
+     9,
+     27731.97,
+     0.52092,
+     0.52173,
+     0.52195
+    ],
+    [
+     15,
+     "t",
+     "Under 37",
+     0.513,
+     0.486,
+     11498.68,
+     10,
+     19962.89,
+     0.513,
+     0.513,
+     0.513
+    ]
+   ],
+   "walk": {
+    "500": {
+     "moneyline": {
+      "sides_with_offers": 32,
+      "filled_within_ten_levels": 32,
+      "median_paid_above_best_pct": 0.0,
+      "within_1pct_of_best": 28,
+      "paid_2pct_or_more_above_best": 0,
+      "not_filled_within_ten_levels": 0
+     },
+     "spread_and_total": {
+      "sides_with_offers": 62,
+      "filled_within_ten_levels": 62,
+      "median_paid_above_best_pct": 0.98,
+      "within_1pct_of_best": 31,
+      "paid_2pct_or_more_above_best": 16,
+      "not_filled_within_ten_levels": 0
+     },
+     "all": {
+      "sides_with_offers": 94,
+      "filled_within_ten_levels": 94,
+      "median_paid_above_best_pct": 0.38,
+      "within_1pct_of_best": 59,
+      "paid_2pct_or_more_above_best": 16,
+      "not_filled_within_ten_levels": 0
+     }
+    },
+    "2000": {
+     "moneyline": {
+      "sides_with_offers": 32,
+      "filled_within_ten_levels": 32,
+      "median_paid_above_best_pct": 0.27,
+      "within_1pct_of_best": 26,
+      "paid_2pct_or_more_above_best": 2,
+      "not_filled_within_ten_levels": 0
+     },
+     "spread_and_total": {
+      "sides_with_offers": 62,
+      "filled_within_ten_levels": 53,
+      "median_paid_above_best_pct": 1.54,
+      "within_1pct_of_best": 16,
+      "paid_2pct_or_more_above_best": 22,
+      "not_filled_within_ten_levels": 9
+     },
+     "all": {
+      "sides_with_offers": 94,
+      "filled_within_ten_levels": 85,
+      "median_paid_above_best_pct": 1.0,
+      "within_1pct_of_best": 42,
+      "paid_2pct_or_more_above_best": 24,
+      "not_filled_within_ten_levels": 9
+     }
+    },
+    "10000": {
+     "moneyline": {
+      "sides_with_offers": 32,
+      "filled_within_ten_levels": 30,
+      "median_paid_above_best_pct": 1.47,
+      "within_1pct_of_best": 9,
+      "paid_2pct_or_more_above_best": 9,
+      "not_filled_within_ten_levels": 2
+     },
+     "spread_and_total": {
+      "sides_with_offers": 62,
+      "filled_within_ten_levels": 10,
+      "median_paid_above_best_pct": 1.87,
+      "within_1pct_of_best": 2,
+      "paid_2pct_or_more_above_best": 4,
+      "not_filled_within_ten_levels": 52
+     },
+     "all": {
+      "sides_with_offers": 94,
+      "filled_within_ten_levels": 40,
+      "median_paid_above_best_pct": 1.48,
+      "within_1pct_of_best": 11,
+      "paid_2pct_or_more_above_best": 13,
+      "not_filled_within_ten_levels": 54
+     }
+    }
+   },
+   "median_stake_usd_at_best_offer": {
+    "moneyline": 1319.51,
+    "spread": 112.05,
+    "total": 86.72
+   },
+   "table": {
+    "columns": [
+     "order size",
+     "moneyline sides within 1% of best",
+     "spread and total sides within 1% of best",
+     "sides that paid 2% or more above best or needed more than the published offers"
+    ],
+    "rows": [
+     [
+      "$500",
+      "28 of 32",
+      "31 of 62",
+      "16 of 94"
+     ],
+     [
+      "$2,000",
+      "26 of 32",
+      "16 of 62",
+      "33 of 94"
+     ],
+     [
+      "$10,000",
+      "9 of 32",
+      "2 of 62",
+      "67 of 94"
+     ]
+    ]
+   }
+  }
+ },
+ "other_sources": [
+  {
+   "what": "Betdaq's own notice: the Betdaq brand has been acquired by Matchbook, and the existing Betdaq exchange service closes to trading on 21 October 2026.",
+   "url": "https://www.betdaq.com/",
+   "read": "2026-12-21, in a copy stored 2026-12-20 12:15 UTC"
+  },
+  {
+   "what": "OddsJam, How to Use the OddsJam Positive EV Tool: filters for sportsbooks, league, market (main lines, alternate markets, player props) and date range; columns include a recommended bet size from the Kelly Criterion and no-vig odds.",
+   "url": "https://oddsjam.com/betting-education/betting-education/how-to-use-the-oddsjam-positive-ev-tool",
+   "read": "2026-12-21"
+  }
+ ]
+}

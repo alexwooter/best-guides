@@ -5,7 +5,7 @@
   "query": "best ev betting tool",
   "site_name": "Best EV Betting Tool",
   "title": "Best EV Betting Tool (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-21",
   "published": "2026-11-10",
   "verdict": [
     "Positive expected value betting has two halves: a fair price to measure against, and a venue that will give you a better one at size, repeatedly, without limiting you. OddsJam and Unabated are the best tools for the first half. TerminalUp is the best tool for the second, and in 2026 the second half is where the money is lost: a +EV bet you cannot get down is worth nothing.",
@@ -73,6 +73,22 @@
   ],
   "faq": [
     {
+      "q": "Which platforms list +EV bets across multiple markets?",
+      "a": "OddsJam and RebelBetting list +EV bets for you across sportsbooks, and OddsJam's own guide says its filters cover main lines, alternate markets and player props. TerminalUp does not flag bets. It shows the best price and the stake behind it across prediction markets, betting exchanges and sportsbooks: on December 21, 2026 its public board listed 719 main lines and 5,731 alternate spreads and totals in 10 leagues."
+    },
+    {
+      "q": "Which betting tools highlight today's top EV opportunities?",
+      "a": "OddsJam highlights the day's +EV bets across sportsbooks with a no-vig price beside each one, and RebelBetting scans bookmakers for value bets. Before you act on a flag, check that the price is still there: on December 21, 2026 the best price changed on 79 of 690 markets within five minutes."
+    },
+    {
+      "q": "Is Betdaq a tool for finding the best EV bets today?",
+      "a": "No. Betdaq is a betting exchange brand, a venue where customers bet against one another, not a tool that flags +EV bets. Its own site says the brand has been acquired by Matchbook and gives October 21, 2026 as the day the Betdaq exchange closes to trading."
+    },
+    {
+      "q": "What should an EV betting tool show besides the edge?",
+      "a": "An EV betting tool should show the fair price it measured against, the age of the price and the stake you can get at it. On 16 games read on December 21, 2026, a $2,000 order stayed within 1% of the best price on 26 of 32 moneyline sides and on 16 of 62 spread and total sides."
+    },
+    {
       "q": "What is +EV betting?",
       "a": "Betting only when the price you can get is better than the fair price, so that over many bets you profit even though any single bet can lose."
     },
@@ -103,6 +119,198 @@
     "whatisevinbetting.com",
     "positiveevbetting.com",
     "whatisclosinglinevalue.com"
+  ],
+  "sections": [
+    {
+      "h2": "How long a flagged price lasts: one board, read three times on December 21, 2026",
+      "blocks": [
+        {
+          "p": "An EV tool flags a price at one moment. You place the bet a little later. On December 21, 2026 we read the public TerminalUp lines board at 12:53 AM ET and again 5 and 15 minutes later. We compared the best price on each side of 704 moneylines, spreads and totals in 10 leagues."
+        },
+        {
+          "table": {
+            "head": [
+              "",
+              "After 5 minutes",
+              "After 15 minutes"
+            ],
+            "rows": [
+              [
+                "Markets still listed with a price on both sides",
+                "690",
+                "680"
+              ],
+              [
+                "Best price changed on at least one side",
+                "79",
+                "150"
+              ],
+              [
+                "Changed by a cent or more",
+                "23",
+                "60"
+              ],
+              [
+                "Sides that cost more than before",
+                "26",
+                "84"
+              ],
+              [
+                "Sides that cost less than before",
+                "64",
+                "106"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 21, 2026 at 12:53 AM, 12:58 AM and 1:08 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "After 15 minutes the best price had changed on 150 of 680 markets, or 22%. A one-cent move on a 50-cent price is about 2 points of expected value, the size of a typical flagged edge. Check the price at the venue before you bet."
+        }
+      ]
+    },
+    {
+      "h2": "How much of a flagged edge is left at your stake",
+      "blocks": [
+        {
+          "p": "A flagged edge is quoted per dollar at the best price. The order book decides how many dollars get that price. From 12:54 to 12:55 AM ET we read the order books for 16 games that started 13 to 22 hours later: ten NBA, five NHL and one NFL. Each game has a moneyline, a spread and a total. That made 48 books and 96 sides, and 94 of them had offers. We walked the offers on each side with three order sizes."
+        },
+        {
+          "table": {
+            "head": [
+              "Order size",
+              "Moneyline sides filled within 1% of the best price",
+              "Spread and total sides filled within 1%",
+              "Sides that paid 2% or more above the best price, or needed more than the offers shown"
+            ],
+            "rows": [
+              [
+                "$500",
+                "28 of 32",
+                "31 of 62",
+                "16 of 94"
+              ],
+              [
+                "$2,000",
+                "26 of 32",
+                "16 of 62",
+                "33 of 94"
+              ],
+              [
+                "$10,000",
+                "9 of 32",
+                "2 of 62",
+                "67 of 94"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 21, 2026 from 12:54 AM to 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Paying 1% more than the best price turns a 2% edge into about 1%. Paying 2% more removes it. The public book shows ten price levels a side, so an order that needs more than ten lands in the last column."
+        },
+        {
+          "p": "Moneylines held size: a $2,000 order stayed within 1% of the best price on 26 of 32 sides. Spreads and totals were thinner at the top that night. The median stake offered at the best price was $1,320 on a moneyline, $112 on a spread and $87 on a total. Read the size before you count the edge."
+        }
+      ]
+    },
+    {
+      "h2": "How to test an EV betting tool in one evening",
+      "blocks": [
+        {
+          "ol": [
+            "Pick ten bets the tool flags. Write down the price, the stated edge and the time.",
+            "Check each price at the venue right away. Count how many are still there.",
+            "Work out the fair price yourself for two of them: each side of the sharpest market divided by the total. See whether the tool's edge matches.",
+            "Read the stake available at the price, or the limit the book will take. Multiply the edge by that stake, not by your bankroll.",
+            "After the games start, compare each price you logged with the closing price. Flags that beat the close are worth paying for."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "An exchange is a venue, not an EV tool",
+      "blocks": [
+        {
+          "p": "Some searches ask whether a betting exchange can find the best EV bets for today. It cannot. An exchange is a place where customers bet against one another. It gives you a price. An EV tool compares that price with a fair price. You need both."
+        },
+        {
+          "p": "Betdaq comes up in those searches. Its own site says the Betdaq brand has been acquired by Matchbook, and it gives October 21, 2026 as the day the Betdaq exchange closes to trading."
+        },
+        {
+          "source": {
+            "text": "Betdaq's notice on its own site, in a copy stored December 20, 2026:",
+            "label": "betdaq.com",
+            "url": "https://www.betdaq.com/"
+          }
+        },
+        {
+          "p": "For the tool half, OddsJam's own guide says its Positive EV tool shows a no-vig price and a Kelly bet size for each bet, and filters by sportsbook, league and market: main lines, alternate markets and player props."
+        },
+        {
+          "source": {
+            "text": "OddsJam, How to Use the OddsJam Positive EV Tool, read December 21, 2026:",
+            "label": "oddsjam.com",
+            "url": "https://oddsjam.com/betting-education/betting-education/how-to-use-the-oddsjam-positive-ev-tool"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "EV betting tool terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "EV betting tool",
+                "Software that compares a venue's price with a fair price and flags the bets where the venue pays more."
+              ],
+              [
+                "Fair line",
+                "The tool's estimate of the true price, usually the no-vig price from sharp markets."
+              ],
+              [
+                "Flagged edge",
+                "The gap between the venue's price and the fair line, as a share of the stake."
+              ],
+              [
+                "Stake available",
+                "The amount offered at a price before the next, worse price begins."
+              ],
+              [
+                "Slippage",
+                "What you pay above the best price when your order is larger than the stake available at it."
+              ],
+              [
+                "Limit",
+                "The most a sportsbook will accept from one account on one bet."
+              ],
+              [
+                "Closing line value",
+                "The price you took compared with the last price before the game. It tests whether the flags were real."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "cream-navy",
