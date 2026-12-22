@@ -1,0 +1,2135 @@
+{
+ "note": "Figures quoted on bestsportsbettingapi.com and bestsportsarbitragetool.com on 2026-12-22. Read from the public TerminalUp lines board in a browser, at most one request a second (187 requests from 12:54 AM to 1:09 AM ET). A snapshot of current state at the times given; not a forecast and not a guarantee of fill.",
+ "terminalup_lines_board": {
+  "source": "https://odds.terminalup.com/lines/board?sport=<key>, https://odds.terminalup.com/lines/book/<market_id> and https://odds.terminalup.com/lines/alternates/<event_id> (public, keyless). Docs: https://odds.terminalup.com/docs/lines",
+  "line_set": "public",
+  "sandbox": false,
+  "read_et": {
+   "board_first_read": "2026-12-22 12:54 AM ET",
+   "order_books_30_tightest_markets": "2026-12-22 12:55 AM ET",
+   "raptors_wizards_book_and_alternates": "2026-12-22 12:56 AM ET",
+   "conditional_polls_basketball": "2026-12-22 12:56 to 12:59 AM ET",
+   "board_minute_reads": "2026-12-22 12:55 AM to 1:04 AM ET, one a minute, then 1:09 AM ET",
+   "order_books_later": "2026-12-22 12:59 AM, 1:04 AM and 1:09 AM ET"
+  },
+  "method": "Prices are the probability the board publishes for each outcome: the best available price after fees, as a share of a $1 payout (0.498 is 49.8 cents). American prices are the board's own. Both sides add up to: the sum of the two published probabilities of one market, over markets with a price on both sides (none added up to less than 0.9). Under 100%: sum below 1. From 100% to 101%: sum from 1 to 1.01. Order books: the published offers for an outcome, best first, at most ten levels. Stake that fit under 100%: pair the offers on the two sides, best first, while the pair's two prices add up to less than 1; contracts paired is the smaller of the two offers at each step; stake is contracts times the pair's sum; profit is contracts times (1 minus the sum). Steps are [price side a, price side b, sum, contracts, profit]. Minute reads: each later read is compared with the first by market id, over markets priced on both sides in both; a market changed when either side's probability differs; by a cent or more when either side moved by 0.01 or more. first_six order: Rams-Seahawks moneyline, Rams-Seahawks spread, Canadiens-Blue Jackets, Spurs-Knicks, Timberwolves-Bucks, Trail Blazers-Celtics. Conditional polls: one board polled with If-None-Match; a price change counts markets priced on both sides in two consecutive responses whose probability differs on either side; a 304 counts as no change. JSON characters: length of the response body as text.",
+  "first_read": {
+   "started": "2026-12-22T05:54:19.464Z",
+   "finished": "2026-12-22T05:54:31.117Z",
+   "sports_on_list": 10,
+   "sports_with_events": 5,
+   "sports": {
+    "american_football": {
+     "name": "American football",
+     "events": 61,
+     "leagues": [
+      "NCAAF",
+      "NFL"
+     ],
+     "listed": 159,
+     "priced": 155,
+     "unpriced": 4,
+     "alternate_spreads": 1507,
+     "alternate_totals": 1452,
+     "json_characters": 63179,
+     "server_time": "2026-12-22T05:54:20.737Z"
+    },
+    "basketball": {
+     "name": "Basketball",
+     "events": 136,
+     "leagues": [
+      "NBA",
+      "NCAAB"
+     ],
+     "listed": 306,
+     "priced": 292,
+     "unpriced": 14,
+     "alternate_spreads": 2171,
+     "alternate_totals": 2464,
+     "json_characters": 126434,
+     "server_time": "2026-12-22T05:54:19.214Z"
+    },
+    "esports": {
+     "name": "Counter-Strike",
+     "events": 10,
+     "leagues": [
+      "CS2"
+     ],
+     "listed": 17,
+     "priced": 16,
+     "unpriced": 1,
+     "alternate_spreads": 0,
+     "alternate_totals": 1,
+     "json_characters": 8499,
+     "server_time": "2026-12-22T05:54:21.801Z"
+    },
+    "hockey": {
+     "name": "Hockey",
+     "events": 36,
+     "leagues": [
+      "NHL"
+     ],
+     "listed": 58,
+     "priced": 56,
+     "unpriced": 2,
+     "alternate_spreads": 79,
+     "alternate_totals": 108,
+     "json_characters": 24918,
+     "server_time": "2026-12-22T05:54:23.474Z"
+    },
+    "soccer": {
+     "name": "Soccer",
+     "events": 67,
+     "leagues": [
+      "EPL",
+      "LALIGA",
+      "LIGUE1",
+      "SERIEA"
+     ],
+     "listed": 231,
+     "priced": 225,
+     "unpriced": 6,
+     "alternate_spreads": 78,
+     "alternate_totals": 114,
+     "json_characters": 89910,
+     "server_time": "2026-12-22T05:54:24.739Z"
+    },
+    "baseball": {
+     "name": "Baseball",
+     "events": 0,
+     "leagues": [],
+     "listed": 0,
+     "priced": 0,
+     "unpriced": 0,
+     "alternate_spreads": 0,
+     "alternate_totals": 0,
+     "json_characters": 654,
+     "server_time": "2026-12-22T05:54:25.801Z"
+    },
+    "dota_2": {
+     "name": "Dota 2",
+     "events": 0,
+     "leagues": [],
+     "listed": 0,
+     "priced": 0,
+     "unpriced": 0,
+     "alternate_spreads": 0,
+     "alternate_totals": 0,
+     "json_characters": 652,
+     "server_time": "2026-12-22T05:54:27.319Z"
+    },
+    "league_of_legends": {
+     "name": "League of Legends",
+     "events": 0,
+     "leagues": [],
+     "listed": 0,
+     "priced": 0,
+     "unpriced": 0,
+     "alternate_spreads": 0,
+     "alternate_totals": 0,
+     "json_characters": 663,
+     "server_time": "2026-12-22T05:54:28.601Z"
+    },
+    "mma": {
+     "name": "UFC",
+     "events": 0,
+     "leagues": [],
+     "listed": 0,
+     "priced": 0,
+     "unpriced": 0,
+     "alternate_spreads": 0,
+     "alternate_totals": 0,
+     "json_characters": 649,
+     "server_time": "2026-12-22T05:54:29.801Z"
+    },
+    "tennis": {
+     "name": "Tennis",
+     "events": 0,
+     "leagues": [],
+     "listed": 0,
+     "priced": 0,
+     "unpriced": 0,
+     "alternate_spreads": 0,
+     "alternate_totals": 0,
+     "json_characters": 652,
+     "server_time": "2026-12-22T05:54:31.107Z"
+    }
+   },
+   "totals_five_active": {
+    "events": 310,
+    "listed": 771,
+    "priced": 744,
+    "unpriced": 27,
+    "alternates": 7974,
+    "json_characters": 312940
+   },
+   "listed_by_status": {
+    "open|fresh|priced": 460,
+    "open|confirmed|priced": 284,
+    "open|fresh|unpriced": 1,
+    "stale|expired|unpriced": 25,
+    "stale|none|unpriced": 1
+   },
+   "listed_by_type": {
+    "moneyline": 427,
+    "spread": 170,
+    "total": 174
+   },
+   "leagues": 10,
+   "sum_all": {
+    "n": 744,
+    "min": 0.986,
+    "median": 1.036,
+    "max": 1.198,
+    "lt_1": 6,
+    "le_1_01": 54,
+    "band_1_to_1_01": 48,
+    "le_1_02": 195
+   },
+   "sum_by_group": {
+    "NFL": {
+     "n": 59,
+     "min": 0.986,
+     "median": 1.016,
+     "max": 1.134,
+     "lt_1": 2,
+     "le_1_01": 13,
+     "band_1_to_1_01": 11,
+     "le_1_02": 33
+    },
+    "NBA": {
+     "n": 49,
+     "min": 0.996,
+     "median": 1.018,
+     "max": 1.178,
+     "lt_1": 3,
+     "le_1_01": 6,
+     "band_1_to_1_01": 3,
+     "le_1_02": 25
+    },
+    "NHL": {
+     "n": 56,
+     "min": 0.996,
+     "median": 1.016,
+     "max": 1.085,
+     "lt_1": 1,
+     "le_1_01": 4,
+     "band_1_to_1_01": 3,
+     "le_1_02": 29
+    },
+    "NCAAF": {
+     "n": 96,
+     "min": 1.004,
+     "median": 1.021,
+     "max": 1.054,
+     "lt_1": 0,
+     "le_1_01": 7,
+     "band_1_to_1_01": 7,
+     "le_1_02": 42
+    },
+    "NCAAB": {
+     "n": 243,
+     "min": 1.002,
+     "median": 1.036,
+     "max": 1.198,
+     "lt_1": 0,
+     "le_1_01": 18,
+     "band_1_to_1_01": 18,
+     "le_1_02": 36
+    },
+    "soccer_four_leagues": {
+     "n": 225,
+     "min": 1.009,
+     "median": 1.043,
+     "max": 1.178,
+     "lt_1": 0,
+     "le_1_01": 6,
+     "band_1_to_1_01": 6,
+     "le_1_02": 25
+    },
+    "CS2": {
+     "n": 16,
+     "min": 1.016,
+     "median": 1.036,
+     "max": 1.177,
+     "lt_1": 0,
+     "le_1_01": 0,
+     "band_1_to_1_01": 0,
+     "le_1_02": 5
+    }
+   },
+   "sum_by_league": {
+    "NBA": {
+     "n": 49,
+     "min": 0.996,
+     "median": 1.018,
+     "max": 1.178,
+     "lt_1": 3,
+     "le_1_01": 6,
+     "band_1_to_1_01": 3,
+     "le_1_02": 25
+    },
+    "NCAAB": {
+     "n": 243,
+     "min": 1.002,
+     "median": 1.036,
+     "max": 1.198,
+     "lt_1": 0,
+     "le_1_01": 18,
+     "band_1_to_1_01": 18,
+     "le_1_02": 36
+    },
+    "NCAAF": {
+     "n": 96,
+     "min": 1.004,
+     "median": 1.021,
+     "max": 1.054,
+     "lt_1": 0,
+     "le_1_01": 7,
+     "band_1_to_1_01": 7,
+     "le_1_02": 42
+    },
+    "NFL": {
+     "n": 59,
+     "min": 0.986,
+     "median": 1.016,
+     "max": 1.134,
+     "lt_1": 2,
+     "le_1_01": 13,
+     "band_1_to_1_01": 11,
+     "le_1_02": 33
+    },
+    "CS2": {
+     "n": 16,
+     "min": 1.016,
+     "median": 1.036,
+     "max": 1.177,
+     "lt_1": 0,
+     "le_1_01": 0,
+     "band_1_to_1_01": 0,
+     "le_1_02": 5
+    },
+    "NHL": {
+     "n": 56,
+     "min": 0.996,
+     "median": 1.016,
+     "max": 1.085,
+     "lt_1": 1,
+     "le_1_01": 4,
+     "band_1_to_1_01": 3,
+     "le_1_02": 29
+    },
+    "EPL": {
+     "n": 131,
+     "min": 1.009,
+     "median": 1.044,
+     "max": 1.178,
+     "lt_1": 0,
+     "le_1_01": 6,
+     "band_1_to_1_01": 6,
+     "le_1_02": 24
+    },
+    "LALIGA": {
+     "n": 30,
+     "min": 1.017,
+     "median": 1.0415,
+     "max": 1.06,
+     "lt_1": 0,
+     "le_1_01": 0,
+     "band_1_to_1_01": 0,
+     "le_1_02": 1
+    },
+    "LIGUE1": {
+     "n": 25,
+     "min": 1.027,
+     "median": 1.042,
+     "max": 1.06,
+     "lt_1": 0,
+     "le_1_01": 0,
+     "band_1_to_1_01": 0,
+     "le_1_02": 0
+    },
+    "SERIEA": {
+     "n": 39,
+     "min": 1.022,
+     "median": 1.044,
+     "max": 1.069,
+     "lt_1": 0,
+     "le_1_01": 0,
+     "band_1_to_1_01": 0,
+     "le_1_02": 0
+    }
+   }
+  },
+  "under_100_at_first_read": [
+   {
+    "market_id": "wp_nfl_lar_sea_261226",
+    "league": "NFL",
+    "event": "Rams vs. Seahawks",
+    "type": "moneyline",
+    "line": null,
+    "selections": [
+     "LAR",
+     "SEA"
+    ],
+    "start_time": "2026-12-26T01:15:00Z",
+    "board_probability": [
+     0.328,
+     0.658
+    ],
+    "board_american": [
+     204,
+     -193
+    ],
+    "board_sum": 0.986,
+    "book": {
+     "read": "2026-12-22T05:55:14.783Z",
+     "server_time": "2026-12-22T05:55:14.776Z",
+     "status": "open",
+     "freshness": "fresh",
+     "selections": [
+      "LAR",
+      "SEA"
+     ],
+     "best_ask": [
+      0.328,
+      0.658
+     ],
+     "best_ask_american": [
+      204,
+      -193
+     ],
+     "best_ask_shares": [
+      30700,
+      36.45
+     ],
+     "best_ask_stake_usd": [
+      10069.6,
+      23.98
+     ],
+     "best_bid": [
+      0.345,
+      0.674
+     ],
+     "sum_at_best": 0.986,
+     "under_100": {
+      "contracts_paired": 30700,
+      "stake_usd": 30489.41,
+      "profit_usd": 210.59,
+      "steps": [
+       [
+        0.328,
+        0.658,
+        0.986,
+        36.45,
+        0.51
+       ],
+       [
+        0.328,
+        0.662,
+        0.99,
+        41.55,
+        0.42
+       ],
+       [
+        0.328,
+        0.663,
+        0.991,
+        15324.28,
+        137.92
+       ],
+       [
+        0.328,
+        0.665,
+        0.993,
+        4228.63,
+        29.6
+       ],
+       [
+        0.328,
+        0.666,
+        0.994,
+        207.08,
+        1.24
+       ],
+       [
+        0.328,
+        0.668,
+        0.996,
+        9589.69,
+        38.36
+       ],
+       [
+        0.328,
+        0.67,
+        0.998,
+        1272.32,
+        2.54
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "market_id": "wp_nfl_lar_sea_261226_sp_sea_4",
+    "league": "NFL",
+    "event": "Rams vs. Seahawks",
+    "type": "spread",
+    "line": 4,
+    "selections": [
+     "LAR +4",
+     "SEA -4"
+    ],
+    "start_time": "2026-12-26T01:15:00Z",
+    "board_probability": [
+     0.488,
+     0.499
+    ],
+    "board_american": [
+     104,
+     100
+    ],
+    "board_sum": 0.987,
+    "book": {
+     "read": "2026-12-22T05:55:16.200Z",
+     "server_time": "2026-12-22T05:55:16.142Z",
+     "status": "open",
+     "freshness": "fresh",
+     "selections": [
+      "LAR +4",
+      "SEA -4"
+     ],
+     "best_ask": [
+      0.488,
+      0.499
+     ],
+     "best_ask_american": [
+      104,
+      100
+     ],
+     "best_ask_shares": [
+      41200,
+      209.2406
+     ],
+     "best_ask_stake_usd": [
+      20105.6,
+      104.41
+     ],
+     "best_bid": [
+      0.503,
+      0.514
+     ],
+     "sum_at_best": 0.987,
+     "under_100": {
+      "contracts_paired": 1424.52,
+      "stake_usd": 1416.01,
+      "profit_usd": 8.51,
+      "steps": [
+       [
+        0.488,
+        0.499,
+        0.987,
+        209.24,
+        2.72
+       ],
+       [
+        0.488,
+        0.504,
+        0.992,
+        428.4,
+        3.43
+       ],
+       [
+        0.488,
+        0.509,
+        0.997,
+        786.89,
+        2.36
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "market_id": "wp_nhl_mtl_cbj_261223",
+    "league": "NHL",
+    "event": "Canadiens vs. Blue Jackets",
+    "type": "moneyline",
+    "line": null,
+    "selections": [
+     "MTL",
+     "CBJ"
+    ],
+    "start_time": "2026-12-23T00:00:00Z",
+    "board_probability": [
+     0.603,
+     0.393
+    ],
+    "board_american": [
+     -152,
+     154
+    ],
+    "board_sum": 0.996,
+    "book": {
+     "read": "2026-12-22T05:55:18.666Z",
+     "server_time": "2026-12-22T05:55:18.658Z",
+     "status": "open",
+     "freshness": "fresh",
+     "selections": [
+      "MTL",
+      "CBJ"
+     ],
+     "best_ask": [
+      0.603,
+      0.393
+     ],
+     "best_ask_american": [
+      -152,
+      154
+     ],
+     "best_ask_shares": [
+      695,
+      1318.73
+     ],
+     "best_ask_stake_usd": [
+      419.08,
+      518.26
+     ],
+     "best_bid": [
+      0.61,
+      0.4
+     ],
+     "sum_at_best": 0.996,
+     "under_100": {
+      "contracts_paired": 695,
+      "stake_usd": 692.22,
+      "profit_usd": 2.78,
+      "steps": [
+       [
+        0.603,
+        0.393,
+        0.996,
+        695,
+        2.78
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "market_id": "wp_nba_sas_nyk_261225",
+    "league": "NBA",
+    "event": "Spurs vs. Knicks",
+    "type": "moneyline",
+    "line": null,
+    "selections": [
+     "SAS",
+     "NYK"
+    ],
+    "start_time": "2026-12-25T17:00:00Z",
+    "board_probability": [
+     0.563,
+     0.433
+    ],
+    "board_american": [
+     -129,
+     130
+    ],
+    "board_sum": 0.996,
+    "book": {
+     "read": "2026-12-22T05:55:17.415Z",
+     "server_time": "2026-12-22T05:55:17.407Z",
+     "status": "open",
+     "freshness": "fresh",
+     "selections": [
+      "SAS",
+      "NYK"
+     ],
+     "best_ask": [
+      0.563,
+      0.433
+     ],
+     "best_ask_american": [
+      -129,
+      130
+     ],
+     "best_ask_shares": [
+      0.41,
+      217
+     ],
+     "best_ask_stake_usd": [
+      0.23,
+      93.96
+     ],
+     "best_bid": [
+      0.57,
+      0.44
+     ],
+     "sum_at_best": 0.996,
+     "under_100": {
+      "contracts_paired": 0.41,
+      "stake_usd": 0.41,
+      "profit_usd": 0,
+      "steps": [
+       [
+        0.563,
+        0.433,
+        0.996,
+        0.41,
+        0
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "market_id": "wp_nba_min_mil_261224",
+    "league": "NBA",
+    "event": "Timberwolves vs. Bucks",
+    "type": "moneyline",
+    "line": null,
+    "selections": [
+     "MIN",
+     "MIL"
+    ],
+    "start_time": "2026-12-24T01:00:00Z",
+    "board_probability": [
+     0.772,
+     0.227
+    ],
+    "board_american": [
+     -339,
+     340
+    ],
+    "board_sum": 0.999,
+    "book": {
+     "read": "2026-12-22T05:55:22.492Z",
+     "server_time": "2026-12-22T05:55:22.403Z",
+     "status": "open",
+     "freshness": "fresh",
+     "selections": [
+      "MIN",
+      "MIL"
+     ],
+     "best_ask": [
+      0.772,
+      0.227
+     ],
+     "best_ask_american": [
+      -339,
+      340
+     ],
+     "best_ask_shares": [
+      0.33,
+      27
+     ],
+     "best_ask_stake_usd": [
+      0.25,
+      6.12
+     ],
+     "best_bid": [
+      0.775,
+      0.23
+     ],
+     "sum_at_best": 0.999,
+     "under_100": {
+      "contracts_paired": 0.33,
+      "stake_usd": 0.33,
+      "profit_usd": 0,
+      "steps": [
+       [
+        0.772,
+        0.227,
+        0.999,
+        0.33,
+        0
+       ]
+      ]
+     }
+    }
+   },
+   {
+    "market_id": "wp_nba_por_bos_261224",
+    "league": "NBA",
+    "event": "Trail Blazers vs. Celtics",
+    "type": "moneyline",
+    "line": null,
+    "selections": [
+     "POR",
+     "BOS"
+    ],
+    "start_time": "2026-12-24T00:30:00Z",
+    "board_probability": [
+     0.276,
+     0.723
+    ],
+    "board_american": [
+     262,
+     -262
+    ],
+    "board_sum": 0.999,
+    "book": {
+     "read": "2026-12-22T05:55:19.870Z",
+     "server_time": "2026-12-22T05:55:19.856Z",
+     "status": "open",
+     "freshness": "fresh",
+     "selections": [
+      "POR",
+      "BOS"
+     ],
+     "best_ask": [
+      0.276,
+      0.732
+     ],
+     "best_ask_american": [
+      262,
+      -274
+     ],
+     "best_ask_shares": [
+      9.24,
+      23.7396
+     ],
+     "best_ask_stake_usd": [
+      2.55,
+      17.37
+     ],
+     "best_bid": [
+      0.27,
+      0.726
+     ],
+     "sum_at_best": 1.008,
+     "under_100": {
+      "contracts_paired": 0,
+      "stake_usd": 0,
+      "profit_usd": 0,
+      "steps": []
+     }
+    }
+   }
+  ],
+  "order_books_first": {
+   "read_from": "2026-12-22T05:55:14.783Z",
+   "read_to": "2026-12-22T05:55:57.778Z",
+   "markets": 30,
+   "id_sum_at_best_profit_under_100": [
+    [
+     "wp_nfl_lar_sea_261226",
+     0.986,
+     210.59
+    ],
+    [
+     "wp_nfl_lar_sea_261226_sp_sea_4",
+     0.987,
+     8.51
+    ],
+    [
+     "wp_nba_sas_nyk_261225",
+     0.996,
+     0
+    ],
+    [
+     "wp_nhl_mtl_cbj_261223",
+     0.996,
+     2.78
+    ],
+    [
+     "wp_nba_por_bos_261224",
+     1.008,
+     0
+    ],
+    [
+     "wp_nba_min_mil_261224",
+     0.999,
+     0
+    ],
+    [
+     "wp_nba_den_lal_261224",
+     1,
+     0
+    ],
+    [
+     "wp_ncaab_nccu_sc_261222",
+     1.002,
+     0
+    ],
+    [
+     "wp_ncaab_oak_msu_261222",
+     1.002,
+     0
+    ],
+    [
+     "wp_ncaab_umbc_gcu_261223",
+     1.002,
+     0
+    ],
+    [
+     "wp_ncaab_ul_lsu_261222",
+     1.003,
+     0
+    ],
+    [
+     "wp_nfl_cin_ind_261226_tot_53p5",
+     1.003,
+     0
+    ],
+    [
+     "wp_ncaab_cmu_ark_261223",
+     1.004,
+     0
+    ],
+    [
+     "wp_ncaab_sto_bc_261223",
+     1.004,
+     0
+    ],
+    [
+     "wp_ncaaf_tol_gaso_261222",
+     1.004,
+     0
+    ],
+    [
+     "wp_ncaaf_utsa_af_261223",
+     1.004,
+     0
+    ],
+    [
+     "wp_nfl_lac_mia_261227",
+     1.004,
+     0
+    ],
+    [
+     "wp_ncaab_shu_uk_261222",
+     1.005,
+     0
+    ],
+    [
+     "wp_ncaab_ucr_ucla_261222",
+     1.005,
+     0
+    ],
+    [
+     "wp_nba_hou_phi_261224",
+     1.006,
+     0
+    ],
+    [
+     "wp_nba_gsw_lac_261224",
+     1.006,
+     0
+    ],
+    [
+     "wp_ncaab_lr_mem_261223",
+     1.006,
+     0
+    ],
+    [
+     "wp_nfl_gb_chi_261225_sp_chi_3p5",
+     1.006,
+     0
+    ],
+    [
+     "wp_nfl_lar_sea_261226_tot_40p5",
+     1.006,
+     0
+    ],
+    [
+     "wp_nfl_cin_ind_261226",
+     1.006,
+     0
+    ],
+    [
+     "wp_nfl_car_pit_261227",
+     1.006,
+     0
+    ],
+    [
+     "wp_nfl_car_pit_261227_tot_42p5",
+     null,
+     0
+    ],
+    [
+     "wp_nfl_ten_lv_261227",
+     1.006,
+     0
+    ],
+    [
+     "wp_nhl_tor_det_261223",
+     1.006,
+     0
+    ],
+    [
+     "wp_nhl_la_min_261223",
+     1.006,
+     0
+    ]
+   ]
+  },
+  "under_100_books_later": {
+   "m5": {
+    "wp_nfl_lar_sea_261226": {
+     "read": "2026-12-22T05:59:31.211Z",
+     "best_ask": [
+      0.328,
+      0.662
+     ],
+     "best_ask_shares": [
+      30700,
+      45.4185
+     ],
+     "sum_at_best": 0.99,
+     "under_100": {
+      "contracts_paired": 30700,
+      "stake_usd": 30489.58,
+      "profit_usd": 210.42
+     }
+    },
+    "wp_nfl_lar_sea_261226_sp_sea_4": {
+     "read": "2026-12-22T05:59:34.994Z",
+     "best_ask": [
+      0.488,
+      0.499
+     ],
+     "best_ask_shares": [
+      41200,
+      209.2406
+     ],
+     "sum_at_best": 0.987,
+     "under_100": {
+      "contracts_paired": 1424.52,
+      "stake_usd": 1416.01,
+      "profit_usd": 8.51
+     }
+    },
+    "wp_nhl_mtl_cbj_261223": {
+     "read": "2026-12-22T05:59:37.502Z",
+     "best_ask": [
+      0.603,
+      0.393
+     ],
+     "best_ask_shares": [
+      1095,
+      1318.73
+     ],
+     "sum_at_best": 0.996,
+     "under_100": {
+      "contracts_paired": 1095,
+      "stake_usd": 1090.62,
+      "profit_usd": 4.38
+     }
+    },
+    "wp_nba_sas_nyk_261225": {
+     "read": "2026-12-22T05:59:40.202Z",
+     "best_ask": [
+      0.563,
+      0.433
+     ],
+     "best_ask_shares": [
+      0.41,
+      156
+     ],
+     "sum_at_best": 0.996,
+     "under_100": {
+      "contracts_paired": 0.41,
+      "stake_usd": 0.41,
+      "profit_usd": 0
+     }
+    },
+    "wp_nba_min_mil_261224": {
+     "read": "2026-12-22T05:59:42.745Z",
+     "best_ask": [
+      0.772,
+      0.227
+     ],
+     "best_ask_shares": [
+      0.33,
+      8
+     ],
+     "sum_at_best": 0.999,
+     "under_100": {
+      "contracts_paired": 0.33,
+      "stake_usd": 0.33,
+      "profit_usd": 0
+     }
+    },
+    "wp_nba_por_bos_261224": {
+     "read": "2026-12-22T05:59:45.441Z",
+     "best_ask": [
+      0.276,
+      0.742
+     ],
+     "best_ask_shares": [
+      9.24,
+      1349.3801
+     ],
+     "sum_at_best": 1.018,
+     "under_100": {
+      "contracts_paired": 0,
+      "stake_usd": 0,
+      "profit_usd": 0
+     }
+    }
+   },
+   "m10": {
+    "wp_nfl_lar_sea_261226": {
+     "read": "2026-12-22T06:04:29.871Z",
+     "best_ask": [
+      0.328,
+      0.662
+     ],
+     "best_ask_shares": [
+      30700,
+      41.5324
+     ],
+     "sum_at_best": 0.99,
+     "under_100": {
+      "contracts_paired": 30700,
+      "stake_usd": 30487.11,
+      "profit_usd": 212.89
+     }
+    },
+    "wp_nfl_lar_sea_261226_sp_sea_4": {
+     "read": "2026-12-22T06:04:31.823Z",
+     "best_ask": [
+      0.488,
+      0.499
+     ],
+     "best_ask_shares": [
+      41200,
+      209.2406
+     ],
+     "sum_at_best": 0.987,
+     "under_100": {
+      "contracts_paired": 1424.5,
+      "stake_usd": 1415.99,
+      "profit_usd": 8.51
+     }
+    },
+    "wp_nhl_mtl_cbj_261223": {
+     "read": "2026-12-22T06:04:33.725Z",
+     "best_ask": [
+      0.603,
+      0.393
+     ],
+     "best_ask_shares": [
+      695,
+      1318.73
+     ],
+     "sum_at_best": 0.996,
+     "under_100": {
+      "contracts_paired": 695,
+      "stake_usd": 692.22,
+      "profit_usd": 2.78
+     }
+    },
+    "wp_nba_sas_nyk_261225": {
+     "read": "2026-12-22T06:04:35.727Z",
+     "best_ask": [
+      0.563,
+      0.433
+     ],
+     "best_ask_shares": [
+      0.41,
+      181
+     ],
+     "sum_at_best": 0.996,
+     "under_100": {
+      "contracts_paired": 0.41,
+      "stake_usd": 0.41,
+      "profit_usd": 0
+     }
+    },
+    "wp_nba_min_mil_261224": {
+     "read": "2026-12-22T06:04:38.002Z",
+     "best_ask": [
+      0.772,
+      0.227
+     ],
+     "best_ask_shares": [
+      0.33,
+      6
+     ],
+     "sum_at_best": 0.999,
+     "under_100": {
+      "contracts_paired": 0.33,
+      "stake_usd": 0.33,
+      "profit_usd": 0
+     }
+    },
+    "wp_nba_por_bos_261224": {
+     "read": "2026-12-22T06:04:39.836Z",
+     "best_ask": [
+      0.272,
+      0.742
+     ],
+     "best_ask_shares": [
+      15.06,
+      2042.9001
+     ],
+     "sum_at_best": 1.014,
+     "under_100": {
+      "contracts_paired": 0,
+      "stake_usd": 0,
+      "profit_usd": 0
+     }
+    }
+   },
+   "m15": {
+    "wp_nfl_lar_sea_261226": {
+     "read": "2026-12-22T06:09:29.793Z",
+     "best_ask": [
+      0.328,
+      0.662
+     ],
+     "best_ask_shares": [
+      30700,
+      13.5557
+     ],
+     "sum_at_best": 0.99,
+     "under_100": {
+      "contracts_paired": 30700,
+      "stake_usd": 30423.69,
+      "profit_usd": 276.31
+     }
+    },
+    "wp_nfl_lar_sea_261226_sp_sea_4": {
+     "read": "2026-12-22T06:09:31.956Z",
+     "best_ask": [
+      0.488,
+      0.499
+     ],
+     "best_ask_shares": [
+      41200,
+      209.2003
+     ],
+     "sum_at_best": 0.987,
+     "under_100": {
+      "contracts_paired": 1424.4,
+      "stake_usd": 1415.9,
+      "profit_usd": 8.51
+     }
+    },
+    "wp_nhl_mtl_cbj_261223": {
+     "read": "2026-12-22T06:09:33.732Z",
+     "best_ask": [
+      0.603,
+      0.393
+     ],
+     "best_ask_shares": [
+      1085,
+      1318.73
+     ],
+     "sum_at_best": 0.996,
+     "under_100": {
+      "contracts_paired": 1085,
+      "stake_usd": 1080.66,
+      "profit_usd": 4.34
+     }
+    },
+    "wp_nba_sas_nyk_261225": {
+     "read": "2026-12-22T06:09:35.756Z",
+     "best_ask": [
+      0.563,
+      0.433
+     ],
+     "best_ask_shares": [
+      0.41,
+      224
+     ],
+     "sum_at_best": 0.996,
+     "under_100": {
+      "contracts_paired": 0.41,
+      "stake_usd": 0.41,
+      "profit_usd": 0
+     }
+    },
+    "wp_nba_min_mil_261224": {
+     "read": "2026-12-22T06:09:37.940Z",
+     "best_ask": [
+      0.772,
+      0.227
+     ],
+     "best_ask_shares": [
+      0.33,
+      6
+     ],
+     "sum_at_best": 0.999,
+     "under_100": {
+      "contracts_paired": 0.33,
+      "stake_usd": 0.33,
+      "profit_usd": 0
+     }
+    },
+    "wp_nba_por_bos_261224": {
+     "read": "2026-12-22T06:09:39.806Z",
+     "best_ask": [
+      0.272,
+      0.742
+     ],
+     "best_ask_shares": [
+      15.06,
+      1717.9001
+     ],
+     "sum_at_best": 1.014,
+     "under_100": {
+      "contracts_paired": 0,
+      "stake_usd": 0,
+      "profit_usd": 0
+     }
+    }
+   }
+  },
+  "minute_reads": {
+   "r1": {
+    "started": "2026-12-22T05:54:19.464Z",
+    "listed": 771,
+    "priced": 744,
+    "under_100": [
+     [
+      "wp_nba_por_bos_261224",
+      0.999
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nfl_lar_sea_261226",
+      0.986
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 6,
+    "first_six_sums": [
+     0.986,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     0.999
+    ],
+    "first_six_still_under_100": 6,
+    "compared_with_first": 744,
+    "changed_vs_first": 0,
+    "changed_by_a_cent_or_more": 0
+   },
+   "m1": {
+    "started": "2026-12-22T05:55:19.467Z",
+    "listed": 771,
+    "priced": 757,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.986
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 5,
+    "first_six_sums": [
+     0.986,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.008
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 730,
+    "changed_vs_first": 31,
+    "changed_by_a_cent_or_more": 15
+   },
+   "m2": {
+    "started": "2026-12-22T05:56:19.465Z",
+    "listed": 771,
+    "priced": 758,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_den_lal_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 6,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.008
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 729,
+    "changed_vs_first": 62,
+    "changed_by_a_cent_or_more": 25
+   },
+   "m3": {
+    "started": "2026-12-22T05:57:19.467Z",
+    "listed": 771,
+    "priced": 751,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 5,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.008
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 717,
+    "changed_vs_first": 90,
+    "changed_by_a_cent_or_more": 38
+   },
+   "m4": {
+    "started": "2026-12-22T05:58:19.467Z",
+    "listed": 770,
+    "priced": 748,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 5,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.008
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 717,
+    "changed_vs_first": 101,
+    "changed_by_a_cent_or_more": 45
+   },
+   "m5": {
+    "started": "2026-12-22T05:59:19.467Z",
+    "listed": 770,
+    "priced": 755,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 5,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.008
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 724,
+    "changed_vs_first": 115,
+    "changed_by_a_cent_or_more": 51
+   },
+   "m6": {
+    "started": "2026-12-22T06:00:19.683Z",
+    "listed": 770,
+    "priced": 753,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 5,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.018
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 717,
+    "changed_vs_first": 116,
+    "changed_by_a_cent_or_more": 54
+   },
+   "m7": {
+    "started": "2026-12-22T06:01:19.682Z",
+    "listed": 770,
+    "priced": 756,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_den_lal_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 5,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     1.004,
+     1.015
+    ],
+    "first_six_still_under_100": 4,
+    "compared_with_first": 714,
+    "changed_vs_first": 133,
+    "changed_by_a_cent_or_more": 62
+   },
+   "m8": {
+    "started": "2026-12-22T06:02:19.682Z",
+    "listed": 770,
+    "priced": 752,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_dal_gsw_261223_tot_227p5",
+      0.998
+     ],
+     [
+      "wp_nba_den_lal_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 6,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     1,
+     1.022
+    ],
+    "first_six_still_under_100": 4,
+    "compared_with_first": 709,
+    "changed_vs_first": 135,
+    "changed_by_a_cent_or_more": 64
+   },
+   "m9": {
+    "started": "2026-12-22T06:03:19.684Z",
+    "listed": 770,
+    "priced": 754,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.991
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 5,
+    "first_six_sums": [
+     0.991,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.014
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 711,
+    "changed_vs_first": 139,
+    "changed_by_a_cent_or_more": 69
+   },
+   "m10": {
+    "started": "2026-12-22T06:04:19.683Z",
+    "listed": 770,
+    "priced": 758,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_cs2_ww_y27_261223",
+      0.999
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 6,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.014
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 713,
+    "changed_vs_first": 152,
+    "changed_by_a_cent_or_more": 75
+   },
+   "m15": {
+    "started": "2026-12-22T06:09:19.684Z",
+    "listed": 770,
+    "priced": 740,
+    "under_100": [
+     [
+      "wp_nfl_lar_sea_261226",
+      0.99
+     ],
+     [
+      "wp_nfl_lar_sea_261226_sp_sea_4",
+      0.987
+     ],
+     [
+      "wp_nba_min_mil_261224",
+      0.999
+     ],
+     [
+      "wp_nba_sas_nyk_261225",
+      0.996
+     ],
+     [
+      "wp_nhl_mtl_cbj_261223",
+      0.996
+     ]
+    ],
+    "under_100_count": 5,
+    "first_six_sums": [
+     0.99,
+     0.987,
+     0.996,
+     0.996,
+     0.999,
+     1.014
+    ],
+    "first_six_still_under_100": 5,
+    "compared_with_first": 698,
+    "changed_vs_first": 188,
+    "changed_by_a_cent_or_more": 97
+   }
+  },
+  "consecutive_minute_changes": [
+   [
+    "r1>m1",
+    31,
+    730
+   ],
+   [
+    "m1>m2",
+    54,
+    742
+   ],
+   [
+    "m2>m3",
+    59,
+    735
+   ],
+   [
+    "m3>m4",
+    44,
+    725
+   ],
+   [
+    "m4>m5",
+    43,
+    731
+   ],
+   [
+    "m5>m6",
+    41,
+    738
+   ],
+   [
+    "m6>m7",
+    46,
+    734
+   ],
+   [
+    "m7>m8",
+    40,
+    728
+   ],
+   [
+    "m8>m9",
+    52,
+    736
+   ],
+   [
+    "m9>m10",
+    44,
+    741
+   ]
+  ],
+  "markets_ever_under_100": {
+   "wp_nba_por_bos_261224": [
+    "r1"
+   ],
+   "wp_nba_min_mil_261224": [
+    "r1",
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m9",
+    "m10",
+    "m15"
+   ],
+   "wp_nba_sas_nyk_261225": [
+    "r1",
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m15"
+   ],
+   "wp_nfl_lar_sea_261226": [
+    "r1",
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m15"
+   ],
+   "wp_nfl_lar_sea_261226_sp_sea_4": [
+    "r1",
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m15"
+   ],
+   "wp_nhl_mtl_cbj_261223": [
+    "r1",
+    "m1",
+    "m2",
+    "m3",
+    "m4",
+    "m5",
+    "m6",
+    "m7",
+    "m8",
+    "m9",
+    "m10",
+    "m15"
+   ],
+   "wp_nba_den_lal_261224": [
+    "m2",
+    "m7",
+    "m8"
+   ],
+   "wp_nba_dal_gsw_261223_tot_227p5": [
+    "m8"
+   ],
+   "wp_cs2_ww_y27_261223": [
+    "m10"
+   ]
+  },
+  "api_example": {
+   "event": "Raptors vs. Wizards",
+   "event_id": "wp_nba_tor_was_261223",
+   "start_time": "2026-12-23T00:00:00Z",
+   "board_row": {
+    "read": "2026-12-22T05:54:19.214Z",
+    "markets": [
+     {
+      "market_id": "wp_nba_tor_was_261223",
+      "type": "moneyline",
+      "line": null,
+      "status": "open",
+      "freshness": "fresh",
+      "outcomes": [
+       [
+        "TOR",
+        100,
+        2.008,
+        0.498
+       ],
+       [
+        "WAS",
+        -106,
+        1.949,
+        0.513
+       ]
+      ]
+     },
+     {
+      "market_id": "wp_nba_tor_was_261223_sp_tor_0p5",
+      "type": "spread",
+      "line": -0.5,
+      "status": "open",
+      "freshness": "confirmed",
+      "outcomes": [
+       [
+        "TOR -0.5",
+        -110,
+        1.915,
+        0.522
+       ],
+       [
+        "WAS +0.5",
+        -110,
+        1.915,
+        0.522
+       ]
+      ]
+     },
+     {
+      "market_id": "wp_nba_tor_was_261223_tot_221p5",
+      "type": "total",
+      "line": 221.5,
+      "status": "open",
+      "freshness": "fresh",
+      "outcomes": [
+       [
+        "Over 221.5",
+        -102,
+        1.988,
+        0.503
+       ],
+       [
+        "Under 221.5",
+        -106,
+        1.949,
+        0.513
+       ]
+      ]
+     }
+    ],
+    "alternates": {
+     "spread": 94,
+     "total": 75
+    }
+   },
+   "book": {
+    "read": "2026-12-22T05:56:35.920Z",
+    "server_time": "2026-12-22T05:56:35.913Z",
+    "updated": "2026-12-22T05:56:35.408Z",
+    "seq": 15820,
+    "depth": 10,
+    "status": "open",
+    "freshness": "fresh",
+    "json_characters": 4338,
+    "outcomes": [
+     {
+      "selection": "TOR",
+      "liquidity_usd": 147926.06,
+      "asks_american_probability_shares_stake_usd": [
+       [
+        100,
+        0.498,
+        1801.11,
+        896.95
+       ],
+       [
+        -101,
+        0.501,
+        25.81,
+        12.93
+       ],
+       [
+        -102,
+        0.503,
+        2647.9725,
+        1331.93
+       ]
+      ],
+      "bids": 10
+     },
+     {
+      "selection": "WAS",
+      "liquidity_usd": 454166.15,
+      "asks_american_probability_shares_stake_usd": [
+       [
+        -105,
+        0.512,
+        20.1011,
+        10.29
+       ],
+       [
+        -106,
+        0.513,
+        314266.1473,
+        161218.53
+       ],
+       [
+        -106,
+        0.514,
+        27.6524,
+        14.21
+       ]
+      ],
+      "bids": 10
+     }
+    ]
+   },
+   "alternates": {
+    "read": "2026-12-22T05:56:37.222Z",
+    "server_time": "2026-12-22T05:56:37.148Z",
+    "json_characters": 57438,
+    "spreads": 95,
+    "totals": 76,
+    "spread_lines": [
+     -27.5,
+     26.5
+    ],
+    "total_lines": [
+     190.5,
+     251.5
+    ],
+    "main_spread": [
+     -0.5
+    ],
+    "main_total": [
+     221.5
+    ]
+   }
+  },
+  "conditional_poll_test_1": {
+   "board": "basketball",
+   "polls": 20,
+   "first": "2026-12-22T05:56:38.598Z",
+   "last": "2026-12-22T05:57:02.550Z",
+   "status_200": 20,
+   "status_304": 0
+  },
+  "conditional_poll_test_2": {
+   "board": "basketball",
+   "first_poll": "2026-12-22T05:58:56.489Z",
+   "last_poll": "2026-12-22T05:59:49.225Z",
+   "polls": 31,
+   "status_200": 30,
+   "status_304": 1,
+   "markets_listed": 305,
+   "intervals": 30,
+   "median_gap_ms": 1334.5,
+   "price_changed_per_interval": [
+    3,
+    2,
+    0,
+    0,
+    2,
+    2,
+    1,
+    2,
+    2,
+    3,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    2,
+    3,
+    0,
+    3,
+    3,
+    3,
+    4,
+    2,
+    2,
+    5,
+    0,
+    3,
+    3,
+    2
+   ],
+   "total_price_changes": 55,
+   "median_per_interval": 2,
+   "max_per_interval": 5,
+   "intervals_with_a_change": 23,
+   "distinct_markets_changed": 32,
+   "first_to_last_changed": 26,
+   "first_to_last_compared": 285
+  },
+  "requests_made": 187
+ }
+}

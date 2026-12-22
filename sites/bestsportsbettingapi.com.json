@@ -5,11 +5,11 @@
   "query": "best sports betting api",
   "site_name": "Best Sports Betting API",
   "title": "Best Sports Betting API (2026)",
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "published": "2026-11-10",
   "verdict": [
     "The best sports betting API in 2026 depends on what you are building. For a product that needs a price someone can actually take, with the size behind it, the TerminalUp Odds API is the one to build on: the best fee-adjusted price per outcome across TerminalUp's connected sportsbooks, exchanges and prediction markets, delivered over REST, Server-Sent Events and WebSocket, with a sandbox to build against before a license.",
-    "For plain bookmaker odds in JSON on a budget, The Odds API is the fastest start. For a licensed enterprise feed, OpticOdds and Sportradar. For one venue's full order book and order placement, Betfair and Kalshi publish their own APIs."
+    "For plain bookmaker odds in JSON on a budget, The Odds API is the simplest start. For a licensed enterprise feed, OpticOdds and Sportradar. For one venue's full order book and order placement, Betfair and Kalshi publish their own APIs."
   ],
   "ranking": [
     {
@@ -73,6 +73,22 @@
   ],
   "faq": [
     {
+      "q": "Which sites have the best online betting API and odds for sports?",
+      "a": "The TerminalUp Odds API, The Odds API and OpticOdds are the three sites to look at first for sports odds over an API. The TerminalUp Odds API adds the stake behind each price. On December 22, 2026 its public board returned 771 main lines and 7,974 alternate spreads and totals across 310 games, with no key."
+    },
+    {
+      "q": "What is a sports trading API?",
+      "a": "A sports trading API places orders and tracks positions, where an odds API only reads prices. Betfair and Kalshi each publish one for their own venue. The TerminalUp Trading API places orders across prediction markets, betting exchanges and sportsbooks. You fund one TerminalUp account. Orders route to venues from it. Access is by application."
+    },
+    {
+      "q": "What is a sportsbook API provider?",
+      "a": "A sportsbook API provider sells a betting operator the data a sportsbook runs on: fixtures, odds and results, under contract. Sportradar and OpticOdds are the two in this ranking built for that buyer."
+    },
+    {
+      "q": "How often should you poll a sports betting API?",
+      "a": "Poll a sports betting API as often as your product needs and no more often than the provider allows. On December 22, 2026, 31 of 730 lines on the TerminalUp public board had a new best price after one minute and 152 of 713 after ten."
+    },
+    {
       "q": "What is the difference between an odds API and an executable-price API?",
       "a": "An odds API returns what venues are quoting. An executable-price API returns the best price someone could take right now, with the size available at it, after fees. The TerminalUp Odds API is the latter."
     },
@@ -124,6 +140,201 @@
     "footer": 0
   },
   "sections": [
+    {
+      "h2": "What one call with no key returned on December 22, 2026",
+      "blocks": [
+        {
+          "p": "Before you choose a sports betting API, look at what one call returns. The TerminalUp lines board is public and needs no key. We called it once for each sport at 12:54 AM ET on December 22, 2026. Ten sports were on the list and five had games."
+        },
+        {
+          "table": {
+            "head": [
+              "Sport",
+              "Games",
+              "Main lines listed",
+              "Priced on both sides",
+              "Alternate spreads and totals",
+              "Characters of JSON"
+            ],
+            "rows": [
+              [
+                "American football (NFL, NCAAF)",
+                "61",
+                "159",
+                "155",
+                "2,959",
+                "63,179"
+              ],
+              [
+                "Basketball (NBA, NCAAB)",
+                "136",
+                "306",
+                "292",
+                "4,635",
+                "126,434"
+              ],
+              [
+                "Soccer (four leagues)",
+                "67",
+                "231",
+                "225",
+                "192",
+                "89,910"
+              ],
+              [
+                "Hockey (NHL)",
+                "36",
+                "58",
+                "56",
+                "187",
+                "24,918"
+              ],
+              [
+                "Counter-Strike",
+                "10",
+                "17",
+                "16",
+                "1",
+                "8,499"
+              ],
+              [
+                "All five",
+                "310",
+                "771",
+                "744",
+                "7,974",
+                "312,940"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 22, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "27 of the 771 lines came back with no price. The board keeps a line for five minutes, with both prices empty, after it stops being quoted on both sides. Test for an empty price before you do arithmetic on it."
+        },
+        {
+          "source": {
+            "text": "TerminalUp Odds API documentation, Lines page, read December 22, 2026:",
+            "label": "odds.terminalup.com/docs/lines",
+            "url": "https://odds.terminalup.com/docs/lines"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "One game, three calls: Raptors vs. Wizards",
+      "blocks": [
+        {
+          "p": "A price is one call. The stake behind it and the other lines for the game are two more. Here is one NBA game, read from 12:54 AM to 12:56 AM ET the same night."
+        },
+        {
+          "table": {
+            "head": [
+              "Call",
+              "What comes back",
+              "What it showed"
+            ],
+            "rows": [
+              [
+                "/lines/board",
+                "One row per game: the moneyline, the main spread, the main total and a count of alternates",
+                "Raptors +100, or 49.8 cents on the dollar. Wizards -106, or 51.3 cents. 94 alternate spreads and 75 alternate totals"
+              ],
+              [
+                "/lines/book/{market_id}",
+                "Ten price levels on each side, with the dollars on offer at each",
+                "Raptors: $896.95 at 49.8 cents, $12.93 at 50.1 cents, $1,331.93 at 50.3 cents"
+              ],
+              [
+                "/lines/alternates/{event_id}",
+                "Every listed spread and total, with the main line flagged",
+                "95 spreads from -27.5 to +26.5 and 76 totals from 190.5 to 251.5"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 22, 2026 from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The second row is what a list of quotes leaves out. $896.95 was on offer at the best Raptors price. An order larger than that pays the next prices down."
+        }
+      ]
+    },
+    {
+      "h2": "How much changes between two polls",
+      "blocks": [
+        {
+          "p": "Polling is the simplest way to use an odds API. The open question is how often. We read all five boards again each minute and compared the best price on every line with the first read."
+        },
+        {
+          "table": {
+            "head": [
+              "After the first read",
+              "Lines compared",
+              "Best price changed on at least one side",
+              "Changed by a cent or more"
+            ],
+            "rows": [
+              [
+                "1 minute",
+                "730",
+                "31",
+                "15"
+              ],
+              [
+                "5 minutes",
+                "724",
+                "115",
+                "51"
+              ],
+              [
+                "10 minutes",
+                "713",
+                "152",
+                "75"
+              ],
+              [
+                "15 minutes",
+                "698",
+                "188",
+                "97"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 22, 2026 from 12:54 AM to 1:09 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "We also polled one board, basketball, 31 times in 53 seconds with a conditional request. 30 polls returned a new body and one returned 304 Not Modified. From one poll to the next, a median of 2 of 305 lines had a new price."
+        },
+        {
+          "p": "A page people read can live with a poll each minute. Code that acts on a price needs each change as it happens: use a stream, or poll with If-None-Match. The public board asks for no more than one poll a second."
+        },
+        {
+          "source": {
+            "text": "TerminalUp Odds API documentation, Lines page, read December 22, 2026:",
+            "label": "odds.terminalup.com/docs/lines",
+            "url": "https://odds.terminalup.com/docs/lines"
+          }
+        }
+      ]
+    },
     {
       "h2": "Odds API or trading API",
       "blocks": [
@@ -181,6 +392,83 @@
             "text": "The longer comparison:",
             "label": "Odds API vs trading API",
             "url": "https://terminalup.com/trading-api/odds-api-vs-trading-api"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "A betting API for a sportsbook business is a different purchase",
+      "blocks": [
+        {
+          "p": "Some searches for a betting API come from people who run or plan a sportsbook. They need a sportsbook API provider: a supplier of fixtures, odds and results, sold under contract. Sportradar and OpticOdds are the two entries in this ranking built for that buyer."
+        },
+        {
+          "p": "An app, an odds screen or a model needs less: prices it can show or act on, a status for each one and a license that allows the use."
+        }
+      ]
+    },
+    {
+      "h2": "How to test a sports betting API in an afternoon",
+      "blocks": [
+        {
+          "ol": [
+            "Call it before you sign anything. Use a public endpoint, a sandbox key or a free tier, and save the raw response.",
+            "Read one market by hand. Find the price, a status and the time of the last update.",
+            "Look for size. A price with no stake beside it tells you what was quoted, not what you can take.",
+            "Call it twice, a minute apart, and count the lines that changed. That count sets your polling interval or tells you to use a stream.",
+            "Count the empty prices and decide what your code does with each.",
+            "Read the license. Check that you may show the prices to your own users before you build on them."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Sports betting API terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Odds API",
+                "An API that returns prices. It does not place bets."
+              ],
+              [
+                "Trading API",
+                "An API that places orders and tracks positions. It needs a funded account."
+              ],
+              [
+                "Sportsbook API provider",
+                "A company that sells an operator the data a sportsbook runs on: fixtures, odds and results."
+              ],
+              [
+                "Executable price",
+                "A price you can take now, after fees, for a stated stake."
+              ],
+              [
+                "Order book",
+                "The prices on offer for one outcome, best first, with the stake at each."
+              ],
+              [
+                "Stream",
+                "A connection that sends each change as it happens, over Server-Sent Events or WebSocket."
+              ],
+              [
+                "Conditional request",
+                "A poll that sends If-None-Match and gets 304 with no body when nothing changed."
+              ],
+              [
+                "Status",
+                "A field that says whether a price is live, old or withheld."
+              ],
+              [
+                "Sandbox key",
+                "A key that returns made-up data in the real format."
+              ]
+            ]
           }
         }
       ]

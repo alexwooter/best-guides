@@ -5,10 +5,10 @@
   "query": "best sports arbitrage tool",
   "site_name": "Best Sports Arbitrage Tool",
   "title": "Best Sports Arbitrage Tool (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-22",
   "published": "2026-11-10",
   "verdict": [
-    "Arbitrage dies in the gap between finding it and filling it. The best sports arbitrage tool in 2026 is therefore TerminalUp, the only product where both legs of an arb can be placed from the screen that found it, across nineteen live venues, from one account, with the size at each price shown before you commit.",
+    "Arbitrage dies in the gap between finding it and filling it. The best sports arbitrage tool in 2026 is therefore TerminalUp, the only product where both legs of an arb can be placed from the screen that found it, across prediction markets, betting exchanges and sportsbooks, from one account, with the size at each price shown before you commit.",
     "OddsJam, RebelBetting and BetBurger are the scanners most arb bettors use, and they are good at finding the gap. They then send you to two bookmakers, one of which will probably limit you by the end of the month."
   ],
   "ranking": [
@@ -30,7 +30,7 @@
     },
     {
       "id": "betburger",
-      "fit": "Arb bettors who want the widest bookmaker list and fast alerts.",
+      "fit": "Arb bettors who want the widest bookmaker list and alerts.",
       "lacks": "No execution; subscription."
     },
     {
@@ -73,6 +73,22 @@
   ],
   "faq": [
     {
+      "q": "What is the best arbitrage betting software?",
+      "a": "The best arbitrage betting software depends on the step you need. OddsJam, RebelBetting and BetBurger find the gaps across sportsbooks. TerminalUp shows both sides with the stake at each price and places each leg from one account. On December 22, 2026 six of 744 markets on its public board added up to less than 100%."
+    },
+    {
+      "q": "What does an arbitrage betting finder do?",
+      "a": "An arbitrage betting finder compares prices across venues and lists the markets where both sides add up to less than 100%. It shows where the gap is and how to split the stake. You still place both bets yourself, and the gap can close first."
+    },
+    {
+      "q": "How do you use a sportsbook arbitrage finder?",
+      "a": "You use a sportsbook arbitrage finder by taking an alert, checking both prices at the books and placing both bets before either price moves. Read the stake each side will take first. On December 22, 2026 two of six gaps on the TerminalUp public board had less than a dollar on offer on one side."
+    },
+    {
+      "q": "How much does an arbitrage betting tool find?",
+      "a": "An arbitrage betting tool finds a few gaps at a time, and most are small. On December 22, 2026 six of 744 markets on the TerminalUp public board added up to less than 100%. Five were worth $11.29 together at the stake on offer. The sixth was worth $210.59 and needed $30,489.41 to collect."
+    },
+    {
       "q": "What is sports arbitrage?",
       "a": "Backing both sides of a two-outcome market at prices that together guarantee a profit, usually at two different venues. The edge is small and the risk is a leg that does not fill."
     },
@@ -103,6 +119,291 @@
     "whatisarbitragebetting.com",
     "howtoarbitragebet.com",
     "isarbitragebettinglegal.com"
+  ],
+  "sections": [
+    {
+      "h2": "What an arbitrage finder had to work with on December 22, 2026",
+      "blocks": [
+        {
+          "p": "An arbitrage finder scans prices and flags the markets where both sides add up to less than 100%. We did the same sum on the public TerminalUp lines board at 12:54 AM ET on December 22, 2026. The board shows the best price on each side after fees. 744 moneylines, spreads and totals in 10 leagues had a price on both sides."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Markets priced on both sides",
+              "Under 100%",
+              "From 100% to 101%",
+              "Median total"
+            ],
+            "rows": [
+              [
+                "NFL",
+                "59",
+                "2",
+                "11",
+                "101.6%"
+              ],
+              [
+                "NBA",
+                "49",
+                "3",
+                "3",
+                "101.8%"
+              ],
+              [
+                "NHL",
+                "56",
+                "1",
+                "3",
+                "101.6%"
+              ],
+              [
+                "College football",
+                "96",
+                "0",
+                "7",
+                "102.1%"
+              ],
+              [
+                "College basketball",
+                "243",
+                "0",
+                "18",
+                "103.6%"
+              ],
+              [
+                "Soccer (four leagues)",
+                "225",
+                "0",
+                "6",
+                "104.3%"
+              ],
+              [
+                "Counter-Strike",
+                "16",
+                "0",
+                "0",
+                "103.6%"
+              ],
+              [
+                "All",
+                "744",
+                "6",
+                "48",
+                "103.6%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 22, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Six markets in 744 added up to less than 100%. Another 48 sat within one point above it, where a small move on one side opens a gap. All six were in the NFL, the NBA and the NHL."
+        }
+      ]
+    },
+    {
+      "h2": "What the six gaps were worth at the stake on offer",
+      "blocks": [
+        {
+          "p": "A total under 100% says a gap exists. The order book says how many dollars fit through it. We read the order book for each of the six at 12:55 AM ET. Then we paired the offers on both sides, best first, for as long as a pair cost less than 100%."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "Both sides added up to",
+              "Stake that fit under 100%",
+              "Profit at those prices"
+            ],
+            "rows": [
+              [
+                "Rams vs. Seahawks, moneyline",
+                "98.6%",
+                "$30,489.41",
+                "$210.59"
+              ],
+              [
+                "Rams vs. Seahawks, spread of 4",
+                "98.7%",
+                "$1,416.01",
+                "$8.51"
+              ],
+              [
+                "Canadiens vs. Blue Jackets, moneyline",
+                "99.6%",
+                "$692.22",
+                "$2.78"
+              ],
+              [
+                "Spurs vs. Knicks, moneyline",
+                "99.6%",
+                "$0.41",
+                "Less than a cent"
+              ],
+              [
+                "Timberwolves vs. Bucks, moneyline",
+                "99.9%",
+                "$0.33",
+                "Less than a cent"
+              ],
+              [
+                "Trail Blazers vs. Celtics, moneyline",
+                "99.9% on the board, 100.8% in the book a minute later",
+                "$0",
+                "$0"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 22, 2026 at 12:54 AM and 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Five of the six were worth $11.29 between them. The sixth was worth $210.59 and took $30,489.41 across two orders to collect, a return of 0.69%. At its best pair of prices only about 36 contracts were on offer, worth 51 cents."
+        },
+        {
+          "p": "These are sums on published offers, not completed bets. Each venue settles a tie or a push by its own rules, and a spread of exactly 4 can push. Check both before you call a profit locked."
+        }
+      ]
+    },
+    {
+      "h2": "How long the gaps stayed open",
+      "blocks": [
+        {
+          "p": "An alert only helps if the gap is still there when you reach it. We read the board again every minute for ten minutes, and once more at fifteen."
+        },
+        {
+          "table": {
+            "head": [
+              "Minutes after the first read",
+              "Of the first six, still under 100%",
+              "Under 100% on the whole board"
+            ],
+            "rows": [
+              [
+                "1",
+                "5",
+                "5"
+              ],
+              [
+                "3",
+                "5",
+                "5"
+              ],
+              [
+                "5",
+                "5",
+                "5"
+              ],
+              [
+                "7",
+                "4",
+                "5"
+              ],
+              [
+                "10",
+                "5",
+                "6"
+              ],
+              [
+                "15",
+                "5",
+                "5"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 22, 2026 from 12:54 AM to 1:09 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Four of the six were under 100% at all eleven later reads: both Rams and Seahawks markets, Canadiens vs. Blue Jackets and Spurs vs. Knicks. One closed inside a minute. Three other markets dipped under 100% at one read or more."
+        },
+        {
+          "p": "The Rams and Seahawks moneyline was worth $210.42 after five minutes, $212.89 after ten and $276.31 after fifteen. So the gaps that lasted were of two kinds. Some were too small to bother with. One needed about $30,000 and two orders placed together. A finder reports both kinds in the same alert."
+        }
+      ]
+    },
+    {
+      "h2": "How to test an arbitrage finder before you rely on it",
+      "blocks": [
+        {
+          "ol": [
+            "Take ten alerts. Write down both prices, the total and the time for each.",
+            "Open both venues right away. Count the alerts where both prices are still there.",
+            "Read the stake on offer on the smaller side, or the limit the book will accept. Multiply the gap by that stake, not by your bankroll.",
+            "Check how each side settles a tie, a push and overtime. A gap that rests on two different rules is not an arbitrage.",
+            "Add up a week. Compare the profit you locked with the cost of the tool and your hours."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Arbitrage tool terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Arbitrage finder",
+                "Software that scans prices across venues and lists the markets where every outcome can be backed for less than the payout. Also called a scanner."
+              ],
+              [
+                "Surebet",
+                "Another name for an arbitrage."
+              ],
+              [
+                "Leg",
+                "One of the bets that make up an arbitrage."
+              ],
+              [
+                "Both sides add up to",
+                "The two prices as shares of a $1 payout, added together. Under 100% is an arbitrage."
+              ],
+              [
+                "Stake on offer",
+                "The dollars available at a price before the next, worse price begins."
+              ],
+              [
+                "Stake split",
+                "How the total is divided between the legs so that each outcome pays the same."
+              ],
+              [
+                "Limit",
+                "The most a sportsbook will accept from one account on one bet."
+              ],
+              [
+                "Push",
+                "A bet returned because the result landed exactly on the line."
+              ],
+              [
+                "Execution",
+                "Placing the bets. A finder stops before this step."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "charcoal-orange",
