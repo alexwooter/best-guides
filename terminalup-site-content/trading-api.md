@@ -112,6 +112,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Kelly staking in an automated betting system](/trading-api/kelly-staking)
 - [Fee-adjusted prices: why headline odds mislead](/trading-api/fee-adjusted-prices)
 - [Implied probability and no-vig price, in code](/trading-api/implied-probability-no-vig)
+- [WebSocket vs REST for live odds](/trading-api/websocket-vs-rest-live-odds)
+- [Hedging a position through an API](/trading-api/hedging-a-position)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

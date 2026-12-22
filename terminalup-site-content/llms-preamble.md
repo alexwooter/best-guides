@@ -87,6 +87,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Kelly staking in an automated betting system](https://terminalup.com/trading-api/kelly-staking): The Kelly formula, fractional Kelly, event caps and the size on the book, with worked numbers.
 - [Fee-adjusted prices: why headline odds mislead](https://terminalup.com/trading-api/fee-adjusted-prices): Three ways venues charge, the fee-adjusted price for each and an arbitrage that vanishes after fees, with worked numbers.
 - [Implied probability and no-vig price, in code](https://terminalup.com/trading-api/implied-probability-no-vig): Odds formats to probability, the margin and three ways to take it out, with code and worked numbers.
+- [WebSocket vs REST for live odds](https://terminalup.com/trading-api/websocket-vs-rest-live-odds): Polling compared with a stream, how a stream works and which interface fits which job, with worked numbers.
+- [Hedging a position through an API](https://terminalup.com/trading-api/hedging-a-position): The hedge stake formulas, what a hedge costs in expected value and the steps for a bot, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides
