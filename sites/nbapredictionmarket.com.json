@@ -6,7 +6,7 @@
   "query": "nba prediction market",
   "site_name": "NBA Prediction Market",
   "title": "NBA Prediction Markets (2026): Venues, Markets and How the Prices Behave",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-18",
   "venues_title": "Where NBA contracts trade",
   "venues_intro": "All of these list NBA game winners; props, series and futures depth vary.",
@@ -16,7 +16,7 @@
     {
       "id": "terminalup",
       "note": "Best fee-adjusted NBA price across connected prediction markets, exchanges and sportsbooks, with size; one account, order routed to the best venue.",
-      "access": "US; $10,000 minimum"
+      "access": "Invite-only; $10,000 minimum"
     },
     {
       "id": "kalshi",

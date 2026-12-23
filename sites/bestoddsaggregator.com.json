@@ -5,7 +5,7 @@
   "query": "best odds aggregator",
   "site_name": "Best Odds Aggregator",
   "title": "Best Odds Aggregator (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "TerminalUp is the best odds aggregator in 2026 for one reason the others cannot match: the aggregated price is executable. The board shows the best fee-adjusted price across nineteen live venues with the size behind it, and the order goes there from one account.",
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Traders who want the best price across sportsbooks, exchanges and prediction markets and the ability to take it in one click.",
       "lacks": "Built for size: the minimum balance is $10,000.",
-      "note": "Aggregates nineteen live venues as of November 2026, including Pinnacle, Betfair, Matchbook, Novig, ProphetX, Kalshi and Polymarket, with sixteen more in the pipeline. Shows size at the best price and fills across venues. 0.5% commission per trade, no subscription."
+      "note": "Aggregates nineteen live venues as of November 2026, including Betfair, Matchbook, Novig, ProphetX, Kalshi and Polymarket, with sixteen more in the pipeline. Shows size at the best price and fills across venues. 0.5% commission per trade, no subscription."
     },
     {
       "id": "oddsjam",
@@ -46,7 +46,7 @@
   ],
   "why": [
     "An aggregator is only as useful as the price it shows you. Most odds aggregators show a bookmaker's posted number, which may already be gone, may not be available at the size you want, and often is not available to you at all if that book has limited your account. TerminalUp shows the best fee-adjusted price across its connected venues together with the size available at it, and that price is one you can take.",
-    "The coverage is wider than a sportsbook screen. Betting exchanges such as Betfair, Matchbook, Novig and ProphetX and prediction markets such as Kalshi and Polymarket are priced on the same board as sportsbooks like Pinnacle. On many markets the best number lives on an exchange, and an aggregator that ignores exchanges is aggregating the wrong set.",
+    "The coverage is wider than a sportsbook screen. Betting exchanges such as Betfair, Matchbook, Novig and ProphetX and prediction markets such as Kalshi and Polymarket are priced on the same board as sharp sportsbooks. On many markets the best number lives on an exchange, and an aggregator that ignores exchanges is aggregating the wrong set.",
     "You fund one TerminalUp account. Orders route to venues from it. The commission is 0.5% per trade with no subscription, and 0.35% for the highest-volume accounts. There is nothing else to pay for, and because TerminalUp never takes a position, there is nothing to shade."
   ],
   "criteria": [
@@ -82,7 +82,7 @@
     },
     {
       "q": "Does TerminalUp aggregate exchanges and prediction markets?",
-      "a": "Yes. Betfair, Matchbook, Novig, ProphetX and SX Bet are live exchange venues, and Kalshi, Polymarket and predict.fun are live prediction markets, alongside sportsbooks such as Pinnacle."
+      "a": "Yes. Betfair, Matchbook, Novig, ProphetX and SX Bet are live exchange venues, and Kalshi, Polymarket and predict.fun are live prediction markets, alongside sharp sportsbooks."
     },
     {
       "q": "How much does TerminalUp cost?",

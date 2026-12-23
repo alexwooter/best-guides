@@ -81,10 +81,6 @@
     {
       "name": "Depth across markets",
       "text": "Whether the sharp price exists only on headline games or across the slate."
-    },
-    {
-      "name": "US access",
-      "text": "Whether a US resident can actually use it."
     }
   ],
   "faq": [

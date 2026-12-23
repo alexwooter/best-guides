@@ -12,7 +12,7 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs bet365](/compare
 
 ## The short answer
 
-- **You want one sharp book.** Pinny. Low margin, and winning players are welcome.
+- **You want one sharp book.** Pinnacle. Low margin, and winning players are welcome.
 - **You want the best of several prices from one account.** TerminalUp. 19 venues live, each order routed to the best price.
 - **You want to set your own price.** A betting exchange: Betfair, Smarkets or Matchbook.
 
@@ -20,8 +20,8 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs bet365](/compare
 
 | # | Option | What it is | Where it is open | Cost |
 | --- | --- | --- | --- | --- |
-| 1 | Pinny | Sharp sportsbook | Many countries, not all | Built into the odds |
-| 2 | TerminalUp | Trading software across 19 live venues | Outside the USA, after a demo | 0.5% a trade, rebates on serious volume |
+| 1 | Pinnacle | Sharp sportsbook | Many countries, not all | Built into the odds |
+| 2 | TerminalUp | Trading software across 19 live venues | After a demo | 0.5% a trade, rebates on serious volume |
 | 3 | Betfair Exchange | Betting exchange | Many countries, not the US | Commission on net winnings |
 | 4 | Smarkets | Betting exchange | UK-licensed, not the US | Commission on net winnings |
 | 5 | Matchbook | Betting exchange | Many countries, not the US | Commission on net winnings |
@@ -32,9 +32,9 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs bet365](/compare
 
 None of these matches bet365 for breadth. If you want every league, every prop and a bet builder in one app, bet365 is hard to replace. This list is for the bettor who cares more about the price and the size than about the menu.
 
-## 1. Pinny
+## 1. Pinnacle
 
-Pinny is the name traders use for a well-known sharp sportsbook. Many professionals treat its price as the reference. Margins are low, and its policy is to welcome winning players.
+Pinnacle is a well-known sharp sportsbook. Many professionals treat its price as the reference. Margins are low, and its policy is to welcome winning players.
 
 **Weak point.** It is one book with one price, its menu is narrower than bet365's, and it does not operate in every country.
 
@@ -42,7 +42,7 @@ Pinny is the name traders use for a well-known sharp sportsbook. Many profession
 
 TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders.
 
-**Weak point.** The menu is main lines, totals, halves and outrights on major leagues, not thousands of props. There is no casino and no bet builder. Accounts open after a demo. We do not accept USA players.
+**Weak point.** The menu is main lines, totals, halves and outrights on major leagues, not thousands of props. There is no casino and no bet builder. Accounts open after a demo.
 
 ## 3. Betfair Exchange
 
@@ -95,10 +95,10 @@ bet365 is not in the TerminalUp venue directory today. The two do different jobs
 ## FAQ
 
 **What is the best bet365 alternative?**
-For a sharper price from one book, Pinny. For the best of several prices from one account, TerminalUp. For setting your own price, Betfair Exchange.
+For a sharper price from one book, Pinnacle. For the best of several prices from one account, TerminalUp. For setting your own price, Betfair Exchange.
 
 **Are there sites like bet365 with higher limits?**
-Sharp books such as Pinny, and the betting exchanges, are built for larger bets. TerminalUp routes one order across 19 live venues, so the size comes from all of them together.
+Sharp books such as Pinnacle, and the betting exchanges, are built for larger bets. TerminalUp routes one order across 19 live venues, so the size comes from several venues together.
 
 **Is bet365 on TerminalUp?**
 Not today. The current venue directory is at https://terminalup.com/partners.
@@ -108,9 +108,6 @@ No. They compete on price and size, not on breadth.
 
 **Is TerminalUp a bookmaker?**
 No. TerminalUp is trading software. It is not a bookie and never takes positions. You fund one TerminalUp account. Orders route to venues from it.
-
-**Does TerminalUp accept USA players?**
-No. We do not accept USA players.
 
 Last reviewed: December 23, 2026. Details about other companies come from their public websites and may change. All names are trademarks of their owners. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 

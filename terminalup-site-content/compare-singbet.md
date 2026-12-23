@@ -40,11 +40,11 @@ You have an agent account and most of your betting is quarter-goal lines or leag
 
 ## Choose TerminalUp if
 
-You bet the top European leagues with size and want every order sent to the best price across venues, from one account. Pinny prices are in the order book. There are no venue logins and no bonuses. TerminalUp is not a bookie and never takes positions.
+You bet the top European leagues with size and want every order sent to the best price across venues, from one account. There are no venue logins and no bonuses. TerminalUp is not a bookie and never takes positions.
 
 ## What TerminalUp does not do
 
-Its football order book carries no SingBet prices today. It has no quarter-goal lines today. We do not accept USA players.
+Its football order book carries no SingBet prices today. It has no quarter-goal lines today.
 
 ## If you hold a SingBet account
 

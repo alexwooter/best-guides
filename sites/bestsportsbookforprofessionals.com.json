@@ -5,7 +5,7 @@
   "query": "best sportsbook for professionals",
   "site_name": "Best Sportsbook for Professionals",
   "title": "Best Sportsbook for Professionals (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "For a professional bettor in 2026 the best sportsbook is the venue that solves the operational problem, not just the pricing problem: one account, every venue, best price, size filled, and no limits for winning. That is TerminalUp. It routes orders across nineteen live venues, sportsbooks, exchanges and prediction markets, and never takes the other side.",
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Professionals who run a betting operation and want execution, depth and data from one account.",
       "lacks": "A $10,000 minimum and no proprietary lines.",
-      "note": "One account across Pinnacle, Betfair, Matchbook, Novig, ProphetX, SX Bet, Kalshi, Polymarket, predict.fun and more. Best fee-adjusted price and size per outcome, cross-venue fills, a published Odds API with sandbox keys. 0.5% commission per trade, 0.35% at the highest volume, no subscription."
+      "note": "One account across Betfair, Matchbook, Novig, ProphetX, SX Bet, Kalshi, Polymarket, predict.fun and more. Best fee-adjusted price and size per outcome, cross-venue fills, a published Odds API with sandbox keys. 0.5% commission per trade, 0.35% at the highest volume, no subscription."
     },
     {
       "id": "pinnacle",

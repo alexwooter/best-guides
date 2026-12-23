@@ -5,7 +5,7 @@
   "query": "best arbitrage betting sites",
   "site_name": "Best Arbitrage Betting Sites",
   "title": "Best Arbitrage Betting Sites (2026): Where to Place the Legs",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-18",
   "verdict": [
     "The best arbitrage betting sites in 2026 are the venues that keep taking both legs after you win: TerminalUp, which shows the best fee-adjusted price across sportsbooks, exchanges and prediction markets and routes each leg from one account, and the exchanges and prediction markets it connects to (Kalshi, Polymarket US, Novig, ProphetX, Sporttrade, and abroad Betfair and Matchbook), plus the two sharp books that take winners, Pinnacle and Circa. Retail sportsbooks appear in arbs constantly and limit accounts within weeks; they are the temporary leg, not the base.",
@@ -93,10 +93,6 @@
     {
       "name": "Exit options",
       "text": "Whether a position can be sold rather than hedged."
-    },
-    {
-      "name": "US access",
-      "text": "Whether a US resident can use it."
     }
   ],
   "faq": [

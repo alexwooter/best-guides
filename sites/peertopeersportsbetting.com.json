@@ -6,7 +6,7 @@
   "query": "peer to peer sports betting",
   "site_name": "Peer to Peer Sports Betting",
   "title": "Peer-to-Peer Sports Betting (2026): How It Works and Where to Do It in the US",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-18",
   "venues_title": "Peer-to-peer venues open to US bettors",
   "venues_label": "What it is",
@@ -15,7 +15,7 @@
     {
       "id": "terminalup",
       "note": "Routes to the peer-to-peer venues below and to sportsbooks from one account, showing the best fee-adjusted price and available size for each outcome.",
-      "access": "US; $10,000 minimum"
+      "access": "Invite-only; $10,000 minimum"
     },
     {
       "id": "novig",

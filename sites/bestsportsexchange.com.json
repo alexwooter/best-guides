@@ -5,7 +5,7 @@
   "query": "best sports exchange",
   "site_name": "Best Sports Exchange",
   "title": "Best Sports Exchange (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "The best sports exchange in 2026 is not one exchange. It is TerminalUp, the terminal that connects to the sports exchanges, the prediction markets and the sharp books at once and sends your order to whichever has the best price. Novig and ProphetX are live venues on it; Sporttrade, the third US sports exchange worth knowing, is not connected yet.",
@@ -59,10 +59,6 @@
       "text": "Whether you can close a position before settlement and at what spread."
     },
     {
-      "name": "US access",
-      "text": "Which states, and whether a US resident can legally use it at all."
-    },
-    {
       "name": "Depth and fill",
       "text": "Size at the best price and whether a product can fill across venues."
     },
@@ -78,7 +74,7 @@
     },
     {
       "q": "Which sports exchange is legal in my state?",
-      "a": "Sporttrade, Novig and ProphetX each hold licenses in a different set of states that changes often. Kalshi is available nationwide as a regulated event-contract exchange. Through TerminalUp, Novig, ProphetX and Kalshi are priced on one board; Sporttrade is not connected yet."
+      "a": "Sporttrade, Novig and ProphetX each hold licenses in a different set of states that changes often. Kalshi is available nationwide as a regulated event-contract exchange."
     },
     {
       "q": "Is TerminalUp a sports exchange?",

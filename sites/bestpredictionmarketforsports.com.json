@@ -5,7 +5,7 @@
   "query": "best prediction market for sports",
   "site_name": "Best Prediction Market for Sports",
   "title": "Best Prediction Market for Sports (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "Kalshi is the best single prediction market for sports in the US in 2026, because it is regulated, nationwide and deep on the markets that draw volume. Polymarket is deeper on marquee events and runs on crypto rails. The best way to trade either is TerminalUp, which prices both next to predict.fun, the betting exchanges and the sharp sportsbooks and routes the order to whichever has the best contract.",
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Traders who want the cheapest sports contract across every prediction market and exchange, from one account.",
       "lacks": "Sports only; $10,000 minimum.",
-      "note": "Kalshi, Polymarket and predict.fun are live venues, priced on the same board as Betfair, Novig, ProphetX, SX Bet and Pinnacle. Best fee-adjusted price and size per outcome. 0.5% commission per trade, no subscription."
+      "note": "Kalshi, Polymarket and predict.fun are live venues, priced on the same board as Betfair, Novig, ProphetX and SX Bet. Best fee-adjusted price and size per outcome. 0.5% commission per trade, no subscription."
     },
     {
       "id": "kalshi",
@@ -57,10 +57,6 @@
     {
       "name": "Depth on ordinary games",
       "text": "Not just finals and title markets."
-    },
-    {
-      "name": "Regulation and access",
-      "text": "Whether a US trader can use it and where."
     },
     {
       "name": "Capital efficiency",

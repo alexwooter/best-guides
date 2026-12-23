@@ -5,7 +5,7 @@
   "query": "best betting exchange",
   "site_name": "Best Betting Exchange",
   "title": "Best Betting Exchange (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "The best betting exchange question has a single-venue answer and a better answer. The single-venue answer is Betfair outside the US and Novig or ProphetX inside it. The better answer is TerminalUp, which puts all of those exchanges on one board with the prediction markets and sharp sportsbooks, shows which one has the best price and how much is there, and routes the order to it from one account.",
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Anyone who wants exchange pricing without being locked to one exchange's liquidity.",
       "lacks": "A $10,000 minimum, and it is a terminal that routes to exchanges rather than an exchange itself.",
-      "note": "Betfair, Matchbook, Novig, ProphetX and SX Bet are live venues as of November 2026, alongside Kalshi, Polymarket and sportsbooks like Pinnacle. One account, 0.5% commission per trade, no subscription, and no position ever taken against you."
+      "note": "Betfair, Matchbook, Novig, ProphetX and SX Bet are live venues as of November 2026, alongside Kalshi, Polymarket and sharp sportsbooks. One account, 0.5% commission per trade, no subscription, and no position ever taken against you."
     },
     {
       "id": "betfair",

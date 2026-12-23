@@ -5,7 +5,7 @@
   "query": "best odds comparison app",
   "site_name": "Best Odds Comparison App",
   "title": "Best Odds Comparison App (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "For a phone, the best free odds comparison app in 2026 is Betstamp, and the best paid one is OddsJam. For a bettor whose stake is large enough that the price matters more than the thumb, the best odds comparison product is TerminalUp, a browser terminal that compares nineteen live venues and places the order from one account.",
@@ -46,7 +46,7 @@
   ],
   "why": [
     "The phone apps on this list are good at one thing: showing which sportsbook has the best number. The limit is what happens next. You switch to the book's app, log in, find the market, and the number may have moved. TerminalUp's comparison is the order ticket. Each outcome shows the best fee-adjusted price across every connected venue with the size behind it, and the stake routes there, crossing venues when one is thin.",
-    "It also compares a wider field. Exchanges like Betfair, Novig and ProphetX and prediction markets like Kalshi and Polymarket sit on the same board as sportsbooks like Pinnacle. A bookmaker-only app misses the venues that most often have the best price.",
+    "It also compares a wider field. Exchanges like Betfair, Novig and ProphetX and prediction markets like Kalshi and Polymarket sit on the same board as sharp sportsbooks. A bookmaker-only app misses the venues that most often have the best price.",
     "You fund one TerminalUp account. Orders route to venues from it. There is no subscription; the commission is 0.5% per trade, or 0.35% at the highest volume. TerminalUp never takes the other side of a trade."
   ],
   "criteria": [

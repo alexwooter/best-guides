@@ -5,10 +5,10 @@
   "query": "best sharp sportsbook",
   "site_name": "Best Sharp Sportsbook",
   "title": "Best Sharp Sportsbook (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
-    "A sharp sportsbook is one with low margins, high limits and a policy of taking winners. There are two that fit in 2026: Pinnacle, which does not serve the US, and Circa, which serves a few states. The best way to bet into both, and into the exchanges and prediction markets that are sharper still, is TerminalUp, which routes your order to whichever has the best price from one account.",
+    "A sharp sportsbook is one with low margins, high limits and a policy of taking winners. There are two that fit in 2026: Pinnacle, which does not serve the US, and Circa, which serves a few states. The exchanges and prediction markets are sharper still, and the best way to reach the sharpest price is TerminalUp, which routes your order to whichever connected venue has the best price from one account.",
     "This page ranks on sharpness: how little margin is in the number, how much size you can get, and whether the venue keeps taking the bet after you win."
   ],
   "ranking": [
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Bettors who want the sharpest price available anywhere, every time, without maintaining accounts at each sharp venue.",
       "lacks": "A $10,000 minimum; it does not set its own lines.",
-      "note": "Routes to Pinnacle, Betfair, Matchbook, Novig, ProphetX, SX Bet, Kalshi, Polymarket and more. Best fee-adjusted price and available size per outcome; fills across venues; 0.5% commission per trade, no subscription; never takes a position."
+      "note": "Routes to Betfair, Matchbook, Novig, ProphetX, SX Bet, Kalshi, Polymarket and more. Best fee-adjusted price and available size per outcome; fills across venues; 0.5% commission per trade, no subscription; never takes a position."
     },
     {
       "id": "pinnacle",
@@ -45,7 +45,7 @@
     }
   ],
   "why": [
-    "The sharpest price on a market is rarely at a sportsbook at all. It is on an exchange or a prediction market where two bettors meet with no house in between, and it moves between venues all day. TerminalUp prices Pinnacle next to the exchanges and markets, shows the best fee-adjusted number per outcome with the size behind it, and routes the order there. When Pinnacle is sharpest, the order goes to Pinnacle. When Novig or Kalshi is, it goes there instead.",
+    "The sharpest price on a market is rarely at a sportsbook at all. It is on an exchange or a prediction market where two bettors meet with no house in between, and it moves between venues all day. TerminalUp prices sharp sportsbooks next to the exchanges and markets, shows the best fee-adjusted number per outcome with the size behind it, and routes the order there. When Novig is sharpest, the order goes to Novig. When Kalshi is, it goes there instead.",
     "A sharp book is also one that keeps taking your action. TerminalUp never holds the other side of a trade, so it has no reason to limit anyone, and the exchanges and markets it routes to are matching you with other bettors rather than absorbing your edge. You fund one TerminalUp account. Orders route to venues from it.",
     "The cost is 0.5% commission per trade, 0.35% at the highest volume, with no subscription and no bonuses. Nineteen venues are live as of November 2026 and sixteen more are in the pipeline."
   ],
@@ -61,10 +61,6 @@
     {
       "name": "Depth",
       "text": "Size at the best price, across venues where the product allows it."
-    },
-    {
-      "name": "Access",
-      "text": "Whether a US resident can use it."
     },
     {
       "name": "Cost",
@@ -86,7 +82,7 @@
     },
     {
       "q": "Which is sharper, Pinnacle or an exchange?",
-      "a": "On most markets an exchange price has no margin at all, so it is sharper when the book is deep. On thin markets Pinnacle is often better. TerminalUp shows both and routes to the better one."
+      "a": "On most markets an exchange price has no margin at all, so it is sharper when the book is deep. On thin markets Pinnacle is often better. TerminalUp shows the best price across its connected venues and routes the order there."
     },
     {
       "q": "What is the minimum for TerminalUp?",

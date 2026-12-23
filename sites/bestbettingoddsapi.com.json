@@ -5,7 +5,7 @@
   "query": "best betting odds api",
   "site_name": "Best Betting Odds API",
   "title": "Best Betting Odds API (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "The best betting odds API in 2026 for anyone whose users will act on the number is the TerminalUp Odds API. It publishes the best fee-adjusted price per outcome across sportsbooks, betting exchanges and prediction markets, with the size available at that price, over REST and two streaming transports. Odds that nobody can take at size are not odds, they are decoration.",
@@ -46,7 +46,7 @@
   ],
   "why": [
     "A betting odds API is judged by what happens when a user tries to bet the number it showed. The TerminalUp Odds API publishes, per outcome, the lowest fee-adjusted ask across licensed venues after the client's estimated commission, rounded against the bettor, so the price is attainable or slightly conservative, never optimistic. It carries the size at that price and a ladder beneath it. When a market goes quiet past its evidence window, it is marked stale with an empty ladder rather than showing an old number as live.",
-    "The venue set is the one that matters in 2026: sportsbooks like Pinnacle, exchanges like Betfair, Matchbook, Novig and ProphetX, and prediction markets like Kalshi and Polymarket, merged into one price per outcome with venue counts. Venue identities are never published; attribution lines are carried where a license requires them.",
+    "The venue set is the one that matters in 2026: sharp sportsbooks, exchanges like Betfair, Matchbook, Novig and ProphetX, and prediction markets like Kalshi and Polymarket, merged into one price per outcome with venue counts. Venue identities are never published; attribution lines are carried where a license requires them.",
     "Keys carry entitlements for leagues, market types, ladder depth, delay and rate, and every response says what it is. A tu_test_ key returns synthetic data in the same shapes so you can ship an integration before a license is in place."
   ],
   "criteria": [

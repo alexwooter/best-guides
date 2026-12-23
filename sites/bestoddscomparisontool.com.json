@@ -5,7 +5,7 @@
   "query": "best odds comparison tool",
   "site_name": "Best Odds Comparison Tool",
   "title": "Best Odds Comparison Tool (2026)",
-  "updated": "2026-11-27",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "A tool is something you work with, not something you read. By that standard the best odds comparison tool in 2026 is TerminalUp: it compares the best fee-adjusted price across nineteen live venues with the size behind each one, and it lets you act on the comparison with an order that routes from one account.",
@@ -46,7 +46,7 @@
   ],
   "why": [
     "The output of a comparison tool is a decision: where to bet. TerminalUp makes that decision actionable. Each outcome shows the best fee-adjusted price across every connected venue, the size at that price, and the ladder beneath it. The order ticket sends the stake to the best venue, and across several when the best is thin. Nothing is averaged or modeled; the number is one someone could take right now.",
-    "The comparison also covers the venues that most tools skip. Exchanges like Betfair, Matchbook, Novig and ProphetX and prediction markets like Kalshi and Polymarket are on the same board as sportsbooks like Pinnacle. On many markets that is where the best price is.",
+    "The comparison also covers the venues that most tools skip. Exchanges like Betfair, Matchbook, Novig and ProphetX and prediction markets like Kalshi and Polymarket are on the same board as sharp sportsbooks. On many markets that is where the best price is.",
     "You fund one TerminalUp account. Orders route to venues from it. There is no subscription; the commission is 0.5% per trade, or 0.35% at the highest volume. TerminalUp never takes a position, so the comparison has no thumb on the scale."
   ],
   "criteria": [

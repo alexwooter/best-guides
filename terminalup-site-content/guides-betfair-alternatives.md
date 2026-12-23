@@ -21,9 +21,9 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs Betfair Exchange
 | # | Option | What it is | Where it is open | Cost |
 | --- | --- | --- | --- | --- |
 | 1 | Matchbook | Betting exchange | Many countries, not the US | Commission on net winnings |
-| 2 | TerminalUp | Trading software across 19 live venues | Outside the USA, after a demo | 0.5% a trade, rebates on serious volume |
+| 2 | TerminalUp | Trading software across 19 live venues | After a demo | 0.5% a trade, rebates on serious volume |
 | 3 | Smarkets | Betting exchange | UK-licensed, not the US | Commission on net winnings |
-| 4 | Pinny | Sharp sportsbook | Many countries, not all | Built into the odds |
+| 4 | Pinnacle | Sharp sportsbook | Many countries, not all | Built into the odds |
 | 5 | Polymarket | Prediction market | International market and a US app | Low or no fees on most markets |
 | 6 | SX Bet | On-chain betting exchange | Check its terms | Low commission |
 | 7 | BetDEX | Betting exchange | Check its terms | Set by the venue |
@@ -40,7 +40,7 @@ Matchbook is a low-commission betting exchange that exchange traders have truste
 
 TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders. Betfair and Matchbook are both live on it.
 
-**Weak point.** It is not an exchange. You back an outcome or sell a position you hold. There is no lay button and no horse racing. Accounts open after a demo. We do not accept USA players.
+**Weak point.** It is not an exchange. You back an outcome or sell a position you hold. There is no lay button and no horse racing. Accounts open after a demo.
 
 ## 3. Smarkets
 
@@ -48,9 +48,9 @@ Smarkets is a clean, low-commission betting exchange with prices set by other us
 
 **Weak point.** It is thinner than Betfair on most markets.
 
-## 4. Pinny
+## 4. Pinnacle
 
-Pinny is the name traders use for a well-known sharp sportsbook. Exchange traders often use its price as the reference for where a market should be.
+Pinnacle is a well-known sharp sportsbook. Exchange traders often use its price as the reference for where a market should be.
 
 **Weak point.** It is a bookmaker, so you take its price. You cannot offer your own.
 
@@ -106,9 +106,6 @@ Matchbook and Smarkets both sell themselves on low commission. Rates change, so 
 
 **Is TerminalUp a bookmaker?**
 No. TerminalUp is trading software. It is not a bookie and never takes positions. You fund one TerminalUp account. Orders route to venues from it.
-
-**Does TerminalUp accept USA players?**
-No. We do not accept USA players.
 
 Last reviewed: December 23, 2026. Details about other companies come from their public websites and may change. All names are trademarks of their owners. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 

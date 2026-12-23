@@ -5,7 +5,7 @@
   "query": "best high limit betting",
   "site_name": "Best High Limit Betting",
   "title": "Best High Limit Betting (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "High limit betting in 2026 is no longer a sportsbook question. The deepest sports markets are exchanges and prediction markets, where your limit is the book's depth rather than a trader's opinion of you. The best way to bet high limits across all of them is TerminalUp, which merges nineteen live venues into one ladder per outcome and fills your order across them from one account.",
@@ -63,10 +63,6 @@
       "text": "How the number holds as the stake grows."
     },
     {
-      "name": "Access",
-      "text": "Whether a US resident can use it."
-    },
-    {
       "name": "Cost",
       "text": "Commission and fees at volume."
     }
@@ -74,7 +70,7 @@
   "faq": [
     {
       "q": "Where can I bet high limits in the US?",
-      "a": "Circa in its states among sportsbooks, and Kalshi, Novig, ProphetX and the other exchanges and prediction markets, where the limit is the market's depth. TerminalUp fills across all of its connected venues."
+      "a": "Circa in its states among sportsbooks, and Kalshi, Novig, ProphetX and the other exchanges and prediction markets, where the limit is the market's depth."
     },
     {
       "q": "Why are exchange limits higher than sportsbook limits?",

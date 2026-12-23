@@ -5,7 +5,7 @@
   "query": "best sports trading app",
   "site_name": "Best Sports Trading App",
   "title": "Best Sports Trading App (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "The best sports trading app in 2026 is TerminalUp, with one caveat stated up front: it is a web terminal that runs in your browser, not an icon on your phone. For a trader whose stake is large enough that the price matters, that trade-off is the right one, because TerminalUp prices nineteen live venues on one board and routes the order to the best from one account.",
@@ -61,10 +61,6 @@
     {
       "name": "Device",
       "text": "Native app, web app, and how well each works where you actually trade."
-    },
-    {
-      "name": "Access",
-      "text": "US legality and state coverage."
     },
     {
       "name": "Cost",

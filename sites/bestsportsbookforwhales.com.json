@@ -5,11 +5,11 @@
   "query": "best sportsbook for whales",
   "site_name": "Best Sportsbook for Whales",
   "title": "Best Sportsbook for Whales (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "A whale is what a sportsbook calls a customer it expects to lose a lot of money. The moment the whale wins, the name changes to sharp and the limits arrive. In 2026 the best venue for a whale who intends to win is TerminalUp, which routes orders across nineteen live venues, exchanges, prediction markets and sharp books, from one account, and never holds the other side.",
-    "Circa in the US and Pinnacle outside it are the books that will take whale-sized action on price alone, without a host and without a comp. Both are routed through TerminalUp when they have the number."
+    "Circa in the US and Pinnacle outside it are the books that will take whale-sized action on price alone, without a host and without a comp."
   ],
   "ranking": [
     {
@@ -61,10 +61,6 @@
     {
       "name": "Durability",
       "text": "Whether the venue still takes your action after you win."
-    },
-    {
-      "name": "Access",
-      "text": "Whether a US resident can use it."
     },
     {
       "name": "Cost",

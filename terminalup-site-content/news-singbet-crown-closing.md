@@ -77,7 +77,7 @@ Nobody has said. No report covers player balances or withdrawals. Ask your agent
 Yes. SingBet is the name used in English. Crown (皇冠) is the name used in Chinese.
 
 **Where can I bet after SingBet closes?**
-The closest single book is Pinny. Other routes are an Asian book through an agent, a bet broker, a betting exchange, or TerminalUp for the top leagues from one account. The full ranking is at https://terminalup.com/guides/singbet-alternatives.
+The closest single book is Pinnacle. Other routes are an Asian book through an agent, a bet broker, a betting exchange, or TerminalUp for the top leagues from one account. The full ranking is at https://terminalup.com/guides/singbet-alternatives.
 
 **Can I reach SingBet prices through TerminalUp?**
 Not in football today. TerminalUp's football order book carries no SingBet prices.

@@ -6,57 +6,57 @@
   "query": "what is a betting exchange",
   "site_name": "What Is a Betting Exchange",
   "title": "What Is a Betting Exchange? (2026): How It Works, With a Real Order Book",
-  "updated": "2026-11-27",
+  "updated": "2026-12-23",
   "published": "2026-11-18",
   "venues_title": "The exchanges",
   "venues_intro": "Ordered by relevance to a US bettor. The US exchanges are mostly regulated as prediction markets; the mechanics are the same.",
   "venues_label": "What it is",
-  "venues_col": "US access",
+  "venues_col": "Where it is open",
   "venues": [
     {
       "id": "terminalup",
       "note": "Not an exchange itself: one account that routes to exchanges, prediction markets and sportsbooks at the best fee-adjusted price, with size shown.",
-      "access": "Yes; $10,000 minimum"
+      "access": "Invite-only; $10,000 minimum"
     },
     {
       "id": "novig",
       "note": "Sports-only peer-to-peer exchange, relaunched nationwide in August 2026 as a CFTC-designated market.",
-      "access": "Yes"
+      "access": "United States"
     },
     {
       "id": "prophetx",
       "note": "Sports-only exchange with order books, live nationwide since June 2026 under CFTC designation.",
-      "access": "Yes"
+      "access": "United States"
     },
     {
       "id": "sporttrade",
       "note": "State-licensed sports exchange quoting prices in cents.",
-      "access": "A few states"
+      "access": "A few US states"
     },
     {
       "id": "kalshi",
       "note": "Prediction market exchange: same back-and-lay mechanics expressed as Yes and No contracts.",
-      "access": "Yes; sports contracts restricted in a few states"
+      "access": "United States; sports contracts restricted in a few states"
     },
     {
       "id": "betfair",
       "note": "The original and deepest betting exchange. Decimal odds, back and lay, commission on net winnings.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "matchbook",
       "note": "Low-commission exchange popular with sharp bettors on US sports.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "smarkets",
       "note": "UK exchange with a flat commission.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "sxbet",
       "note": "On-chain exchange with order-book trading in crypto.",
-      "access": "No"
+      "access": "Not in the US"
     }
   ],
   "answer": "A betting exchange is a marketplace where bettors bet against each other instead of against a bookmaker. You can back an outcome (bet it happens) or lay it (bet it does not, which means acting as the bookmaker for someone else), at prices set by the other users. Because the exchange is not a party to the bet, there is no margin built into the odds; it charges a commission on net winnings instead, typically 1% to 5%. Exchanges never limit winning customers, and positions can be traded out before the event ends.",

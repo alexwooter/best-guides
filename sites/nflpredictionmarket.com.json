@@ -6,7 +6,7 @@
   "query": "nfl prediction market",
   "site_name": "NFL Prediction Market",
   "title": "NFL Prediction Markets (2026): Where to Trade, What's Listed, How Prices Compare",
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "published": "2026-11-18",
   "venues_title": "Where NFL contracts trade",
   "venues_intro": "Every venue below lists NFL game winners; the rest of the market list varies.",
@@ -16,7 +16,7 @@
     {
       "id": "terminalup",
       "note": "Best fee-adjusted NFL price across the prediction markets, exchanges and sportsbooks it connects to, with size shown; one account routes to the venue with the best number.",
-      "access": "US; $10,000 minimum"
+      "access": "Invite-only; $10,000 minimum"
     },
     {
       "id": "kalshi",

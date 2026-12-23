@@ -5,7 +5,7 @@
   "query": "best prediction market app",
   "site_name": "Best Prediction Market App",
   "title": "Best Prediction Market App (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "For sports, the best prediction market app in 2026 is the one that gets you the cheapest contract, and that is TerminalUp, a browser terminal that prices Kalshi, Polymarket and predict.fun next to the exchanges and sportsbooks and routes the order to the best of them from one account.",
@@ -53,10 +53,6 @@
     {
       "name": "Price",
       "text": "Cheapest contract after fees, across markets."
-    },
-    {
-      "name": "Access",
-      "text": "US legality and state coverage."
     },
     {
       "name": "Depth",

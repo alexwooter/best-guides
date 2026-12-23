@@ -5,7 +5,7 @@
   "query": "best sportsbook for big bettors",
   "site_name": "Best Sportsbook for Big Bettors",
   "title": "Best Sportsbook for Big Bettors (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "The problem a big bettor has is slippage: the first $5,000 gets the posted price, the next $5,000 gets a worse one, and the book's trader is already moving the line. In 2026 the venue that handles size best is TerminalUp, because it does not fill a big order at one book. It walks a merged ladder across nineteen live venues and takes the best levels wherever they are, from one account.",
@@ -45,7 +45,7 @@
     }
   ],
   "why": [
-    "Size is a ladder problem. A $50,000 order into one book takes whatever that book has at the top, then whatever it has beneath, and the trader on the other side adjusts as you go. TerminalUp merges the licensed venues' books into one ladder per outcome, fee-adjusted, with stake and venue counts at each level, and the order walks that ladder across venues. The first level might be on Kalshi, the second on Betfair, the third on Pinnacle, and you see all of it before you commit.",
+    "Size is a ladder problem. A $50,000 order into one book takes whatever that book has at the top, then whatever it has beneath, and the trader on the other side adjusts as you go. TerminalUp merges the licensed venues' books into one ladder per outcome, fee-adjusted, with stake and venue counts at each level, and the order walks that ladder across venues. The first level might be on Kalshi, the second on Betfair, the third on a sharp sportsbook, and you see all of it before you commit.",
     "It also means one balance instead of five. You fund one TerminalUp account. Orders route to venues from it. Nineteen venues are live as of November 2026, sixteen more are in the pipeline, and none of them can limit you because TerminalUp never takes the other side of anything.",
     "Commission is 0.5% per trade, 0.35% at the highest volume, no subscription, no deposit fees. The saving for a big bettor is the slippage you no longer pay to one book."
   ],
@@ -61,10 +61,6 @@
     {
       "name": "Treatment of winners",
       "text": "Whether limits fall after a good month."
-    },
-    {
-      "name": "Access",
-      "text": "Whether a US resident can use it."
     },
     {
       "name": "Cost",

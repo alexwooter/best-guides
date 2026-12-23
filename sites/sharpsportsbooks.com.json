@@ -12,17 +12,17 @@
   "venues_title": "The list",
   "venues_intro": "Every venue here prices with low margin, takes size, and does not throw winners out. Sharp books first, then the exchanges and prediction markets that are sharper still because there is no house in the price.",
   "venues_label": "Why it counts as sharp",
-  "venues_col": "US access",
+  "venues_col": "Where it is open",
   "venues": [
     {
       "id": "terminalup",
-      "note": "Not a book: one account that routes to the sharp books, exchanges and prediction markets below at the best fee-adjusted price, with size shown. Never takes a position, never limits.",
-      "access": "Yes; $10,000 minimum"
+      "note": "Not a book: one account that routes to sportsbooks, exchanges and prediction markets at the best fee-adjusted price, with size shown. Never takes a position, never limits.",
+      "access": "Invite-only; $10,000 minimum"
     },
     {
       "id": "pinnacle",
       "note": "The reference sharp book. Margins of roughly 2% on major markets, the highest limits in the industry, and a published policy of welcoming winners.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "circa",
@@ -32,47 +32,47 @@
     {
       "id": "betfair",
       "note": "The deepest exchange in the world. No margin in the price, commission on net winnings; sharp money sets every number.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "matchbook",
       "note": "Exchange with low commission and sharp US-sports books; a favorite of professionals abroad.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "smarkets",
       "note": "UK exchange, flat 2% commission.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "kalshi",
       "note": "CFTC-regulated prediction market; prices in cents with no vig and the deepest US sports order books outside the big exchanges.",
-      "access": "Yes; sports contracts restricted in a few states"
+      "access": "United States; sports contracts restricted in a few states"
     },
     {
       "id": "polymarket",
       "note": "Prediction market, very deep on major games and futures; US app since January 2026.",
-      "access": "Yes (US app)"
+      "access": "United States (US app)"
     },
     {
       "id": "novig",
       "note": "Sports-only peer-to-peer exchange, no vig, nationwide since August 2026 under CFTC designation.",
-      "access": "Yes"
+      "access": "United States"
     },
     {
       "id": "prophetx",
       "note": "Sports-only exchange, nationwide since June 2026.",
-      "access": "Yes"
+      "access": "United States"
     },
     {
       "id": "sporttrade",
       "note": "State-licensed sports exchange in cents; prices set by users.",
-      "access": "A few states"
+      "access": "A few US states"
     },
     {
       "id": "sxbet",
       "note": "On-chain exchange with order books, settled in crypto.",
-      "access": "No"
+      "access": "Not in the US"
     }
   ],
   "answer": "A sharp sportsbook is one that prices with low margin, accepts large bets, and keeps taking action from bettors who win, using them to sharpen its lines instead of banning them. In 2026 the list is short: Pinnacle (outside the US), Circa (a few US states), the betting exchanges Betfair, Matchbook and Smarkets (outside the US), and the US exchanges and prediction markets (Kalshi, Polymarket US, Novig, ProphetX, Sporttrade) where there is no house margin at all. Everything else limits winners.",

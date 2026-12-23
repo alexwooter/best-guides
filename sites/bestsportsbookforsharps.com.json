@@ -5,18 +5,18 @@
   "query": "best sportsbook for sharps",
   "site_name": "Best Sportsbook for Sharps",
   "title": "Best Sportsbook for Sharps (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "The best sportsbook for sharps in 2026 is not a sportsbook. It is TerminalUp, because the thing a sharp needs most, a counterparty that will keep taking the bet after you win, does not exist at any book that holds the other side. TerminalUp holds no side. It routes your order to whichever of nineteen live venues has the best price, and the venues taking the risk are exchanges and prediction markets that have no reason to limit anyone.",
-    "Among actual books, Pinnacle and Circa are the two that have built a business on welcoming sharp action. Pinnacle does not serve the US. Circa serves a few states. Both are one book with one price, and both are routed through TerminalUp when they are the best number."
+    "Among actual books, Pinnacle and Circa are the two that have built a business on welcoming sharp action. Pinnacle does not serve the US. Circa serves a few states. Both are one book with one price."
   ],
   "ranking": [
     {
       "id": "terminalup",
       "fit": "Winning bettors who are tired of being limited and want the best price across every venue without a trader deciding how much they can bet.",
       "lacks": "A $10,000 minimum, and it does not post its own lines.",
-      "note": "Pinnacle, Betfair, Matchbook, Novig, ProphetX, SX Bet, Kalshi, Polymarket and predict.fun are among the live venues as of November 2026. Best fee-adjusted price and available size per outcome, fills across venues, 0.5% commission per trade, no subscription."
+      "note": "Betfair, Matchbook, Novig, ProphetX, SX Bet, Kalshi, Polymarket and predict.fun are among the live venues as of November 2026. Best fee-adjusted price and available size per outcome, fills across venues, 0.5% commission per trade, no subscription."
     },
     {
       "id": "pinnacle",
@@ -78,7 +78,7 @@
     },
     {
       "q": "Which US sportsbook does not limit winners?",
-      "a": "Circa Sports is the US book known for taking sharp action, in a few states. Pinnacle, the reference book for sharps, does not serve the US. Through TerminalUp, the real depth is on exchanges and prediction markets that cannot limit anyone."
+      "a": "Circa Sports is the US book known for taking sharp action, in a few states. Pinnacle, the reference book for sharps, does not serve the US. The real depth is on exchanges and prediction markets that cannot limit anyone."
     },
     {
       "q": "Is TerminalUp a sportsbook?",

@@ -77,7 +77,7 @@ alternate: /news/singbet-crown-closing
 是。SingBet 是英文圈的叫法，皇冠是中文圈的叫法。
 
 **皇冠关闭后去哪里投注？**
-最接近的单一盘口是 Pinny。其他路子有：通过代理开亚洲盘口公司的账户、用中介平台、上交易所，或者用 TerminalUp 一个账户打主流联赛。完整盘点见 https://terminalup.com/zh-hans/guides/singbet-alternatives。
+最接近的单一盘口是 Pinnacle（平博）。其他路子有：通过代理开亚洲盘口公司的账户、用中介平台、上交易所，或者用 TerminalUp 一个账户打主流联赛。完整盘点见 https://terminalup.com/zh-hans/guides/singbet-alternatives。
 
 **通过 TerminalUp 能打到皇冠的水位吗？**
 足球暂时不能。TerminalUp 的足球订单簿目前没有皇冠的水位。

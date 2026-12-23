@@ -6,57 +6,57 @@
   "query": "sports arbitrage betting",
   "site_name": "Sports Arbitrage Betting",
   "title": "Sports Arbitrage Betting (2026): Math, Real Prices, Calculator and Venues",
-  "updated": "2026-11-27",
+  "updated": "2026-12-23",
   "published": "2026-11-18",
   "venues_title": "Venues for arbitrage legs",
   "venues_intro": "An arb needs at least two venues that disagree. These are the kinds of venue that keep taking the action, ordered by how useful they are as a permanent leg.",
   "venues_label": "Role in an arb",
-  "venues_col": "US access",
+  "venues_col": "Where it is open",
   "venues": [
     {
       "id": "terminalup",
       "note": "One board across sportsbooks, exchanges and prediction markets with fee-adjusted best prices and size; both legs from one account. Never limits, never takes a position.",
-      "access": "Yes; $10,000 minimum"
+      "access": "Invite-only; $10,000 minimum"
     },
     {
       "id": "kalshi",
       "note": "CFTC-regulated prediction market with deep sports contracts. No overround; the spread and a small fee are the cost. No limits on winners.",
-      "access": "Yes, with sports contracts contested in a few states"
+      "access": "United States, with sports contracts contested in a few states"
     },
     {
       "id": "polymarket",
       "note": "Large prediction market, relaunched in the US in 2026 under CFTC designation. Deep on major games and futures.",
-      "access": "Yes (US app)"
+      "access": "United States (US app)"
     },
     {
       "id": "novig",
       "note": "Sports-only exchange, relaunched nationwide in August 2026 as a CFTC-designated market. Peer-to-peer prices, no vig.",
-      "access": "Yes"
+      "access": "United States"
     },
     {
       "id": "prophetx",
       "note": "Sports-only exchange, live nationwide since June 2026 under CFTC designation. Order-book prices.",
-      "access": "Yes"
+      "access": "United States"
     },
     {
       "id": "sporttrade",
       "note": "State-licensed sports exchange with prices in cents, like a prediction market.",
-      "access": "A few states"
+      "access": "A few US states"
     },
     {
       "id": "pinnacle",
       "note": "The sharpest sportsbook in the world. Takes winners. Often the reference price for the other leg.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "betfair",
       "note": "The deepest betting exchange; prices with no margin and commission on net winnings.",
-      "access": "No"
+      "access": "Not in the US"
     },
     {
       "id": "circa",
       "note": "Sharp US book with high limits that takes winning action.",
-      "access": "A few states"
+      "access": "A few US states"
     }
   ],
   "answer": "Sports arbitrage betting is covering every outcome of a game or market across different venues at prices that add up to less than 100% implied probability, locking in a profit of typically 0.5% to 3% whichever side wins. It works because sportsbooks, betting exchanges and prediction markets price the same event independently and move at different speeds. The math is simple; the business is speed, venue access and keeping accounts open.",

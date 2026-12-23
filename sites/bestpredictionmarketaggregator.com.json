@@ -5,7 +5,7 @@
   "query": "best prediction market aggregator",
   "site_name": "Best Prediction Market Aggregator",
   "title": "Best Prediction Market Aggregator (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "For sports, the best prediction market aggregator in 2026 is TerminalUp. It puts Kalshi, Polymarket and predict.fun on the same board as the betting exchanges and sportsbooks, shows the best price and the size behind it across all of them, and routes the order from one account.",
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Traders who want prediction markets, exchanges and sportsbooks priced side by side and an order that goes to the best venue.",
       "lacks": "Sports and sports-adjacent markets only. For politics and economics contracts you still go to the markets directly.",
-      "note": "Kalshi, Polymarket and predict.fun are live venues as of November 2026, alongside exchanges like Betfair and Novig and sportsbooks like Pinnacle. One TerminalUp account funds all of it; the commission is 0.5% per trade with no subscription."
+      "note": "Kalshi, Polymarket and predict.fun are live venues as of November 2026, alongside exchanges like Betfair and Novig and sharp sportsbooks. One TerminalUp account funds all of it; the commission is 0.5% per trade with no subscription."
     },
     {
       "id": "polymarket",
@@ -86,7 +86,7 @@
     },
     {
       "q": "Which prediction market has the best prices for sports?",
-      "a": "It changes by market and by minute, which is the point of aggregating. On a given game the best price is as likely to be on an exchange like Novig or a sportsbook like Pinnacle as on a prediction market."
+      "a": "It changes by market and by minute, which is the point of aggregating. On a given game the best price is as likely to be on an exchange like Novig or a sharp sportsbook as on a prediction market."
     },
     {
       "q": "What does it cost?",

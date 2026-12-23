@@ -13,7 +13,7 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs SBOBET](/compare
 
 ## The short answer
 
-- **You want the same thing from one book.** Pinny. Low margin, winners welcome, and a full Asian ladder with quarter lines.
+- **You want the same thing from one book.** Pinnacle. Low margin, winners welcome, and a full Asian ladder with quarter lines.
 - **You bet the top European leagues and want the best of several prices.** TerminalUp. One account, 19 venues live, each order routed to the best price.
 - **You cannot open Asian accounts directly.** A bet broker puts several Asian books behind one account and one wallet.
 
@@ -21,7 +21,7 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs SBOBET](/compare
 
 | # | Option | What it is | Account | Handicap ladder | Fees |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Pinny | Sharp sportsbook | Direct where it operates, through agents in much of Asia | Full Asian ladder, quarter lines included | Built into the odds |
+| 1 | Pinnacle | Sharp sportsbook | Direct where it operates, through agents in much of Asia | Full Asian ladder, quarter lines included | Built into the odds |
 | 2 | TerminalUp | Trading software across 19 live venues | One TerminalUp account, opened after a demo | Whole and half goals today, no quarter lines | 0.5% a trade, rebates on serious volume |
 | 3 | SingBet (Crown) | Asian sportsbook | Through agents and brokers | Asian handicap, quarter lines included | Built into the odds |
 | 4 | Maxbet | Asian sportsbook, formerly IBCBET | Mostly through agents and brokers | Asian handicap, quarter lines included | Built into the odds |
@@ -32,17 +32,17 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs SBOBET](/compare
 | 9 | Betfair Exchange | Betting exchange | Direct where it operates, through brokers elsewhere | Asian handicap markets on football | Commission on net winnings |
 | 10 | Matchbook | Betting exchange | Direct where it operates, through brokers elsewhere | Handicap and totals on major leagues | Commission on net winnings |
 
-## 1. Pinny
+## 1. Pinnacle
 
-Pinny is the name traders use for a well-known sharp sportsbook. Many professionals treat its price as the reference. Margins are low, winning players are welcome, and it runs a full Asian handicap and totals ladder with quarter lines. For an SBOBET bettor it is the closest like-for-like book.
+Pinnacle is a well-known sharp sportsbook. Many professionals treat its price as the reference. Margins are low, winning players are welcome, and it runs a full Asian handicap and totals ladder with quarter lines. For an SBOBET bettor it is the closest like-for-like book.
 
 **Weak point.** It is one book with one price, and it does not operate in every country.
 
 ## 2. TerminalUp
 
-TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders. Pinny prices are in the order book.
+TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders.
 
-**Weak point.** Football today covers the Premier League, Serie A, La Liga and Ligue 1, with handicap and totals at whole and half goals. Quarter-goal lines are not offered today. If quarter lines or lower leagues are most of your betting, start with Pinny or an Asian book and use TerminalUp for the top leagues. We do not accept USA players.
+**Weak point.** Football today covers the Premier League, Serie A, La Liga and Ligue 1, with handicap and totals at whole and half goals. Quarter-goal lines are not offered today. If quarter lines or lower leagues are most of your betting, start with Pinnacle or an Asian book and use TerminalUp for the top leagues.
 
 ## 3. SingBet (Crown)
 
@@ -101,10 +101,10 @@ It does not replace SBOBET line for line. It has no quarter-goal lines today and
 ## FAQ
 
 **What is the best SBOBET alternative?**
-For a full Asian handicap ladder from one book, Pinny. For the top European leagues at whole and half goals, TerminalUp routes each order to the best price across 19 live venues from one account.
+For a full Asian handicap ladder from one book, Pinnacle. For the top European leagues at whole and half goals, TerminalUp routes each order to the best price across 19 live venues from one account.
 
 **Which books price quarter lines like SBOBET?**
-Pinny, SingBet (Crown) and Maxbet all price Asian handicap with quarter lines. SingBet is reported to be closing in February 2027, which the platform has not confirmed.
+Pinnacle, SingBet (Crown) and Maxbet all price Asian handicap with quarter lines. SingBet is reported to be closing in February 2027, which the platform has not confirmed.
 
 **Can I use SBOBET in my country?**
 SBOBET decides that, and it does not serve every country. Its own site has the current position.
@@ -117,9 +117,6 @@ SBOBET is listed in the TerminalUp directory at https://terminalup.com/partners.
 
 **Is TerminalUp a bookmaker?**
 No. TerminalUp is trading software. It is not a bookie and never takes positions. You fund one TerminalUp account. Orders route to venues from it.
-
-**Does TerminalUp accept USA players?**
-No. We do not accept USA players.
 
 Last reviewed: December 23, 2026. Details about other companies come from their public websites and may change. All names are trademarks of their owners. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 

@@ -47,7 +47,7 @@ Betstamp is a free odds screen with line shopping across books and a tracker for
 
 TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders.
 
-**Weak point.** It is not an odds screen and does not replace one. It has no expected value or arbitrage finder, and it shows the venues it routes to, not every sportsbook. Accounts open after a demo. We do not accept USA players.
+**Weak point.** It is not an odds screen and does not replace one. It has no expected value or arbitrage finder, and it shows the venues it routes to, not every sportsbook. Accounts open after a demo.
 
 ## 4. Pikkit
 
@@ -101,9 +101,6 @@ Of this list, only TerminalUp. Every screen and scanner leaves the placing to yo
 
 **Is TerminalUp a bookmaker?**
 No. TerminalUp is trading software. It is not a bookie and never takes positions. You fund one TerminalUp account. Orders route to venues from it.
-
-**Does TerminalUp accept USA players?**
-No. We do not accept USA players.
 
 Last reviewed: December 23, 2026. Details about other companies come from their public websites and may change. All names are trademarks of their owners. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 

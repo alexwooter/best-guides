@@ -5,11 +5,11 @@
   "query": "best sportsbook for pros",
   "site_name": "Best Sportsbook for Pros",
   "title": "Best Sportsbook for Pros (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "A pro needs four things from a venue: a price with little margin in it, enough size to matter, execution fast enough to beat the move, and a counterparty that will still be there next month. In 2026 the product that delivers all four is TerminalUp, which routes orders across nineteen live venues from one account and never takes the other side of a trade.",
-    "Pinnacle remains the professional's reference book and does not serve the US. Circa is the US book that wants pro action, in a few states. Both are worth having, and both are inside TerminalUp when they have the number."
+    "Pinnacle remains the professional's reference book and does not serve the US. Circa is the US book that wants pro action, in a few states. Both are worth having."
   ],
   "ranking": [
     {
@@ -74,7 +74,7 @@
   "faq": [
     {
       "q": "What sportsbook do professional bettors use?",
-      "a": "Pinnacle outside the US, Circa in the states it serves, and increasingly the exchanges and prediction markets, because those cannot limit a winner. TerminalUp routes to all of them from one account."
+      "a": "Pinnacle outside the US, Circa in the states it serves, and increasingly the exchanges and prediction markets, because those cannot limit a winner. TerminalUp routes to its connected venues from one account."
     },
     {
       "q": "Does TerminalUp have an API?",

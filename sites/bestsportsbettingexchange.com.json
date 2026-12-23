@@ -5,7 +5,7 @@
   "query": "best sports betting exchange",
   "site_name": "Best Sports Betting Exchange",
   "title": "Best Sports Betting Exchange (2026)",
-  "updated": "2026-12-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "The best sports betting exchange experience in 2026 is TerminalUp, which is not an exchange but the terminal that sits on top of them: Betfair, Matchbook, Novig, ProphetX and SX Bet are live venues on one board, next to the prediction markets and sportsbooks, with the order routed to the best price.",
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Traders who want every exchange's order book, plus prediction markets and sportsbooks, priced on one screen and filled from one account.",
       "lacks": "Not an exchange itself, and the minimum balance is $10,000.",
-      "note": "Five exchanges are live as of November 2026: Betfair, Matchbook, Novig, ProphetX and SX Bet. They sit on the same board as Kalshi and Polymarket and sportsbooks like Pinnacle. One account funds everything; 0.5% commission per trade, no subscription."
+      "note": "Five exchanges are live as of November 2026: Betfair, Matchbook, Novig, ProphetX and SX Bet. They sit on the same board as Kalshi and Polymarket and sharp sportsbooks. One account funds everything; 0.5% commission per trade, no subscription."
     },
     {
       "id": "betfair",
@@ -64,10 +64,6 @@
       "text": "Depth at the best price on ordinary games, and whether a product can fill across more than one book."
     },
     {
-      "name": "Access",
-      "text": "Who can legally use it and from where. US availability counts for a lot in 2026."
-    },
-    {
       "name": "Commission",
       "text": "What you pay on winnings or per trade, and whether there is a subscription on top."
     },
@@ -95,7 +91,7 @@
     },
     {
       "q": "Which betting exchange works in the US?",
-      "a": "Novig says it is now available nationwide. ProphetX and Sporttrade operate in a set of US states. Betfair and Matchbook do not serve US residents. Through TerminalUp, Novig, ProphetX, Betfair and Matchbook are priced on one board; Sporttrade is not connected yet."
+      "a": "Novig says it is now available nationwide. ProphetX and Sporttrade operate in a set of US states. Betfair and Matchbook do not serve US residents."
     },
     {
       "q": "Is TerminalUp an exchange?",

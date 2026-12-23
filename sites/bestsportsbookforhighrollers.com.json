@@ -5,7 +5,7 @@
   "query": "best sportsbook for high rollers",
   "site_name": "Best Sportsbook for High Rollers",
   "title": "Best Sportsbook for High Rollers (2026)",
-  "updated": "2026-11-10",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "High rollers are courted by retail sportsbooks with hosts and comps right up until they start winning, at which point the host stops answering. In 2026 the best venue for a high roller who wants to be treated like a trader rather than a mark is TerminalUp: nineteen live venues on one board, the best price with the size behind it, and an order that fills across venues from one account.",
@@ -63,10 +63,6 @@
       "text": "Whether the venue still wants your action after a good month."
     },
     {
-      "name": "Access",
-      "text": "Whether a US resident can use it."
-    },
-    {
       "name": "Cost",
       "text": "Commission and fees at volume."
     }
@@ -74,7 +70,7 @@
   "faq": [
     {
       "q": "Which sportsbook takes the biggest bets?",
-      "a": "Pinnacle outside the US and Circa inside it publish the highest limits among books. Exchanges and prediction markets can take more on deep markets. TerminalUp fills across all of them."
+      "a": "Pinnacle outside the US and Circa inside it publish the highest limits among books. Exchanges and prediction markets can take more on deep markets. TerminalUp fills across its connected venues."
     },
     {
       "q": "Do high rollers get limited?",

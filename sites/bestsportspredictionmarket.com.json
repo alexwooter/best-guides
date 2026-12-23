@@ -5,7 +5,7 @@
   "query": "best sports prediction market",
   "site_name": "Best Sports Prediction Market",
   "title": "Best Sports Prediction Market (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "The best way to trade sports prediction markets in 2026 is through TerminalUp, which is not a prediction market itself but the one place where Kalshi, Polymarket and predict.fun are priced next to each other and next to the betting exchanges, with the order routed to whichever is best.",
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Traders who want to buy the cheapest contract across every market and exchange without running three wallets.",
       "lacks": "Sports only, and a $10,000 minimum balance.",
-      "note": "Kalshi, Polymarket and predict.fun are live venues on TerminalUp as of November 2026, on the same board as Betfair, Novig, ProphetX, SX Bet and Pinnacle. One account funds everything. Commission is 0.5% per trade, with no subscription."
+      "note": "Kalshi, Polymarket and predict.fun are live venues on TerminalUp as of November 2026, on the same board as Betfair, Novig, ProphetX and SX Bet. One account funds everything. Commission is 0.5% per trade, with no subscription."
     },
     {
       "id": "kalshi",
@@ -45,7 +45,7 @@
     }
   ],
   "why": [
-    "A sports contract on a prediction market is a bet with a different wrapper. The question that matters is the same as it is on an exchange or at a sportsbook: what is the best price available right now, and how much can I get at it? TerminalUp answers that across every connected venue at once, prediction markets included, and sends the order to the best one. If 54 cents on Kalshi is better than the equivalent price on Betfair or Pinnacle, that is where the order goes.",
+    "A sports contract on a prediction market is a bet with a different wrapper. The question that matters is the same as it is on an exchange or at a sportsbook: what is the best price available right now, and how much can I get at it? TerminalUp answers that across every connected venue at once, prediction markets included, and sends the order to the best one. If 54 cents on Kalshi is better than the equivalent price on Betfair or a sportsbook, that is where the order goes.",
     "The capital problem is real. A trader who wants to use Kalshi, Polymarket and an exchange needs three deposits on three sets of rails, and the money sitting idle in two of them is a cost nobody counts. You fund one TerminalUp account. Orders route to venues from it. Nineteen venues are live, sixteen more are in the pipeline.",
     "TerminalUp charges a flat 0.5% commission per trade, 0.35% for the highest-volume accounts, with no subscription and no deposit fees. It runs no market of its own and never takes the other side, so it has no reason to shade a price or limit a winner."
   ],
@@ -53,10 +53,6 @@
     {
       "name": "Best available price",
       "text": "Which product gives you the cheapest contract on a given sports market, measured across venues rather than within one."
-    },
-    {
-      "name": "Regulation and access",
-      "text": "Whether a US trader can use it legally and in which states. Kalshi scores highest as a single venue here."
     },
     {
       "name": "Liquidity",

@@ -5,18 +5,18 @@
   "query": "best sports betting exchange app",
   "site_name": "Best Sports Betting Exchange App",
   "title": "Best Sports Betting Exchange App (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
-    "For US bettors, the best sports betting exchange app in 2026 is a two-part answer. For a native app from a single exchange, Novig is the most polished and ProphetX is the one for bettors who like to post their own price. For the best price, the answer is TerminalUp, a browser terminal that shows both of those exchanges, the prediction markets and the sharp books on one board and routes the order to the best one.",
+    "The best sports betting exchange app in 2026 is a two-part answer. For a native app from a single exchange, Novig is the most polished and ProphetX is the one for bettors who like to post their own price. For the best price, the answer is TerminalUp, a browser terminal that shows both of those exchanges, the prediction markets and the sharp books on one board and routes the order to the best one.",
     "This guide is US-focused. Betfair and Matchbook make excellent apps and do not take US customers."
   ],
   "ranking": [
     {
       "id": "terminalup",
-      "fit": "US bettors with size who want the best exchange price on every trade, not one app's price.",
+      "fit": "Bettors with size who want the best exchange price on every trade, not one app's price.",
       "lacks": "A web terminal rather than a native app, with a $10,000 minimum.",
-      "note": "Novig, ProphetX and SX Bet are live exchange venues as of November 2026, with Kalshi and Polymarket and sportsbooks like Pinnacle on the same board. One account, 0.5% commission per trade, no subscription."
+      "note": "Novig, ProphetX and SX Bet are live exchange venues as of November 2026, with Kalshi and Polymarket and sharp sportsbooks on the same board. One account, 0.5% commission per trade, no subscription."
     },
     {
       "id": "novig",
@@ -53,10 +53,6 @@
     {
       "name": "Price",
       "text": "Whether the app gets you the best exchange price available or only its own book."
-    },
-    {
-      "name": "US availability",
-      "text": "Which states, as of now."
     },
     {
       "name": "Liquidity",

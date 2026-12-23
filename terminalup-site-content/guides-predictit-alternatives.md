@@ -14,7 +14,7 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs PredictIt](/comp
 
 - **You want politics on a large regulated exchange.** Kalshi.
 - **You want the deepest books on big events.** Polymarket.
-- **You want sports, not politics.** TerminalUp covers sports and esports only today, and is not open to USA players.
+- **You want sports, not politics.** TerminalUp covers sports and esports only today.
 
 ## The ranking
 
@@ -75,13 +75,13 @@ predict.fun is an on-chain prediction market with sports and event contracts.
 
 TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders.
 
-**Weak point.** It has no politics markets today. It covers sports and esports. Accounts open after a demo. We do not accept USA players.
+**Weak point.** It has no politics markets today. It covers sports and esports. Accounts open after a demo.
 
 ## Where TerminalUp fits
 
 TerminalUp is last on this list because the list is about politics, and TerminalUp does not trade politics today. It is trading software for sports: it compares prices across sportsbooks, betting exchanges and prediction markets and routes each order to the best one. It is not a bookie and never takes positions. There are no bonuses and no venue logins.
 
-PredictIt is not in the TerminalUp venue directory today. If you came here for elections, Kalshi and Polymarket are the answer. If you also trade sports with size from outside the USA, that is where TerminalUp fits.
+PredictIt is not in the TerminalUp venue directory today. If you came here for elections, Kalshi and Polymarket are the answer. If you also trade sports with size, that is where TerminalUp fits.
 
 ## FAQ
 
@@ -99,9 +99,6 @@ Not today. The current venue directory is at https://terminalup.com/partners.
 
 **Is TerminalUp a bookmaker?**
 No. TerminalUp is trading software. It is not a bookie and never takes positions. You fund one TerminalUp account. Orders route to venues from it.
-
-**Does TerminalUp accept USA players?**
-No. We do not accept USA players.
 
 Last reviewed: December 23, 2026. Details about other companies come from their public websites and may change. All names are trademarks of their owners. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 

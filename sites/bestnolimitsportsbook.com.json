@@ -5,7 +5,7 @@
   "query": "best no limit sportsbook",
   "site_name": "Best No Limit Sportsbook",
   "title": "Best No Limit Sportsbook (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "There is no such thing as a no limit sportsbook. Every book has a maximum, and the maximum drops the moment you win. The closest thing to no limit in 2026 is TerminalUp, where your limit is not a number set by a trader but the combined depth of nineteen live venues at the price you want, filled in one order.",
@@ -61,10 +61,6 @@
     {
       "name": "Price at size",
       "text": "Whether the number holds as you add size, or degrades level by level."
-    },
-    {
-      "name": "Access",
-      "text": "Whether a US resident can use it legally."
     },
     {
       "name": "Cost",

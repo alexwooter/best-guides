@@ -6,7 +6,7 @@ lang: en
 
 # Best FanDuel alternatives
 
-**FanDuel is one of the largest sportsbooks in the US, known for a fast, clean app. People look beside it to line-shop, to bet against other bettors instead of a house, or to find more room for a large bet. These are ten real options, ranked for a bettor in the United States, with one for readers outside it.**
+**FanDuel is one of the largest sportsbooks in the US, known for a fast, clean app. People look beside it to line-shop, to bet against other bettors instead of a house, or to find more room for a large bet. These are ten real options, ranked.**
 
 As of December 23, 2026. For a side-by-side, see [TerminalUp vs FanDuel](/compare/fanduel).
 
@@ -14,22 +14,22 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs FanDuel](/compar
 
 - **You want a second sportsbook to line-shop.** DraftKings, then BetMGM and Caesars.
 - **You want to trade against other bettors.** Kalshi, Novig, ProphetX or Sporttrade.
-- **You are outside the USA and bet with size.** TerminalUp. One account, 19 venues live.
+- **You bet main lines with size and want the best of several prices.** TerminalUp. One account, 19 venues live.
 
 ## The ranking
 
-| # | Option | What it is | Open to US residents | Cost |
+| # | Option | What it is | Where it is open | Cost |
 | --- | --- | --- | --- | --- |
-| 1 | DraftKings | Regulated US sportsbook | Yes, in the states where it is licensed | Built into the odds |
-| 2 | Kalshi | CFTC-regulated prediction market | Yes | Trading fees per contract |
-| 3 | ProphetX | Peer-to-peer sports exchange | Yes, by state | Commission on winnings, per ProphetX |
-| 4 | Novig | Peer-to-peer sports exchange | Yes, by state | Commission-free, per Novig |
-| 5 | BetMGM | Regulated US sportsbook | Yes, in the states where it is licensed | Built into the odds |
-| 6 | Circa Sports | Las Vegas sportsbook known for large limits | In a few states | Built into the odds |
-| 7 | Caesars Sportsbook | Regulated US sportsbook | Yes, in the states where it is licensed | Built into the odds |
-| 8 | Sporttrade | Regulated sports exchange | In the states where it is licensed | Commission on trades, per Sporttrade |
-| 9 | Underdog | US sports app with event contracts | Yes | See the app |
-| 10 | TerminalUp | Trading software across 19 live venues | No | 0.5% a trade, rebates on serious volume |
+| 1 | DraftKings | Regulated US sportsbook | US states where it is licensed | Built into the odds |
+| 2 | Kalshi | CFTC-regulated prediction market | United States | Trading fees per contract |
+| 3 | ProphetX | Peer-to-peer sports exchange | United States, by state | Commission on winnings, per ProphetX |
+| 4 | Novig | Peer-to-peer sports exchange | United States, by state | Commission-free, per Novig |
+| 5 | BetMGM | Regulated US sportsbook | US states where it is licensed | Built into the odds |
+| 6 | Circa Sports | Las Vegas sportsbook known for large limits | A few US states | Built into the odds |
+| 7 | Caesars Sportsbook | Regulated US sportsbook | US states where it is licensed | Built into the odds |
+| 8 | Sporttrade | Regulated sports exchange | US states where it is licensed | Commission on trades, per Sporttrade |
+| 9 | Underdog | US sports app with event contracts | United States | See the app |
+| 10 | TerminalUp | Trading software across 19 live venues | After a demo | 0.5% a trade, rebates on serious volume |
 
 ## 1. DraftKings
 
@@ -89,13 +89,13 @@ Underdog is a US sports app with predictions, pick'em and fantasy, and event con
 
 TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders.
 
-**Weak point.** We do not accept USA players, so for most FanDuel customers it is not an option. It is on this list for readers outside the USA. It has no same-game parlays and no casino.
+**Weak point.** It is built for traders who bet main lines with size, not for a sportsbook-app bettor. It has no same-game parlays and no casino. Accounts open after a demo.
 
 ## Where TerminalUp fits
 
 TerminalUp is not a bookie and never takes positions. It is software that compares prices across sportsbooks, betting exchanges and prediction markets and routes each order to the best one. There are no bonuses and no venue logins.
 
-FanDuel is not in the TerminalUp venue directory today, and TerminalUp does not accept USA players. It sits last on a US list for that reason. For a bettor outside the USA who cares about price and size on the main lines, it is the only entry here that checks several venues on every order.
+FanDuel is not in the TerminalUp venue directory today. TerminalUp sits last here because this is a list for sportsbook-app bettors. For a bettor who cares about price and size on the main lines, it is the only entry here that checks several venues on every order.
 
 ## FAQ
 
@@ -108,14 +108,8 @@ Exchanges and prediction markets such as Kalshi, ProphetX, Novig and Sporttrade 
 **Is FanDuel on TerminalUp?**
 Not today. The current venue directory is at https://terminalup.com/partners.
 
-**Can I use TerminalUp in the United States?**
-No. TerminalUp does not accept USA players.
-
 **Is TerminalUp a bookmaker?**
 No. TerminalUp is trading software. It is not a bookie and never takes positions. You fund one TerminalUp account. Orders route to venues from it.
-
-**Does TerminalUp accept USA players?**
-No. We do not accept USA players.
 
 Last reviewed: December 23, 2026. Details about other companies come from their public websites and may change. All names are trademarks of their owners. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 
