@@ -65,6 +65,17 @@ Files:
 | zh-news-singbet-crown-closing.md | /zh-hans/news/singbet-crown-closing |
 | zh-guides-singbet-alternatives.md | /zh-hans/guides/singbet-alternatives |
 | zh-compare-singbet.md | /zh-hans/compare/singbet |
+| guides-sbobet-alternatives.md | /guides/sbobet-alternatives |
+| guides-polymarket-alternatives.md | /guides/polymarket-alternatives |
+| guides-kalshi-alternatives.md | /guides/kalshi-alternatives |
+| guides-bet365-alternatives.md | /guides/bet365-alternatives |
+| guides-betfair-alternatives.md | /guides/betfair-alternatives |
+| guides-oddsjam-alternatives.md | /guides/oddsjam-alternatives |
+| guides-draftkings-alternatives.md | /guides/draftkings-alternatives |
+| guides-fanduel-alternatives.md | /guides/fanduel-alternatives |
+| guides-predictit-alternatives.md | /guides/predictit-alternatives |
+| guides-rebelbetting-alternatives.md | /guides/rebelbetting-alternatives |
+| zh-guides-sbobet-alternatives.md | /zh-hans/guides/sbobet-alternatives |
 | compare-3et.md | /compare/3et |
 | compare-betwar.md | /compare/betwar |
 | compare-vx.md | /compare/vx |
@@ -108,3 +119,7 @@ Each page file starts with a small header block (path, title, meta title, meta d
 The SingBet pages (news, guide, compare, in both languages) carry an "as of" date and the closure as reported. Update all six the day SingBet confirms or denies it.
 
 Last reviewed: December 23, 2026.
+
+## Venue alternatives guides
+
+Files named `guides-<venue>-alternatives.md` are ranked "Best X alternatives" guides, one per venue of the compare hub, in the layout of `guides-singbet-alternatives.md`: lead, short answer, ranking table, one numbered section per option with a weak point, where TerminalUp fits, FAQ, closing note, demo link. They follow the copy rules of the SingBet pages: 19 venues, Pinny, no USA players, 0.5% a trade with rebates on serious volume, no bonuses, no minimum or volume figures, nothing negative about a partner venue or about OddsJam, and the last line is the demo link. TerminalUp is ranked where the facts put it, which is last on the US sportsbook and politics lists. On the Guides hub they sit in one group titled "Venue alternatives".
