@@ -15,8 +15,10 @@ Last updated: December 23, 2026. We update this page the day the closure is conf
 
 - **December 3, 2026.** The Telegram channel 东南亚头条 (@bx6680) posted that the platform had issued a notice. According to the post, Crown closes after the monthly settlement of February 22, 2027 and accepts no bets from then on.
 - The same post says year-end red packets will not be calculated for the three periods from November 23, 2026 to February 22, 2027. Monthly dividends are to be paid as scheduled. The last one is paid on the day of the final settlement or within one to two days after it.
+- **December 3, 2026.** The Chinese-language industry news site wgi888.com ran the same date in one line: Crown closes after February 22, 2027 and takes no more bets. Its page counter showed 61,697 reads on December 23.
 - **December 3, 2026.** A second Telegram channel (@xgrj0) carried the same closing date in one line, with no further detail.
 - **December 4, 2026.** BetUnfair, an odds monitoring service that tracks SingBet prices, wrote in English that SingBet will close in February 2027. The post gives no day and names no source for the closure. It says the last day for bets and the withdrawal deadline have not been announced.
+- **December 4, 2026.** A second Chinese-language site, kuaibaoguang.cn, described it as an industry rumor passed on through channel reposts and still waiting on confirmation from the platform.
 - **December 17, 2026.** The first channel returned to the story and called it hearsay (网传) that still awaits confirmation from the platform. It said the exact closing time and the arrangements for accounts, balances and withdrawals were not clear.
 
 Red packets and dividends are terms from the agent side of the business. That suggests the notice was written for agents, not for players.
@@ -50,7 +52,9 @@ We ranked ten real options, with account type, handicap ladder, fees and weak po
 - NewsAgent Data, December 3, 2026, repost of @bx6680: https://newsagentdata.com/news/a/1248491599-2027-2-22
 - The original December 3 post: https://t.me/bx6680/42078
 - NewsAgent Data, December 3, 2026, repost of @xgrj0: https://newsagentdata.com/news/a/1248935587-2027-2-22
+- wgi888.com, December 3, 2026: https://www.wgi888.com/news/206375.html
 - BetUnfair, December 4, 2026: https://betunfair.io/blog/singbet-crown-closure
+- kuaibaoguang.cn, December 4, 2026: https://kuaibaoguang.cn/crown-platform-to-close-in-2027/
 - NewsAgent Data, December 17, 2026, repost of @bx6680: https://newsagentdata.com/news/a/1407856328-2027-2-22
 
 ## FAQ

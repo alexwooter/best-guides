@@ -15,8 +15,10 @@ alternate: /news/singbet-crown-closing
 
 - **2026年12月3日。** Telegram 频道“东南亚头条”（@bx6680）发帖称平台已发出通知：皇冠将在2027年2月22日当月结算结束后正式关闭，届时不再接受投注。
 - 同一帖子还提到：从2026年11月23日到2027年2月22日这三期，不再计算年尾红包；每月分红照常发放，最后一期分红在最后一次月结当天或之后一到两天内发放。
+- **2026年12月3日。** 中文行业资讯站 wgi888.com 用一句话发了同一个日期：皇冠在2027年2月22日后关闭，不再接受任何投注。12月23日该页显示阅读量61,697。
 - **2026年12月3日。** 另一个 Telegram 频道（@xgrj0）也发了同一个关闭日期，只有一句话，没有更多细节。
 - **2026年12月4日。** 跟踪皇冠水位的赔率监控服务 BetUnfair 用英文发文称，SingBet 将在2027年2月关闭。文章没有给出具体日期，也没有说明消息来源，并称最后下注日和提款截止日都还没有公布。
+- **2026年12月4日。** 另一家中文站点 kuaibaoguang.cn 把它称为业内传闻，说消息主要靠频道转载流传，仍待平台官方确认。
 - **2026年12月17日。** 第一个频道再次提到此事，这次用的词是“网传”，并说消息尚待平台官方确认，具体关闭时间以及账户、余额、提现的安排都不明确。
 
 年尾红包和分红都是代理线上的说法，所以这份通知看起来是发给代理的，不是发给会员的。
@@ -50,7 +52,9 @@ alternate: /news/singbet-crown-closing
 - NewsAgent Data，2026年12月3日，转载 @bx6680：https://newsagentdata.com/news/a/1248491599-2027-2-22
 - 12月3日原帖：https://t.me/bx6680/42078
 - NewsAgent Data，2026年12月3日，转载 @xgrj0：https://newsagentdata.com/news/a/1248935587-2027-2-22
+- wgi888.com，2026年12月3日：https://www.wgi888.com/news/206375.html
 - BetUnfair，2026年12月4日：https://betunfair.io/blog/singbet-crown-closure
+- kuaibaoguang.cn，2026年12月4日：https://kuaibaoguang.cn/crown-platform-to-close-in-2027/
 - NewsAgent Data，2026年12月17日，转载 @bx6680：https://newsagentdata.com/news/a/1407856328-2027-2-22
 
 ## 常见问题
