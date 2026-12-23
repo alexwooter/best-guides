@@ -5,7 +5,7 @@
   "query": "best high limit sportsbook",
   "site_name": "Best High Limit Sportsbook",
   "title": "Best High Limit Sportsbook (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-10",
   "verdict": [
     "If you bet with size, the best high limit option in 2026 is TerminalUp. It is not a sportsbook, and that is the point: no sportsbook sets your limit, because the order is filled across nineteen live venues, sportsbooks, exchanges and prediction markets together, for as much size as the combined books can hold.",
@@ -91,6 +91,14 @@
     {
       "q": "Does TerminalUp offer bonuses for large deposits?",
       "a": "No. There are no deposit incentives of any kind. The value is the best price across venues and the depth to fill a large order."
+    },
+    {
+      "q": "Is SingBet (Crown) closing?",
+      "a": "It is reported, not confirmed. Chinese-language industry channels say it will close after its monthly settlement of February 22, 2027. As of December 23, 2026 the platform has not said so in public."
+    },
+    {
+      "q": "Where do high-limit bettors go if SingBet closes?",
+      "a": "To another sharp book, an Asian book through an agent, a bet broker or a betting exchange. For the top European leagues, TerminalUp routes each order to the best price across nineteen live venues from one account."
     }
   ],
   "related": [
@@ -115,5 +123,28 @@
     "favicon": "ring",
     "label": 6,
     "footer": 4
-  }
+  },
+  "sections": [
+    {
+      "h2": "SingBet (Crown) is reported to be closing",
+      "blocks": [
+        {
+          "p": "As of December 23, 2026, Chinese-language industry channels report that SingBet, the Asian handicap book known in Chinese as Crown, will close after its monthly settlement of February 22, 2027 and take no bets after that. The platform has not confirmed it, and nothing has been said about player balances."
+        },
+        {
+          "p": "SingBet has been one of the books that takes large football bets on Asian lines. If it goes, that size has to land somewhere else: another sharp book, an Asian book through an agent, a bet broker, or an exchange. TerminalUp takes the top European leagues at whole and half goals from one account. It has no quarter-goal lines today."
+        },
+        {
+          "p": "If you hold an account there, ask your agent for their last bet and withdrawal dates."
+        },
+        {
+          "source": {
+            "text": "The reports, the sources and a ranked list of ten alternatives:",
+            "url": "https://terminalup.com/guides/singbet-alternatives",
+            "label": "Best SingBet (Crown) alternatives"
+          }
+        }
+      ]
+    }
+  ]
 }

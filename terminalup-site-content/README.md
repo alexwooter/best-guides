@@ -4,10 +4,10 @@ Source copy for pages on https://terminalup.com. The site is built from the sepa
 
 Rules that apply to every file here:
 
-- English only.
+- English only, except the pages whose file name starts with `zh-`. Those are Simplified Chinese (`lang: zh-Hans` in the header) and each names its English twin in `alternate:`. The agent copies the Chinese text as written and never machine-translates.
 - Legal entity name is "TerminalUp Inc.".
 - TerminalUp is trading software. It is not a sportsbook, casino or betting operator.
-- No venue count anywhere. Link the directory at /partners.
+- No venue count anywhere, except on the SingBet pages listed below, which say "19 venues live" (Alex, December 23, 2026). Never 35. Elsewhere link the directory at /partners.
 - Speed figures are company-reported and are never a fill guarantee.
 - Custody is described with one sentence only: "You fund one TerminalUp account. Orders route to venues from it."
 - No bonus or promotion language.
@@ -60,6 +60,11 @@ Files:
 | compare-underdog.md | /compare/underdog |
 | compare-rothera.md | /compare/rothera |
 | compare-singbet.md | /compare/singbet |
+| news-singbet-crown-closing.md | /news/singbet-crown-closing |
+| guides-singbet-alternatives.md | /guides/singbet-alternatives |
+| zh-news-singbet-crown-closing.md | /zh/news/singbet-crown-closing |
+| zh-guides-singbet-alternatives.md | /zh/guides/singbet-alternatives |
+| zh-compare-singbet.md | /zh/compare/singbet |
 | compare-3et.md | /compare/3et |
 | compare-betwar.md | /compare/betwar |
 | compare-vx.md | /compare/vx |
@@ -98,6 +103,8 @@ Files:
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
-Each page file starts with a small header block (path, title, meta title, meta description), then the page body. Every "FAQ" section is also the page's FAQPage structured data, with the same questions and answers.
+Each page file starts with a small header block (path, title, meta title, meta description, and on the SingBet pages `lang` and `alternate`), then the page body. `lang` sets the page language. `alternate` is the path of the same page in the other language; the two pages point at each other with hreflang. Every "FAQ" section (headed "常见问题" on Chinese pages) is also the page's FAQPage structured data, with the same questions and answers.
 
-Last reviewed: December 16, 2026.
+The SingBet pages (news, guide, compare, in both languages) carry an "as of" date and the closure as reported. Update all six the day SingBet confirms or denies it.
+
+Last reviewed: December 23, 2026.

@@ -1,0 +1,76 @@
+path: /news/singbet-crown-closing
+title: Is SingBet (Crown) closing?
+meta_title: Is SingBet (Crown) Closing? What Is Reported, as of Dec 23, 2026 | TerminalUp
+meta_description: Chinese industry channels report that SingBet (Crown, 皇冠) will close after its February 22, 2027 monthly settlement. The platform has not confirmed it. What is reported, what is not known, and the sources.
+lang: en
+alternate: /zh/news/singbet-crown-closing
+
+# Is SingBet (Crown) closing?
+
+**As of December 23, 2026: reported, not confirmed. Chinese-language industry channels say SingBet, known in Chinese as Crown (皇冠), has told its network it will close after the monthly settlement of February 22, 2027 and take no bets after that. We have found no public notice from the platform itself.**
+
+Last updated: December 23, 2026. We update this page the day the closure is confirmed or denied.
+
+## What is reported
+
+- **December 3, 2026.** The Telegram channel 东南亚头条 (@bx6680) posted that the platform had issued a notice. According to the post, Crown closes after the monthly settlement of February 22, 2027 and accepts no bets from then on.
+- The same post says year-end red packets will not be calculated for the three periods from November 23, 2026 to February 22, 2027. Monthly dividends are to be paid as scheduled. The last one is paid on the day of the final settlement or within one to two days after it.
+- **December 3, 2026.** A second Telegram channel (@xgrj0) carried the same closing date in one line, with no further detail.
+- **December 17, 2026.** The first channel returned to the story and called it hearsay (网传) that still awaits confirmation from the platform. It said the exact closing time and the arrangements for accounts, balances and withdrawals were not clear.
+
+Red packets and dividends are terms from the agent side of the business. That suggests the notice was written for agents, not for players.
+
+## What is not known
+
+- Whether the platform will confirm it in public.
+- What happens to player balances and withdrawals. No report covers it.
+- The last moment a bet is accepted. The reports say "after the February 22 settlement" and give no time.
+- Whether agents and brokers who resell SingBet prices have been given different dates.
+- Whether the brand carries on in another form.
+
+## Is the date February 17 or February 22?
+
+Every report we found gives February 22, 2027. None gives February 17.
+
+## What we checked
+
+On December 23, 2026 we searched in English and in Chinese and opened the pages. We looked for three things: a notice from the platform itself, an agent site carrying one, and discussion on the arbusers forum. We found none of the three. English-language trade press has not covered it. Many websites use the Crown name in Chinese. We did not treat any of them as the platform's voice.
+
+## If you hold a SingBet account
+
+Ask your agent for their last bet and withdrawal dates.
+
+## Where to bet next
+
+We ranked ten real options, with account type, handicap ladder, fees and weak points: [Best SingBet (Crown) alternatives](/guides/singbet-alternatives). For a side-by-side with TerminalUp, see [TerminalUp vs SingBet (Crown)](/compare/singbet).
+
+## Sources
+
+- NewsAgent Data, December 3, 2026, repost of @bx6680: https://newsagentdata.com/news/a/1248491599-2027-2-22
+- The original December 3 post: https://t.me/bx6680/42078
+- NewsAgent Data, December 3, 2026, repost of @xgrj0: https://newsagentdata.com/news/a/1248935587-2027-2-22
+- NewsAgent Data, December 17, 2026, repost of @bx6680: https://newsagentdata.com/news/a/1407856328-2027-2-22
+
+## FAQ
+
+**Is SingBet closing?**
+It is reported, not confirmed. Chinese-language industry channels say SingBet (Crown) will close after its monthly settlement of February 22, 2027. As of December 23, 2026 the platform has not confirmed it in public.
+
+**When is SingBet closing?**
+The reported date is February 22, 2027, after that month's settlement, with no bets taken afterwards. No report gives a time of day. No source gives February 17.
+
+**What happens to SingBet balances?**
+Nobody has said. No report covers player balances or withdrawals. Ask your agent for their last bet and withdrawal dates.
+
+**Are SingBet and Crown the same book?**
+Yes. SingBet is the name used in English. Crown (皇冠) is the name used in Chinese.
+
+**Where can I bet after SingBet closes?**
+The closest single book is Pinny. Other routes are an Asian book through an agent, a bet broker, a betting exchange, or TerminalUp for the top leagues from one account. The full ranking is at https://terminalup.com/guides/singbet-alternatives.
+
+**Can I reach SingBet prices through TerminalUp?**
+No. TerminalUp does not route orders to SingBet.
+
+Last reviewed: December 23, 2026. This page reports what public channels say and is not a statement from SingBet. SingBet and Crown are names of their owner. Corrections: win@terminalup.com.
+
+[Book a demo](https://terminalup.com/contact)

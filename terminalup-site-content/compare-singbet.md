@@ -1,52 +1,78 @@
 path: /compare/singbet
-title: TerminalUp vs Singbet
-meta_title: TerminalUp vs Singbet | TerminalUp
-meta_description: How TerminalUp and Singbet differ: what Singbet does well, and where trading software that compares prices across venues and routes each order fits next to it.
+title: TerminalUp vs SingBet (Crown)
+meta_title: TerminalUp vs SingBet (Crown) | TerminalUp
+meta_description: How TerminalUp and SingBet (Crown, 皇冠) differ, as of December 23, 2026: what each is, accounts, handicap ladder, fees, and what the reported February 2027 closure changes.
+lang: en
+alternate: /zh/compare/singbet
 
-# TerminalUp vs Singbet
+# TerminalUp vs SingBet (Crown)
 
-**Singbet is one of the best-known sportsbooks in Asia, with sharp lines and high limits. TerminalUp is trading software that compares prices across sportsbooks, betting exchanges and prediction markets and routes each order to the best available price from one account.** Singbet is listed as a confirmed venue in the TerminalUp directory. You fund one TerminalUp account. Orders route to venues from it.
+**SingBet, known in Chinese as Crown (皇冠), is one of the best-known Asian handicap sportsbooks, with sharp lines and high limits. TerminalUp is trading software that compares prices across sportsbooks, betting exchanges and prediction markets and routes each order to the best available price from one account.** You fund one TerminalUp account. Orders route to venues from it.
 
-## What Singbet does well
+As of December 23, 2026, SingBet is reported to be closing after its February 22, 2027 monthly settlement. The platform has not confirmed it. Details: [Is SingBet (Crown) closing?](/news/singbet-crown-closing)
 
-Singbet is an Asian sportsbook known for sharp lines and high betting limits.
+## What SingBet does well
 
-- Sharp lines that professional bettors watch closely.
+- Sharp football lines that professional bettors watch closely.
 - High betting limits.
-- Wide coverage of global sports.
+- Asian handicap and totals with quarter-goal lines.
 
-## Not either/or
+## Side by side
 
-TerminalUp does not compete with Singbet. It is software that sits on top of venues and compares their prices. The current directory is at https://terminalup.com/partners.
-
-| | Singbet | TerminalUp |
+| | SingBet (Crown) | TerminalUp |
 | --- | --- | --- |
-| What it is | Asian sportsbook known for sharp lines and high limits | Cross-venue trading terminal with order routing |
-| Prices you see | Singbet's own odds | Prices across the venues in its directory |
-| Where the order goes | Singbet | The venue with the best available price |
-| Accounts you need | A Singbet account | One TerminalUp account |
-| Fees | Built into the odds Singbet sets | 0.5% commission on trades, no subscription |
-| Access | Set by Singbet | Invite-only, $10,000 minimum deposit |
+| What it is | Asian sportsbook | Trading software with order routing |
+| Prices you see | SingBet's own odds | Prices across 19 live venues |
+| Where the order goes | SingBet | The venue with the best available price |
+| Account | Through an agent | One TerminalUp account, opened after a demo |
+| Football today | A wide list of leagues | Premier League, Serie A, La Liga, Ligue 1 |
+| Handicap ladder | Asian lines, quarter goals included | Whole and half goals, no quarter lines today |
+| Fees | Built into the odds | 0.5% a trade, rebates on serious volume |
+| Speed | Set by SingBet | Trades are done in under 1 second |
+| Trading API | No public one that we could find | For the biggest-volume traders |
+| Status | Reported to close after February 22, 2027, not confirmed | Live since September 2026 |
 
-## Choose Singbet directly if
+## Choose SingBet while it runs if
 
-You have access to Singbet and want to bet into one Asian book.
+You have an agent account and most of your betting is quarter-goal lines or leagues outside the top four.
 
 ## Choose TerminalUp if
 
-You trade with size and want prices compared across venues on every order, from one account.
+You bet the top European leagues with size and want every order sent to the best price across venues, from one account. Pinny prices are in the order book. There are no venue logins and no bonuses. TerminalUp is not a bookie and never takes positions.
+
+## What TerminalUp does not do
+
+It does not route orders to SingBet. It has no quarter-goal lines today. We do not accept USA players.
+
+## If you hold a SingBet account
+
+Ask your agent for their last bet and withdrawal dates. For other places to bet, see [Best SingBet (Crown) alternatives](/guides/singbet-alternatives).
 
 ## FAQ
 
-**Is Singbet on TerminalUp?**
-Singbet is listed as a confirmed venue in the TerminalUp directory. The current list is at https://terminalup.com/partners.
+**Is SingBet closing?**
+It is reported, not confirmed. Chinese-language industry channels say SingBet (Crown) will close after its monthly settlement of February 22, 2027. As of December 23, 2026 the platform has not confirmed it in public.
+
+**When is SingBet closing?**
+The reported date is February 22, 2027, after that month's settlement. No source gives February 17.
+
+**What happens to SingBet balances?**
+No report covers player balances or withdrawals. Ask your agent for their last bet and withdrawal dates.
+
+**Is SingBet on TerminalUp?**
+No. TerminalUp does not route orders to SingBet.
 
 **Is TerminalUp a sportsbook?**
-No. TerminalUp is trading software. It routes orders to sportsbooks, betting exchanges and prediction markets, holds no book and never takes the other side of a trade.
+No. TerminalUp is trading software. It is not a bookie and never takes positions.
 
 **What does TerminalUp cost?**
-0.5% commission on trades, no subscription, with a $10,000 minimum deposit.
+0.5% a trade, with rebates on serious volume. There are no bonuses.
 
-Last reviewed: November 26, 2026. Details about Singbet come from its public website (https://singbet.uk) and may change. Singbet is a trademark of its owner. Venue directory: https://terminalup.com/partners. Corrections: win@terminalup.com.
+**Where can I bet next?**
+See the ranked list of ten options at https://terminalup.com/guides/singbet-alternatives.
+
+Last reviewed: December 23, 2026. Details about SingBet come from public sources and may change. SingBet and Crown are names of their owner. Corrections: win@terminalup.com.
 
 See all comparisons: https://terminalup.com/compare
+
+[Book a demo](https://terminalup.com/contact)

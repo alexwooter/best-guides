@@ -7,7 +7,7 @@
   "query": "sharp sportsbooks",
   "site_name": "Sharp Sportsbooks",
   "title": "Sharp Sportsbooks: The Full List (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-23",
   "published": "2026-11-18",
   "venues_title": "The list",
   "venues_intro": "Every venue here prices with low margin, takes size, and does not throw winners out. Sharp books first, then the exchanges and prediction markets that are sharper still because there is no house in the price.",
@@ -176,6 +176,24 @@
           "p": "The practical problem with the list is that the sharpest price moves between its members through the day, and a bettor who wants it needs balances at all of them. Pinnacle and the big exchanges are closed to US residents, Circa is in a handful of states, and the prediction markets and US exchanges each have their own app, balance and fee schedule. Consolidating that into one place is the job of a cross-venue terminal."
         }
       ]
+    },
+    {
+      "h2": "A sharp book may be leaving: SingBet (Crown)",
+      "blocks": [
+        {
+          "p": "SingBet, called Crown in Chinese, belongs on any list of sharp books. Professional bettors watch its football lines closely. In early December 2026, Chinese-language industry channels reported that it will close after its monthly settlement of February 22, 2027. On December 17 the channel that first carried the story described it as hearsay still waiting on the platform. Treat it as reported, not confirmed."
+        },
+        {
+          "p": "What it would change: one fewer sharp price on Asian handicap football. Bettors who used it as a second opinion on a line lose that."
+        },
+        {
+          "source": {
+            "text": "What is reported and what is not, with sources:",
+            "url": "https://terminalup.com/news/singbet-crown-closing",
+            "label": "Is SingBet (Crown) closing?"
+          }
+        }
+      ]
     }
   ],
   "takeaways": [
@@ -212,6 +230,14 @@
     {
       "q": "Do sharp sportsbooks offer bonuses?",
       "a": "No. Their price is the offer. Bonuses are funded by margin, and a sharp book has little of it to spend."
+    },
+    {
+      "q": "Is SingBet a sharp sportsbook?",
+      "a": "Yes. SingBet, known in Chinese as Crown, is an Asian sportsbook whose football lines professional bettors watch closely. As of December 23, 2026 it is reported, but not confirmed, to be closing after February 22, 2027."
+    },
+    {
+      "q": "When is SingBet closing?",
+      "a": "The reported date is February 22, 2027, after that month's settlement. The platform has not confirmed it."
     }
   ],
   "related": [
