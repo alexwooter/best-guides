@@ -51,6 +51,7 @@ Both at once: [TerminalUp vs trading Kalshi and Polymarket directly](/compare/ka
 | [BetMGM](/compare/betmgm) | Regulated US sportsbook | No |
 | [Caesars Sportsbook](/compare/caesars) | Regulated US sportsbook | No |
 | [bet365](/compare/bet365) | Global sportsbook | No |
+| [Stake](/compare/stake) | Crypto casino and sportsbook | No |
 | [DraftKings](/compare/draftkings) | Regulated US sportsbook | Yes |
 | [SBOBET](/compare/sbobet) | Asian sportsbook known for Asian handicap markets | Yes |
 | [SingBet (Crown)](/compare/singbet) | Asian sportsbook known for sharp lines and high limits | Yes |
