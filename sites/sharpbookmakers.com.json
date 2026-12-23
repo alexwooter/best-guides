@@ -1,0 +1,230 @@
+{
+  "domain": "sharpbookmakers.com",
+  "kind": "article",
+  "template": "article",
+  "cluster": "sharp",
+  "label": "Guide",
+  "query": "sharp bookmakers",
+  "site_name": "Sharp Bookmakers",
+  "title": "Sharp Bookmakers (2026)",
+  "updated": "2026-12-23",
+  "published": "2026-12-23",
+  "answer": "A sharp bookmaker prices with a thin margin, takes large bets and keeps serving customers who win. In 2026 the names professionals give are Pinny, SBOBET, SingBet (Crown) and Maxbet, with 3ET and Vertex for bettors who work through an agent. The betting exchanges, Betfair, Matchbook and Smarkets, are sharp by design because no house sits in the price. TerminalUp is not a bookmaker, but it reaches several sharp prices from one account. The opposite of sharp is soft: a bookmaker that earns from margin and promotions and reduces the stakes of customers who beat it.",
+  "sections": [
+    {
+      "h2": "Sharp and soft, in plain terms",
+      "blocks": [
+        {
+          "p": "Every bookmaker has to answer one question: what do you do with a customer who wins. A soft bookmaker treats that customer as a cost and cuts the stakes it will accept. A sharp bookmaker treats the same customer as information. It takes the bet, moves its price, and ends up with a better line for everyone who bets after."
+        },
+        {
+          "p": "Neither model is wrong. A soft book is built for casual bettors and gives them offers, apps and a wide menu. A sharp book is built for volume and gives its customers a price and room to bet. The mistake is expecting one to behave like the other."
+        }
+      ]
+    },
+    {
+      "h2": "The sharp bookmakers",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Bookmaker",
+              "Known for",
+              "How you get an account"
+            ],
+            "rows": [
+              [
+                "Pinny",
+                "Low margin, winners welcome, a full Asian handicap ladder",
+                "Direct where it operates, through agents in much of Asia"
+              ],
+              [
+                "SBOBET",
+                "Asian handicap football and high-volume players",
+                "Direct where it is licensed, through agents elsewhere"
+              ],
+              [
+                "SingBet (Crown)",
+                "Sharp football lines and large bets",
+                "Through agents and brokers"
+              ],
+              [
+                "Maxbet",
+                "Benchmark Asian handicap lines, formerly IBCBET",
+                "Mostly through agents and brokers"
+              ],
+              [
+                "3ET",
+                "High limits and low margin for serious bettors",
+                "Through agents and brokers"
+              ],
+              [
+                "Vertex (VX)",
+                "High limits on major sports",
+                "Through agents and brokers"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "Pinny is the name traders use for a well-known sharp sportsbook, and it is the one most bettors mean when they say sharp. The others on the list are the Asian books professionals price against. SingBet carries a caution for 2027, covered below."
+        }
+      ]
+    },
+    {
+      "h2": "Exchanges are sharp by design",
+      "blocks": [
+        {
+          "p": "A betting exchange does not set a price. Its customers do, by offering and taking bets with each other, and the exchange charges commission on net winnings. With no house on the other side there is nobody with a reason to limit a winner."
+        },
+        {
+          "table": {
+            "head": [
+              "Exchange",
+              "Known for"
+            ],
+            "rows": [
+              [
+                "Betfair Exchange",
+                "The original exchange, with the deepest liquidity on major sports"
+              ],
+              [
+                "Matchbook",
+                "Low commission and a long record with exchange traders"
+              ],
+              [
+                "Smarkets",
+                "A clean exchange with low commission, strong on football and politics"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The limit on an exchange is liquidity. On a headline match there is plenty. Below the top leagues the money thins out, and a large order moves the price."
+        }
+      ]
+    },
+    {
+      "h2": "How to tell if a bookmaker is sharp",
+      "blocks": [
+        {
+          "list": [
+            "Look at the margin on a main line. Add the implied probabilities of both sides of an Asian handicap. The closer the total is to 100%, the thinner the margin.",
+            "Ask what happens to winners. A sharp book says in public that winning customers are welcome, and its long-term customers confirm it.",
+            "Watch whose price moves first. When team news breaks, sharp books move and the rest follow.",
+            "Check the ladder. A sharp football book prices quarter lines and alternative handicaps, not just the main line.",
+            "Notice what it does not do. No sign-up offer and no daily promotions is usually a good sign."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Why the sharp price matters even if you bet elsewhere",
+      "blocks": [
+        {
+          "p": "The closing price at a sharp bookmaker is the best public estimate of a match's true odds. Professionals grade their own betting against it. If you regularly bet at a better price than the sharp close, you are probably doing something right, whatever a short run of results says."
+        },
+        {
+          "p": "That is also how soft bookmakers spot their sharp customers. They compare the price you took with where the sharp books ended up."
+        }
+      ]
+    },
+    {
+      "h2": "Getting an account",
+      "blocks": [
+        {
+          "p": "There are four routes. A direct account, where the bookmaker is licensed in your country. An agent, the normal route for most Asian books. A bet broker such as MollyBet, AsianConnect, BetInAsia, VOdds or Sportmarket, which puts several books and exchanges behind one account and one wallet. Or a trading terminal, which routes each order to the venue with the best price."
+        },
+        {
+          "p": "Betting laws differ by country. Check what applies where you live before you open anything."
+        }
+      ]
+    },
+    {
+      "h2": "One of them may be leaving: SingBet (Crown)",
+      "blocks": [
+        {
+          "p": "As of December 23, 2026, Chinese-language industry channels report that SingBet will close after its monthly settlement of February 22, 2027 and take no bets after that. The platform has not confirmed it, and no report covers player balances. If you hold an account there, ask your agent for their last bet and withdrawal dates."
+        },
+        {
+          "source": {
+            "text": "The reports, the open questions and the sources:",
+            "url": "https://terminalup.com/news/singbet-crown-closing",
+            "label": "Is SingBet (Crown) closing?"
+          }
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "A sharp bookmaker runs a thin margin, takes large bets and keeps serving customers who win.",
+    "Pinny, SBOBET, SingBet (Crown) and Maxbet are the names professionals give first.",
+    "Betting exchanges are sharp by design, because the price comes from other customers.",
+    "The sharp closing price is the benchmark serious bettors grade themselves against.",
+    "SingBet is reported to close after February 22, 2027. The platform has not confirmed it."
+  ],
+  "terminalup": [
+    "TerminalUp is not a bookie and never takes positions, so it has no reason to limit anyone. It is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. There are no venue logins and no bonuses.",
+    "Nineteen venues are live: sportsbooks, betting exchanges and prediction markets, with Pinny prices in the order book. Each order goes to the best available price, and trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders. TerminalUp does not accept USA players."
+  ],
+  "cta": {
+    "url": "https://terminalup.com/contact",
+    "text": "Book a demo"
+  },
+  "faq": [
+    {
+      "q": "What is a sharp bookmaker?",
+      "a": "A bookmaker that prices with a thin margin, accepts large bets and keeps taking action from customers who win, using their bets to improve its lines."
+    },
+    {
+      "q": "Which bookmakers are sharp?",
+      "a": "Pinny is the one most professionals name first. SBOBET, SingBet (Crown) and Maxbet are the Asian books named beside it, with 3ET and Vertex for bettors who use an agent."
+    },
+    {
+      "q": "What is a soft bookmaker?",
+      "a": "A bookmaker built for casual bettors. It earns from margin and promotions and manages risk by reducing the stakes of customers who win over time."
+    },
+    {
+      "q": "Do sharp bookmakers limit winners?",
+      "a": "As a policy, no. A sharp book uses winning customers to sharpen its prices. Every book still sets a maximum bet on each market."
+    },
+    {
+      "q": "Are betting exchanges sharp?",
+      "a": "Yes, by design. On Betfair, Matchbook or Smarkets the price comes from other customers and the exchange earns commission, so nobody has a reason to limit a winner."
+    },
+    {
+      "q": "What is the difference between a sharp bookmaker and a bet broker?",
+      "a": "The bookmaker takes the bet. The broker gives you one account that reaches several bookmakers and exchanges, and places the bet with one of them."
+    },
+    {
+      "q": "Is SingBet closing?",
+      "a": "It is reported, not confirmed. Chinese-language industry channels say SingBet (Crown) will close after its monthly settlement of February 22, 2027. As of December 23, 2026 the platform has not confirmed it."
+    },
+    {
+      "q": "Is TerminalUp a sharp bookmaker?",
+      "a": "No. TerminalUp is trading software that routes orders to 19 live venues from one account. It never takes positions and does not accept USA players."
+    }
+  ],
+  "related": [
+    "bestasianbookmakers.com",
+    "sharpsportsbooks.com",
+    "sharpestsportsbooks.com",
+    "whatisasharpbettor.com",
+    "bestsharpsportsbook.com",
+    "whatisvig.com",
+    "whatisabettingexchange.com",
+    "besthighlimitsportsbook.com"
+  ],
+  "look": {
+    "palette": "navy-gold",
+    "type": "sans-serifhead",
+    "h2": "rule-top",
+    "layout": "compact",
+    "order": "A",
+    "radius": 4,
+    "width": 760,
+    "favicon": "dot",
+    "label": 5,
+    "footer": 2
+  }
+}
