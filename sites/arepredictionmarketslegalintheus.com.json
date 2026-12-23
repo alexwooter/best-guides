@@ -5,12 +5,12 @@
   "cluster": "prediction",
   "query": "are prediction markets legal in the us",
   "site_name": "Are Prediction Markets Legal in the US",
-  "title": "Are Prediction Markets Legal in the US? (November 2026)",
-  "updated": "2026-11-18",
+  "title": "Are Prediction Markets Legal in the US? (December 2026)",
+  "updated": "2026-12-23",
   "published": "2026-11-18",
   "answer": "Yes, with one live dispute. Prediction markets that operate as exchanges registered with the Commodity Futures Trading Commission (Kalshi, Polymarket US, Novig, ProphetX and others) are legal to run nationwide under federal law, and their contracts on economics, politics, weather and most other topics are not seriously contested. Sports contracts are the exception: several states say they are sports betting under state law, federal appeals courts have split, the CFTC is suing states to assert exclusive jurisdiction, and petitions are pending at the Supreme Court. A few states have court orders restricting sports contracts for their residents.",
   "intro": [
-    "This page describes the position as of November 18, 2026. It changes by the week. It is general information, not legal advice; the venue you use publishes its own list of where each contract is available."
+    "This page was first written on November 18, 2026. The parts dated December 2026 were added on December 23 from the sources linked under them. The position changes by the week. It is general information, not legal advice; the venue you use publishes its own list of where each contract is available."
   ],
   "sections": [
     {
@@ -21,6 +21,70 @@
         },
         {
           "p": "Under this framework a contract listed by a designated market is a federally regulated derivative, and the venues' position is that states cannot regulate it as gambling, in the same way states cannot regulate corn futures."
+        }
+      ]
+    },
+    {
+      "h2": "Which prediction markets are legal in the US",
+      "blocks": [
+        {
+          "p": "Under federal law a prediction market can operate in the US when its exchange is a designated contract market on the CFTC's public list. We read the list on December 23, 2026."
+        },
+        {
+          "table": {
+            "head": [
+              "Name on the CFTC list",
+              "Status",
+              "Date"
+            ],
+            "rows": [
+              [
+                "Kalshi",
+                "Designated",
+                "November 3, 2020"
+              ],
+              [
+                "QCX LLC, doing business as Polymarket US",
+                "Designated",
+                "July 9, 2025"
+              ],
+              [
+                "ProphetX LLC",
+                "Designated",
+                "June 11, 2026"
+              ],
+              [
+                "Sporttrade DCM LLC",
+                "Designated",
+                "October 30, 2026"
+              ],
+              [
+                "RSBIX, LLC, doing business as Matchbook US",
+                "Designated",
+                "December 17, 2026"
+              ],
+              [
+                "Smarkets Board of Trade Exchange LLC",
+                "Pending",
+                "March 3, 2026"
+              ],
+              [
+                "PredictIT Exchange DCM, Inc.",
+                "Pending",
+                "October 5, 2026"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "CFTC, Industry Filings: Designated Contract Markets, read December 23, 2026.",
+            "label": "cftc.gov",
+            "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations?type=DCM"
+          }
+        },
+        {
+          "p": "Designated means the CFTC has approved the exchange. Pending means it has applied. The list uses legal names, so look for the company behind the brand: Polymarket US is listed as QCX LLC."
         }
       ]
     },
@@ -41,7 +105,7 @@
             "rows": [
               [
                 "Third Circuit (New Jersey)",
-                "2025",
+                "April 6, 2026",
                 "Sided with Kalshi; state gambling law preempted for its contracts",
                 "Sports contracts protected in the Third Circuit's states pending further review"
               ],
@@ -72,14 +136,45 @@
               [
                 "Supreme Court",
                 "Pending",
-                "Petitions filed; Kalshi's response due December 7, 2026",
-                "No decision on whether to hear the cases expected before December"
+                "New Jersey's petition, No. 26-299. Kalshi opposed it on December 7, 2026 and New Jersey replied on December 17",
+                "Distributed on December 22 for the conference of January 8, 2027. No decision yet on whether to hear it"
               ]
             ]
           }
         },
         {
           "p": "The appeals courts therefore disagree on the central question, whether a sports event contract is a swap. That split is why the Supreme Court is being asked to decide."
+        },
+        {
+          "h3": "December 2026"
+        },
+        {
+          "list": [
+            "December 4: the CFTC approved a final rule on event contracts. It replaces a flat ban on contracts that involve gaming and four other listed activities with a case-by-case public interest review. It takes effect February 8, 2027.",
+            "December 5: the deadline the CFTC set on November 5 for exchanges to end state-by-state blocks or explain to the agency why they cannot.",
+            "December 14: 24 state attorneys general sued in federal court in Ohio to challenge the rule."
+          ]
+        },
+        {
+          "source": {
+            "text": "Supreme Court of the United States, docket No. 26-299, Flaherty v. KalshiEX, LLC, read December 23, 2026.",
+            "label": "supremecourt.gov",
+            "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-299.html"
+          }
+        },
+        {
+          "source": {
+            "text": "Sidley Austin, CFTC Adopts Final Rule Providing for Case-by-Case Public Interest Review of Certain Event Contracts, December 21, 2026, read December 23, 2026.",
+            "label": "sidley.com",
+            "url": "https://www.sidley.com/en/insights/newsupdates/2026/12/cftc-adopts-final-rule-providing-for-case-by-case-public-interest-review-of-certain-event-contracts"
+          }
+        },
+        {
+          "source": {
+            "text": "Willkie Farr & Gallagher, CFTC Addresses Domestic Geographic Restrictions on DCM Access, November 11, 2026, read December 23, 2026.",
+            "label": "willkie.com",
+            "url": "https://complianceconcourse.willkie.com/articles/cftc-addresses-domestic-geographic-restrictions-on-dcm-access/"
+          }
         }
       ]
     },
@@ -88,6 +183,62 @@
       "blocks": [
         {
           "p": "For most residents, in most states, Kalshi and Polymarket US sports markets are available today. The exceptions as of mid-November 2026 are states with court orders or settlements restricting sports contracts, including Massachusetts (a January 2026 injunction), Michigan (a September 2026 order requiring geofencing), Nevada and Washington, plus tribal lands covered by the Ninth Circuit's ruling. Several other states, among them New York, Illinois, Kentucky and Maryland, have active litigation or new statutes, with availability subject to change. Illinois's SB 3019, signed in June 2026, classifies sports exchange wagers as sports wagering legal only through state-licensed operators; Kentucky has a tax on operator transaction fees starting in January."
+        },
+        {
+          "h3": "Sports contracts by state on December 22, 2026"
+        },
+        {
+          "p": "CBS Sports keeps a state table for sports contracts on Kalshi, Polymarket, Novig and ProphetX. As of December 22, 2026 it listed five states as restricted and the other 45 and the District of Columbia as live."
+        },
+        {
+          "table": {
+            "head": [
+              "State",
+              "What the table says"
+            ],
+            "rows": [
+              [
+                "Louisiana",
+                "A state court granted a temporary restraining order on November 12, 2026. As of December 4, Kalshi had stopped taking trades from Louisiana."
+              ],
+              [
+                "Michigan",
+                "Kalshi and Polymarket agreed to block sports contracts for people in Michigan. Appeals are ongoing."
+              ],
+              [
+                "Nevada",
+                "Sports, entertainment and political contracts are not available. Kalshi still offers financial markets."
+              ],
+              [
+                "Utah",
+                "Polymarket does not offer sports, political or cultural contracts. Kalshi faces charges from the state."
+              ],
+              [
+                "Washington",
+                "A federal judge halted Kalshi's sports markets. Kalshi still offers other categories."
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "CBS Sports, Are sports prediction markets legal? Status of Kalshi, Polymarket, Novig, ProphetX in all 50 states, state table as of December 22, 2026, read December 23, 2026.",
+            "label": "cbssports.com",
+            "url": "https://www.cbssports.com/prediction/news/prediction-market-legal-states/"
+          }
+        },
+        {
+          "p": "Massachusetts, restricted in our November list, is listed as live because enforcement is stayed during the appeal. The table also notes disputes in states it lists as live, among them Arizona, Connecticut, Illinois, Maryland, Minnesota, Missouri, New Jersey, Ohio and Wisconsin."
+        },
+        {
+          "p": "Sources differ on the detail. Gambling Insider reported on December 4, 2026 that Kalshi blocked Utah users on November 23, and that Polymarket US limited Utah users to closing positions from December 2 until January 2, 2027."
+        },
+        {
+          "source": {
+            "text": "Gambling Insider, Polymarket US Keeps Utah Block as Prosecution Threat Outweighs CFTC Dec. 5 Deadline, December 4, 2026, read December 23, 2026.",
+            "label": "gamblinginsider.com",
+            "url": "https://www.gamblinginsider.com/news/215764/polymarket-us-utah-criminal-threat-cftc-geofencing-deadline"
+          }
         },
         {
           "callout": "The reliable source is the venue itself. Each regulated exchange publishes which contracts are available to which states and updates the list when a court order lands. If a market is hidden in your app, that is why."
@@ -99,6 +250,112 @@
       "blocks": [
         {
           "p": "Contracts on economic data, elections, legislation, weather and culture are available in all 50 states and the District of Columbia on CFTC-designated venues. No state has succeeded in restricting them, and the federal courts have treated them as within the CFTC's jurisdiction. Offshore and crypto-native markets that serve US customers without a designation are a different matter and operate outside this framework."
+        },
+        {
+          "p": "That was the position in November. The December 22 CBS Sports table lists entertainment and political contracts as unavailable in Nevada, and Polymarket as not offering political or cultural contracts in Utah."
+        },
+        {
+          "source": {
+            "text": "CBS Sports, Are sports prediction markets legal? Status of Kalshi, Polymarket, Novig, ProphetX in all 50 states, state table as of December 22, 2026, read December 23, 2026.",
+            "label": "cbssports.com",
+            "url": "https://www.cbssports.com/prediction/news/prediction-market-legal-states/"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "What was listed on December 23, 2026",
+      "blocks": [
+        {
+          "p": "Sports is the category in dispute. We read the public TerminalUp lines board at 12:52 AM ET on December 23, 2026. The board combines the venues on it, which are prediction markets, betting exchanges and sportsbooks, so these are counts of sports markets, not of event contracts alone."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Games",
+              "Main lines",
+              "Alternate spreads and totals"
+            ],
+            "rows": [
+              [
+                "NFL",
+                "32",
+                "84",
+                "1,300"
+              ],
+              [
+                "NCAA Football",
+                "30",
+                "90",
+                "1,720"
+              ],
+              [
+                "NBA",
+                "37",
+                "79",
+                "2,384"
+              ],
+              [
+                "NCAA Basketball",
+                "13",
+                "33",
+                "541"
+              ],
+              [
+                "NHL",
+                "36",
+                "39",
+                "2"
+              ],
+              [
+                "Premier League",
+                "39",
+                "157",
+                "275"
+              ],
+              [
+                "La Liga",
+                "10",
+                "30",
+                "0"
+              ],
+              [
+                "Ligue 1",
+                "9",
+                "27",
+                "0"
+              ],
+              [
+                "Serie A",
+                "18",
+                "54",
+                "0"
+              ],
+              [
+                "Counter-Strike 2",
+                "13",
+                "22",
+                "4"
+              ],
+              [
+                "All ten",
+                "237",
+                "615",
+                "6,226"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 23, 2026 at 12:52 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Each line is a price on a game. Whether such a contract is a swap under federal law or a sports wager under state law is the question before the courts."
         }
       ]
     },
@@ -114,12 +371,47 @@
           ]
         }
       ]
+    },
+    {
+      "h2": "Legal terms on this page",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Designated contract market",
+                "An exchange the CFTC has approved to list futures, swaps and event contracts."
+              ],
+              [
+                "Preemption",
+                "When federal law overrides a state law on the same subject."
+              ],
+              [
+                "Geofence",
+                "A block on trading from one state, by the user's location."
+              ],
+              [
+                "Temporary restraining order",
+                "A short court order that stops an activity until a hearing."
+              ],
+              [
+                "Petition for certiorari",
+                "A request that the Supreme Court hear a case."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
   "takeaways": [
-    "CFTC-designated prediction markets are legal to operate nationwide; non-sports contracts are available in all 50 states.",
+    "CFTC-designated prediction markets are legal to operate nationwide; the disputes are mostly about sports contracts.",
     "Sports contracts are contested: the Third Circuit sided with the venues, the Ninth, Sixth and Fourth Circuits with the states.",
-    "The CFTC is suing states and pushing exchanges to drop geoblocks; the Supreme Court has petitions pending.",
+    "The CFTC is suing states and pushing exchanges to drop geoblocks; New Jersey's Supreme Court petition is set for the conference of January 8, 2027.",
     "A few states currently restrict sports contracts by court order; the venue's own availability list is the source of truth.",
     "Customers have not been the target of enforcement; operators have."
   ],
@@ -127,6 +419,10 @@
     "TerminalUp connects prediction markets alongside betting exchanges and sportsbooks and shows the best fee-adjusted price for each outcome across the venues available to the account, with the size behind it, routing the order to that venue from one TerminalUp account. Commission is 0.5% per trade (0.35% at the highest volume), no subscription; the account minimum is $10,000. You fund one TerminalUp account. Orders route to venues from it."
   ],
   "faq": [
+    {
+      "q": "What prediction markets are legal in the US?",
+      "a": "Prediction markets run by exchanges on the CFTC's list of designated contract markets are legal to operate in the US under federal law. On December 23, 2026 the list showed Kalshi (designated November 3, 2020), QCX LLC doing business as Polymarket US (July 9, 2025) and ProphetX LLC (June 11, 2026), among others."
+    },
     {
       "q": "Is Kalshi legal?",
       "a": "Kalshi is a CFTC-designated contract market and legal to operate nationwide. Its sports contracts are restricted in a few states by court order while the question of state authority is litigated."
@@ -137,7 +433,7 @@
     },
     {
       "q": "Which states restrict prediction markets?",
-      "a": "As of mid-November 2026, court orders restrict sports contracts in states including Massachusetts, Michigan, Nevada and Washington, with litigation or new statutes in several others. Non-sports contracts are available everywhere. Check the venue's state list."
+      "a": "On December 22, 2026 a CBS Sports state table listed sports contracts as restricted in five states: Louisiana, Michigan, Nevada, Utah and Washington. Several other states have active litigation. Check the venue's state list."
     },
     {
       "q": "Can I get in trouble for using a prediction market?",
@@ -145,11 +441,19 @@
     },
     {
       "q": "What is the Supreme Court case about?",
-      "a": "Whether sports event contracts listed on CFTC-designated exchanges are swaps under exclusive federal jurisdiction or sports bets subject to state law. Appeals courts have split; petitions are pending with Kalshi's response due December 7, 2026."
+      "a": "Whether sports event contracts listed on CFTC-designated exchanges are swaps under exclusive federal jurisdiction or sports bets subject to state law. Appeals courts have split. New Jersey's petition is set for the conference of January 8, 2027."
     },
     {
       "q": "Are prediction markets taxed?",
       "a": "Yes. Gains are taxable income; venues issue tax forms. Whether profits are treated as gambling winnings or trading gains can depend on the contract and venue."
+    },
+    {
+      "q": "Are prediction markets legal by state or by federal law?",
+      "a": "Both claims are in court. Federal law gives the CFTC jurisdiction over contracts on designated exchanges, and several states say sports contracts are sports betting under state law. Three federal appeals courts have sided with the states and one with the venues."
+    },
+    {
+      "q": "When will the Supreme Court rule on prediction markets?",
+      "a": "No date is set. New Jersey's petition, No. 26-299, was distributed on December 22, 2026 for the justices' conference of January 8, 2027. The Court has not said whether it will hear the case."
     }
   ],
   "related": [
@@ -161,6 +465,29 @@
     "bestpredictionmarketapp.com",
     "nflpredictionmarket.com",
     "bestsportsbettingexchangeusa.com"
+  ],
+  "steps_title": "How to check whether a prediction market is legal where you live",
+  "steps": [
+    {
+      "name": "Find the exchange on the CFTC list",
+      "text": "Look for the legal name on the CFTC's list of designated contract markets. Kalshi has been listed as designated since November 3, 2020."
+    },
+    {
+      "name": "Read the status",
+      "text": "Designated means approved. Pending means an application. On December 23, 2026 Smarkets Board of Trade Exchange LLC was pending."
+    },
+    {
+      "name": "Check your state on the venue's list",
+      "text": "Each exchange publishes where each contract is offered."
+    },
+    {
+      "name": "Separate sports from the rest",
+      "text": "Most disputes are about sports contracts. On December 22, 2026 CBS Sports listed them as restricted in Louisiana, Michigan, Nevada, Utah and Washington."
+    },
+    {
+      "name": "Check again after court dates",
+      "text": "The next one is January 8, 2027, when the Supreme Court is set to consider New Jersey's petition."
+    }
   ],
   "look": {
     "palette": "white-blue",
