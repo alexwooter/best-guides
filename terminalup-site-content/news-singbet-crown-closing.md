@@ -3,7 +3,7 @@ title: Is SingBet (Crown) closing?
 meta_title: Is SingBet (Crown) Closing? What Is Reported, as of Dec 23, 2026 | TerminalUp
 meta_description: Chinese industry channels report that SingBet (Crown, 皇冠) will close after its February 22, 2027 monthly settlement. The platform has not confirmed it. What is reported, what is not known, and the sources.
 lang: en
-alternate: /zh/news/singbet-crown-closing
+alternate: /zh-hans/news/singbet-crown-closing
 
 # Is SingBet (Crown) closing?
 

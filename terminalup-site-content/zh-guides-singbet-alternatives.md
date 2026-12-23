@@ -1,4 +1,4 @@
-path: /zh/guides/singbet-alternatives
+path: /zh-hans/guides/singbet-alternatives
 title: 皇冠关闭后去哪里投注：十个替代平台
 meta_title: 皇冠替代平台盘点：皇冠关闭后去哪里投注（2026年12月） | TerminalUp
 meta_description: 皇冠（SingBet）传出将在2027年2月22日月结后关闭。本文盘点十个真实可用的皇冠替代平台，逐一写明开户方式、让球盘口、费用和短板，供打亚洲让球盘的大额玩家参考。
@@ -9,7 +9,7 @@ alternate: /guides/singbet-alternatives
 
 **皇冠（SingBet）传出将在2027年2月22日当月结算结束后关闭，平台尚未证实。如果你打亚洲让球盘、下注量又大，下面这十个去处值得了解。排序标准只有一个：谁最能顶上皇冠的位置。**
 
-截至2026年12月23日。传闻的来龙去脉见 [皇冠（SingBet）要关闭了吗？](/zh/news/singbet-crown-closing)
+截至2026年12月23日。传闻的来龙去脉见 [皇冠（SingBet）要关闭了吗？](/zh-hans/news/singbet-crown-closing)
 
 ## 先说结论
 

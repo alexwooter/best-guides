@@ -3,7 +3,7 @@ title: Best SingBet (Crown) alternatives
 meta_title: Best SingBet (Crown) Alternatives: 10 Options Ranked (Dec 2026) | TerminalUp
 meta_description: SingBet (Crown) is reported to close after February 22, 2027. Ten real alternatives for Asian handicap bettors, ranked, with account type, handicap ladder, fees and honest weak points.
 lang: en
-alternate: /zh/guides/singbet-alternatives
+alternate: /zh-hans/guides/singbet-alternatives
 
 # Best SingBet (Crown) alternatives
 

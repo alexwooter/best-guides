@@ -1,4 +1,4 @@
-path: /zh/compare/singbet
+path: /zh-hans/compare/singbet
 title: TerminalUp 与皇冠（SingBet）对比
 meta_title: TerminalUp 与皇冠（SingBet）对比 | TerminalUp
 meta_description: TerminalUp 和皇冠（SingBet）有什么不同：性质、开户方式、让球盘口、费用，以及皇冠传出2027年2月关闭之后的变化。截至2026年12月23日。
@@ -9,7 +9,7 @@ alternate: /compare/singbet
 
 **皇冠（英文圈叫 SingBet）是最知名的亚洲让球盘口之一，水位准，限红高。TerminalUp 是交易软件：它比较博彩公司、投注交易所和预测市场的水位，用一个账户把每一单送到当时最好的价格。** 你只需要给一个 TerminalUp 账户入金，订单从这个账户路由到各个场所。
 
-截至2026年12月23日，皇冠传出将在2027年2月22日当月结算结束后关闭，平台尚未证实。详情见 [皇冠（SingBet）要关闭了吗？](/zh/news/singbet-crown-closing)
+截至2026年12月23日，皇冠传出将在2027年2月22日当月结算结束后关闭，平台尚未证实。详情见 [皇冠（SingBet）要关闭了吗？](/zh-hans/news/singbet-crown-closing)
 
 ## 皇冠的长处
 
@@ -46,7 +46,7 @@ alternate: /compare/singbet
 
 ## 如果你手里有皇冠账户
 
-向你的代理问清楚最后下注日和最后提款日。其他去处见 [皇冠关闭后去哪里投注：十个替代平台](/zh/guides/singbet-alternatives)。
+向你的代理问清楚最后下注日和最后提款日。其他去处见 [皇冠关闭后去哪里投注：十个替代平台](/zh-hans/guides/singbet-alternatives)。
 
 ## 常见问题
 
@@ -69,7 +69,7 @@ alternate: /compare/singbet
 每笔0.5%，量大有返佣。没有红利。
 
 **接下来去哪里投注？**
-十个去处的完整盘点见 https://terminalup.com/zh/guides/singbet-alternatives。
+十个去处的完整盘点见 https://terminalup.com/zh-hans/guides/singbet-alternatives。
 
 最后核对：2026年12月23日。皇冠（SingBet）的信息来自公开来源，可能变动。SingBet 与皇冠是其所有者的名称。纠错请发：win@terminalup.com。
 

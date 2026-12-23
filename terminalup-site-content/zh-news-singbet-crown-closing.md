@@ -1,4 +1,4 @@
-path: /zh/news/singbet-crown-closing
+path: /zh-hans/news/singbet-crown-closing
 title: 皇冠（SingBet）要关闭了吗？
 meta_title: 皇冠关闭是真的吗？皇冠（SingBet）2027年2月22日停运传闻梳理 | TerminalUp
 meta_description: 多个中文行业频道称，皇冠（SingBet）将在2027年2月22日月结后关闭、不再接受投注，平台尚未公开证实。本页整理目前流传的说法、还不清楚的事和消息来源，截至2026年12月23日。
@@ -45,7 +45,7 @@ alternate: /news/singbet-crown-closing
 
 ## 皇冠关闭后去哪里投注
 
-我们盘点了十个真实可用的去处，逐一写明开户方式、让球盘口、费用和短板：[皇冠关闭后去哪里投注：十个替代平台](/zh/guides/singbet-alternatives)。想直接和 TerminalUp 对照，请看 [TerminalUp 与皇冠（SingBet）对比](/zh/compare/singbet)。
+我们盘点了十个真实可用的去处，逐一写明开户方式、让球盘口、费用和短板：[皇冠关闭后去哪里投注：十个替代平台](/zh-hans/guides/singbet-alternatives)。想直接和 TerminalUp 对照，请看 [TerminalUp 与皇冠（SingBet）对比](/zh-hans/compare/singbet)。
 
 ## 消息来源
 
@@ -72,7 +72,7 @@ alternate: /news/singbet-crown-closing
 是。SingBet 是英文圈的叫法，皇冠是中文圈的叫法。
 
 **皇冠关闭后去哪里投注？**
-最接近的单一盘口是 Pinny。其他路子有：通过代理开亚洲盘口公司的账户、用中介平台、上交易所，或者用 TerminalUp 一个账户打主流联赛。完整盘点见 https://terminalup.com/zh/guides/singbet-alternatives。
+最接近的单一盘口是 Pinny。其他路子有：通过代理开亚洲盘口公司的账户、用中介平台、上交易所，或者用 TerminalUp 一个账户打主流联赛。完整盘点见 https://terminalup.com/zh-hans/guides/singbet-alternatives。
 
 **通过 TerminalUp 能打到皇冠的水位吗？**
 不能。TerminalUp 不向皇冠（SingBet）下单。

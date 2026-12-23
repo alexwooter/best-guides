@@ -3,7 +3,7 @@ title: TerminalUp vs SingBet (Crown)
 meta_title: TerminalUp vs SingBet (Crown) | TerminalUp
 meta_description: How TerminalUp and SingBet (Crown, 皇冠) differ, as of December 23, 2026: what each is, accounts, handicap ladder, fees, and what the reported February 2027 closure changes.
 lang: en
-alternate: /zh/compare/singbet
+alternate: /zh-hans/compare/singbet
 
 # TerminalUp vs SingBet (Crown)
 

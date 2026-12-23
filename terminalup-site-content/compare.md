@@ -53,7 +53,7 @@ Both at once: [TerminalUp vs trading Kalshi and Polymarket directly](/compare/ka
 | [bet365](/compare/bet365) | Global sportsbook | No |
 | [DraftKings](/compare/draftkings) | Regulated US sportsbook | Yes |
 | [SBOBET](/compare/sbobet) | Asian sportsbook known for Asian handicap markets | Yes |
-| [Singbet](/compare/singbet) | Asian sportsbook known for sharp lines and high limits | Yes |
+| [SingBet (Crown)](/compare/singbet) | Asian sportsbook known for sharp lines and high limits | Yes |
 | [3ET](/compare/3et) | High-limit, low-margin sportsbook | Yes |
 | [BetWar](/compare/betwar) | Sportsbook with live betting | Yes |
 | [Vertex](/compare/vx) | Bookmaker focused on major sports with high limits | Yes |
