@@ -13,7 +13,7 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs Betfair Exchange
 ## The short answer
 
 - **You want another exchange with low commission.** Matchbook, then Smarkets.
-- **You want Betfair's price checked against other venues on every order.** TerminalUp. One account, 19 venues live, Betfair among them.
+- **You want Betfair's price checked against other venues on every order.** TerminalUp. One account, 19 venues live. Betfair is a confirmed venue in its directory.
 - **You are in the United States.** Betfair does not operate there. Look at Kalshi, Novig, ProphetX or Sporttrade.
 
 ## The ranking
@@ -38,7 +38,7 @@ Matchbook is a low-commission betting exchange that exchange traders have truste
 
 ## 2. TerminalUp
 
-TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders. Betfair and Matchbook are both live on it.
+TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders. Betfair and Matchbook are both confirmed venues in the TerminalUp directory.
 
 **Weak point.** It is not an exchange. You back an outcome or sell a position you hold. There is no lay button and no horse racing. Accounts open after a demo.
 
@@ -99,7 +99,7 @@ Matchbook is the closest like-for-like exchange. TerminalUp compares Betfair wit
 Betfair Exchange does not operate in the US. Kalshi, Novig, ProphetX and Sporttrade are the US venues where prices come from an order book.
 
 **Is Betfair on TerminalUp?**
-Yes. Betfair Exchange is a live venue on TerminalUp. You fund one TerminalUp account and orders route to venues from it.
+Betfair is listed as a confirmed venue in the TerminalUp directory. You fund one TerminalUp account and orders route to venues from it.
 
 **Which exchange has the lowest commission?**
 Matchbook and Smarkets both sell themselves on low commission. Rates change, so check each exchange's current schedule.

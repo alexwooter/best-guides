@@ -45,7 +45,7 @@ Novig is one of the best peer-to-peer sports exchanges in the US. Users trade ag
 
 ## 3. TerminalUp
 
-TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders. Kalshi is live on it, next to Polymarket, Novig and ProphetX.
+TerminalUp is trading software, live since September 2026. You fund one TerminalUp account. Orders route to venues from it. 19 venues are live: sportsbooks, betting exchanges and prediction markets. Each order goes to the best available price. Trades are done in under 1 second. The fee is 0.5% a trade, with rebates on serious volume. A Trading API is open to the biggest-volume traders. Kalshi is live on it, next to Polymarket and Novig.
 
 **Weak point.** It covers sports and esports today, with no politics or economics markets, which are a large part of Kalshi. Accounts open after a demo.
 
