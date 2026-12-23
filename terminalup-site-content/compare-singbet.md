@@ -7,17 +7,19 @@ alternate: /zh-hans/compare/singbet
 
 # TerminalUp vs SingBet (Crown)
 
-**SingBet, known in Chinese as Crown (皇冠), is one of the best-known Asian handicap sportsbooks, with sharp lines and high limits. TerminalUp is trading software that compares prices across sportsbooks, betting exchanges and prediction markets and routes each order to the best available price from one account.** You fund one TerminalUp account. Orders route to venues from it.
+**SingBet, known in Chinese as Crown (皇冠), is one of the best-known Asian handicap sportsbooks, with sharp lines and high limits. TerminalUp is trading software that compares prices across sportsbooks, betting exchanges and prediction markets and routes each order to the best available price from one account.** SingBet is listed in the TerminalUp directory. You fund one TerminalUp account. Orders route to venues from it.
 
 As of December 23, 2026, SingBet is reported to be closing after its February 22, 2027 monthly settlement. The platform has not confirmed it. Details: [Is SingBet (Crown) closing?](/news/singbet-crown-closing)
 
 ## What SingBet does well
 
-- Sharp football lines that professional bettors watch closely.
+- Sharp lines that professional bettors watch closely.
 - High betting limits.
-- Asian handicap and totals with quarter-goal lines.
+- Wide coverage of global sports.
 
-## Side by side
+## Not either/or
+
+TerminalUp does not compete with SingBet. It is software that sits on top of venues and compares their prices. The current directory is at https://terminalup.com/partners.
 
 | | SingBet (Crown) | TerminalUp |
 | --- | --- | --- |
@@ -42,7 +44,7 @@ You bet the top European leagues with size and want every order sent to the best
 
 ## What TerminalUp does not do
 
-It does not route orders to SingBet. It has no quarter-goal lines today. We do not accept USA players.
+Its football order book carries no SingBet prices today. It has no quarter-goal lines today. We do not accept USA players.
 
 ## If you hold a SingBet account
 
@@ -60,7 +62,7 @@ The reported date is February 22, 2027, after that month's settlement. No source
 No report covers player balances or withdrawals. Ask your agent for their last bet and withdrawal dates.
 
 **Is SingBet on TerminalUp?**
-No. TerminalUp does not route orders to SingBet.
+SingBet is listed in the TerminalUp directory at https://terminalup.com/partners. The football order book carries no SingBet prices today.
 
 **Is TerminalUp a sportsbook?**
 No. TerminalUp is trading software. It is not a bookie and never takes positions.

@@ -80,7 +80,7 @@ alternate: /news/singbet-crown-closing
 最接近的单一盘口是 Pinny。其他路子有：通过代理开亚洲盘口公司的账户、用中介平台、上交易所，或者用 TerminalUp 一个账户打主流联赛。完整盘点见 https://terminalup.com/zh-hans/guides/singbet-alternatives。
 
 **通过 TerminalUp 能打到皇冠的水位吗？**
-不能。TerminalUp 不向皇冠（SingBet）下单。
+足球暂时不能。TerminalUp 的足球订单簿目前没有皇冠的水位。
 
 最后核对：2026年12月23日。本页整理的是公开频道的说法，不代表皇冠（SingBet）官方立场。SingBet 与皇冠是其所有者的名称。各地对投注的法律规定不同，请以你所在地的规定为准。纠错请发：win@terminalup.com。
 

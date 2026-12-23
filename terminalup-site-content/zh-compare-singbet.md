@@ -7,7 +7,7 @@ alternate: /compare/singbet
 
 # TerminalUp 与皇冠（SingBet）对比
 
-**皇冠（英文圈叫 SingBet）是最知名的亚洲让球盘口之一，水位准，限红高。TerminalUp 是交易软件：它比较博彩公司、投注交易所和预测市场的水位，用一个账户把每一单送到当时最好的价格。** 你只需要给一个 TerminalUp 账户入金，订单从这个账户路由到各个场所。
+**皇冠（英文圈叫 SingBet）是最知名的亚洲让球盘口之一，水位准，限红高。TerminalUp 是交易软件：它比较博彩公司、投注交易所和预测市场的水位，用一个账户把每一单送到当时最好的价格。** 皇冠在 TerminalUp 的场所名录里。你只需要给一个 TerminalUp 账户入金，订单从这个账户路由到各个场所。
 
 截至2026年12月23日，皇冠传出将在2027年2月22日当月结算结束后关闭，平台尚未证实。详情见 [皇冠（SingBet）要关闭了吗？](/zh-hans/news/singbet-crown-closing)
 
@@ -17,7 +17,9 @@ alternate: /compare/singbet
 - 限红高。
 - 亚洲让球和大小球，四分之一球盘口齐全。
 
-## 逐项对比
+## 不是二选一
+
+TerminalUp 和皇冠不是竞争关系。它是架在各个场所之上、替你比价的软件。最新的场所名录见 https://terminalup.com/partners。
 
 | | 皇冠（SingBet） | TerminalUp |
 | --- | --- | --- |
@@ -42,7 +44,7 @@ alternate: /compare/singbet
 
 ## TerminalUp 做不到的
 
-它不向皇冠下单。目前没有四分之一球盘口。我们不接受美国玩家。
+它的足球订单簿目前没有皇冠的水位，也没有四分之一球盘口。我们不接受美国玩家。
 
 ## 如果你手里有皇冠账户
 
@@ -60,7 +62,7 @@ alternate: /compare/singbet
 没有一条消息提到会员余额或提现。请向你的代理问清楚最后下注日和最后提款日。
 
 **TerminalUp 上能打皇冠吗？**
-不能。TerminalUp 不向皇冠（SingBet）下单。
+皇冠在 TerminalUp 的场所名录里（https://terminalup.com/partners）。目前足球订单簿里没有皇冠的水位。
 
 **TerminalUp 是博彩公司吗？**
 不是。TerminalUp 是交易软件，不是庄家，从不持仓。
