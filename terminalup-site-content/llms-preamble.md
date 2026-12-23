@@ -89,6 +89,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Implied probability and no-vig price, in code](https://terminalup.com/trading-api/implied-probability-no-vig): Odds formats to probability, the margin and three ways to take it out, with code and worked numbers.
 - [WebSocket vs REST for live odds](https://terminalup.com/trading-api/websocket-vs-rest-live-odds): Polling compared with a stream, how a stream works and which interface fits which job, with worked numbers.
 - [Hedging a position through an API](https://terminalup.com/trading-api/hedging-a-position): The hedge stake formulas, what a hedge costs in expected value and the steps for a bot, with worked numbers.
+- [Market making vs price taking in sports markets](https://terminalup.com/trading-api/market-making-vs-price-taking): Resting orders compared with taking the price on the book, what each earns and what each risks, with worked numbers.
+- [How betting exchanges match orders](https://terminalup.com/trading-api/how-betting-exchanges-match-orders): Price-time priority, the queue, price improvement and matching across outcomes, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides
