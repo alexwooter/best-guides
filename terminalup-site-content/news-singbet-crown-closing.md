@@ -31,6 +31,10 @@ Red packets and dividends are terms from the agent side of the business. That su
 - Whether agents and brokers who resell SingBet prices have been given different dates.
 - Whether the brand carries on in another form.
 
+## Context
+
+China's State Council published its Cross-Border Gambling Prevention Regulation on November 30, 2026. It takes effect on January 1, 2027. No report we found ties the SingBet closure to it, and we do not either.
+
 ## Is the date February 17 or February 22?
 
 Every report we found gives February 22, 2027. None gives February 17.
@@ -56,6 +60,7 @@ We ranked ten real options, with account type, handicap ladder, fees and weak po
 - BetUnfair, December 4, 2026: https://betunfair.io/blog/singbet-crown-closure
 - kuaibaoguang.cn, December 4, 2026: https://kuaibaoguang.cn/crown-platform-to-close-in-2027/
 - NewsAgent Data, December 17, 2026, repost of @bx6680: https://newsagentdata.com/news/a/1407856328-2027-2-22
+- Xinhua, November 30, 2026, text of the regulation: https://www.news.cn/20261130/6602fbe4ae9f41c5a9b1e3b675af283a/c.html
 
 ## FAQ
 
@@ -77,6 +82,6 @@ The closest single book is Pinny. Other routes are an Asian book through an agen
 **Can I reach SingBet prices through TerminalUp?**
 No. TerminalUp does not route orders to SingBet.
 
-Last reviewed: December 23, 2026. This page reports what public channels say and is not a statement from SingBet. SingBet and Crown are names of their owner. Corrections: win@terminalup.com.
+Last reviewed: December 23, 2026. This page reports what public channels say and is not a statement from SingBet. SingBet and Crown are names of their owner. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 
 [Book a demo](https://terminalup.com/contact)

@@ -71,7 +71,7 @@ No. TerminalUp is trading software. It is not a bookie and never takes positions
 **Where can I bet next?**
 See the ranked list of ten options at https://terminalup.com/guides/singbet-alternatives.
 
-Last reviewed: December 23, 2026. Details about SingBet come from public sources and may change. SingBet and Crown are names of their owner. Corrections: win@terminalup.com.
+Last reviewed: December 23, 2026. Details about SingBet come from public sources and may change. SingBet and Crown are names of their owner. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 
 See all comparisons: https://terminalup.com/compare
 

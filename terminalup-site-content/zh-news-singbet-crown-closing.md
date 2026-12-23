@@ -31,6 +31,10 @@ alternate: /news/singbet-crown-closing
 - 转售皇冠水位的代理和中介平台，拿到的日期是否不同。
 - 这个牌子会不会换一种形式继续做下去。
 
+## 背景
+
+国务院于2026年11月30日公布《跨境赌博防治条例》，自2027年1月1日起施行。我们找到的报道都没有把皇冠关闭的消息和这部条例联系起来，我们也不作这样的推断。
+
 ## 到底是2月17日还是2月22日？
 
 我们找到的所有消息写的都是2027年2月22日，没有一条写2月17日。
@@ -56,6 +60,7 @@ alternate: /news/singbet-crown-closing
 - BetUnfair，2026年12月4日：https://betunfair.io/blog/singbet-crown-closure
 - kuaibaoguang.cn，2026年12月4日：https://kuaibaoguang.cn/crown-platform-to-close-in-2027/
 - NewsAgent Data，2026年12月17日，转载 @bx6680：https://newsagentdata.com/news/a/1407856328-2027-2-22
+- 新华社，2026年11月30日，条例全文：https://www.news.cn/20261130/6602fbe4ae9f41c5a9b1e3b675af283a/c.html
 
 ## 常见问题
 
@@ -77,6 +82,6 @@ alternate: /news/singbet-crown-closing
 **通过 TerminalUp 能打到皇冠的水位吗？**
 不能。TerminalUp 不向皇冠（SingBet）下单。
 
-最后核对：2026年12月23日。本页整理的是公开频道的说法，不代表皇冠（SingBet）官方立场。SingBet 与皇冠是其所有者的名称。纠错请发：win@terminalup.com。
+最后核对：2026年12月23日。本页整理的是公开频道的说法，不代表皇冠（SingBet）官方立场。SingBet 与皇冠是其所有者的名称。各地对投注的法律规定不同，请以你所在地的规定为准。纠错请发：win@terminalup.com。
 
 [预约演示](https://terminalup.com/contact)

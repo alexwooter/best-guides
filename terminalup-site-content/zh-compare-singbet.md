@@ -71,7 +71,7 @@ alternate: /compare/singbet
 **接下来去哪里投注？**
 十个去处的完整盘点见 https://terminalup.com/zh-hans/guides/singbet-alternatives。
 
-最后核对：2026年12月23日。皇冠（SingBet）的信息来自公开来源，可能变动。SingBet 与皇冠是其所有者的名称。纠错请发：win@terminalup.com。
+最后核对：2026年12月23日。皇冠（SingBet）的信息来自公开来源，可能变动。SingBet 与皇冠是其所有者的名称。各地对投注的法律规定不同，请以你所在地的规定为准。纠错请发：win@terminalup.com。
 
 查看全部对比：https://terminalup.com/compare
 

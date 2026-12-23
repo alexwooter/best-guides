@@ -125,6 +125,6 @@ No. TerminalUp is trading software. It is not a bookie and never takes positions
 **Does TerminalUp accept USA players?**
 No. We do not accept USA players.
 
-Last reviewed: December 23, 2026. Details about other companies come from their public websites and public reports, and may change. All names are trademarks of their owners. Corrections: win@terminalup.com.
+Last reviewed: December 23, 2026. Details about other companies come from their public websites and public reports, and may change. All names are trademarks of their owners. Betting laws differ by country. Check what applies where you live. Corrections: win@terminalup.com.
 
 [Book a demo](https://terminalup.com/contact)
