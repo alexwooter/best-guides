@@ -145,6 +145,8 @@ Files:
 | trading-api-hedging-a-position.md | /trading-api/hedging-a-position |
 | trading-api-market-making-vs-price-taking.md | /trading-api/market-making-vs-price-taking |
 | trading-api-how-betting-exchanges-match-orders.md | /trading-api/how-betting-exchanges-match-orders |
+| trading-api-splitting-a-large-bet-across-venues.md | /trading-api/splitting-a-large-bet-across-venues |
+| trading-api-betting-bot-risk-limits.md | /trading-api/betting-bot-risk-limits |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 

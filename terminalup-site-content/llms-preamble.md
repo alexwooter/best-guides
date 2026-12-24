@@ -91,6 +91,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Hedging a position through an API](https://terminalup.com/trading-api/hedging-a-position): The hedge stake formulas, what a hedge costs in expected value and the steps for a bot, with worked numbers.
 - [Market making vs price taking in sports markets](https://terminalup.com/trading-api/market-making-vs-price-taking): Resting orders compared with taking the price on the book, what each earns and what each risks, with worked numbers.
 - [How betting exchanges match orders](https://terminalup.com/trading-api/how-betting-exchanges-match-orders): Price-time priority, the queue, price improvement and matching across outcomes, with worked numbers.
+- [Splitting a large bet across venues](https://terminalup.com/trading-api/splitting-a-large-bet-across-venues): One ladder from every venue's book, the levels to take and why the pieces go out together, with worked numbers.
+- [Risk limits and the stop switch: controls for a betting bot](https://terminalup.com/trading-api/betting-bot-risk-limits): Order, event, daily loss and order rate caps, exposure as the worst loss and what a stop switch does, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

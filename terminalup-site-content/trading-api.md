@@ -116,6 +116,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Hedging a position through an API](/trading-api/hedging-a-position)
 - [Market making vs price taking in sports markets](/trading-api/market-making-vs-price-taking)
 - [How betting exchanges match orders](/trading-api/how-betting-exchanges-match-orders)
+- [Splitting a large bet across venues](/trading-api/splitting-a-large-bet-across-venues)
+- [Risk limits and the stop switch: controls for a betting bot](/trading-api/betting-bot-risk-limits)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ
