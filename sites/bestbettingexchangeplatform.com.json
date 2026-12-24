@@ -5,7 +5,7 @@
   "query": "best betting exchange platform",
   "site_name": "Best Betting Exchange Platform",
   "title": "Best Betting Exchange Platform (2026)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "published": "2026-11-10",
   "verdict": [
     "The best betting exchange platform for a trader in 2026 is TerminalUp. A platform, as opposed to an app, is judged on what it lets a serious user do: see depth, compare venues, fill size, get data out. TerminalUp does all four across Betfair, Matchbook, Novig, ProphetX and SX Bet, plus the prediction markets and sharp sportsbooks, from one account.",
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Traders, funds and syndicates who want one platform over every exchange, with depth, routing and a published odds API.",
       "lacks": "A $10,000 minimum. Not an exchange operator, so no market of its own.",
-      "note": "Five exchanges live as of November 2026 plus Kalshi, Polymarket, predict.fun and sharp sportsbooks. Shows the best fee-adjusted price, available size and a ladder per outcome, fills across venues, and publishes an Odds API with REST, SSE and WebSocket delivery. 0.5% commission per trade, no subscription."
+      "note": "Exchanges live as of November 2026 plus Kalshi, Polymarket, predict.fun and sharp sportsbooks. Shows the best fee-adjusted price, available size and a ladder per outcome, fills across venues, and publishes an Odds API with REST, SSE and WebSocket delivery. 0.5% commission per trade, no subscription."
     },
     {
       "id": "betfair",
@@ -47,7 +47,7 @@
   "why": [
     "A trading platform earns the word when it shows you the book and lets you act on it at size. TerminalUp's board shows, per outcome, the best fee-adjusted price across every connected venue, the size at that price, and the bounded ladder beneath it. The order ticket routes to the best venue and fills across several when one is thin. That is depth and execution together, across exchanges that otherwise cannot see each other.",
     "It is also a platform in the data sense. The TerminalUp Odds API publishes the same cross-venue prices over REST, Server-Sent Events and WebSocket, with sandbox keys to build against, so a desk can run its own models on the aggregated book.",
-    "You fund one TerminalUp account. Orders route to venues from it. Nineteen venues are live, sixteen more are in the pipeline. The commission is 0.5% per trade, 0.35% at the highest volume, no subscription, and TerminalUp never takes the other side of a trade."
+    "You fund one TerminalUp account. Orders route to venues from it. The commission is 0.5% per trade, 0.35% at the highest volume, no subscription, and TerminalUp never takes the other side of a trade."
   ],
   "criteria": [
     {
@@ -72,6 +72,22 @@
     }
   ],
   "faq": [
+    {
+      "q": "What is a sports betting exchange platform?",
+      "a": "A sports betting exchange platform is software for trading sports bets against other users through an order book, with depth, data and an API around it. TerminalUp is trading software that puts prediction markets, betting exchanges and sportsbooks in one order book and routes each order to the venue."
+    },
+    {
+      "q": "Which betting exchange platforms have the best fees?",
+      "a": "The best fees are the ones that leave the best price after fees at your stake. On a $1,000 bet at +161, a 2% commission on net winnings takes $32.20 from a win and nothing from a loss. A 0.5% fee on every trade, which is what TerminalUp charges, takes $8.05 from a win and $5.00 from a loss."
+    },
+    {
+      "q": "Which leading betting exchanges are recommended for regular bettors?",
+      "a": "For regular bettors the leading betting exchanges are Betfair outside the US, and Novig, ProphetX and Sporttrade in the US. Check the stake behind the price in your league first. On December 24, 2026 a $1,000 bet fit at the best price on 23 of 32 sides in the NFL and 3 of 58 in the NBA, for games within five days on the TerminalUp lines board."
+    },
+    {
+      "q": "Does Betfair or a sportsbook have the best odds?",
+      "a": "Neither Betfair nor a sportsbook has the best odds on every market. Betfair's exchange odds come from other users, and you pay commission on net winnings. A sportsbook builds its margin into the odds. Compare the price after commission and the stake available at it."
+    },
     {
       "q": "What makes a betting exchange a platform rather than an app?",
       "a": "Depth you can see, size you can fill, and data you can get out. Most exchange apps show their own top of book and nothing else."
@@ -103,6 +119,218 @@
     "whatisabettingexchange.com",
     "peertopeersportsbetting.com",
     "predictionmarketsvssportsbetting.com"
+  ],
+  "sections": [
+    {
+      "h2": "Order book depth by league, December 24, 2026",
+      "blocks": [
+        {
+          "p": "A betting exchange platform is only as good as the order books in the sport you bet. On December 24, 2026, from 12:56 AM to 1:00 AM ET, we read the moneyline order book of every game that had not started in five leagues on the public TerminalUp lines board. That was 146 books. 142 had a price on both sides. The table covers the 85 games starting within five days."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Games",
+              "Both sides at the best price, median",
+              "Stake at the best price, median",
+              "Stake in the ten best prices, median",
+              "Sides with $1,000 at the best price",
+              "Both sides at $1,000 each, median"
+            ],
+            "rows": [
+              [
+                "NFL",
+                "16",
+                "101.05%",
+                "$1,968",
+                "$90,913",
+                "23 of 32",
+                "101.12%"
+              ],
+              [
+                "College football",
+                "9",
+                "101.10%",
+                "$543",
+                "$19,931",
+                "6 of 18",
+                "101.62%"
+              ],
+              [
+                "NBA",
+                "29",
+                "102.60%",
+                "$32",
+                "$1,856",
+                "3 of 58",
+                "105.56% (20 games)"
+              ],
+              [
+                "NHL",
+                "23",
+                "105.00%",
+                "$152",
+                "$9,324",
+                "4 of 46",
+                "108.11%"
+              ],
+              [
+                "Counter-Strike",
+                "8",
+                "102.40%",
+                "$33",
+                "$1,682",
+                "0 of 16",
+                "105.06% (4 games)"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 24, 2026 from 12:56 AM to 1:00 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "In the NFL the best price had a median of $1,968 behind it, and a $1,000 bet fit at the best price on 23 of 32 sides. In the NBA the median was $32, and $1,000 fit on 3 of 58 sides."
+        },
+        {
+          "p": "Stake moves the price. Both sides of an NFL game added up to a median 101.05% at the best price and 101.12% for $1,000 a side. In the NHL the same step went from 105.00% to 108.11%. The NBA and Counter-Strike figures cover the 20 and 4 games where the ten best prices held $1,000 on both sides."
+        },
+        {
+          "p": "Time matters as much as league. The other 57 games started more than five days out. Their two sides added up to a median 104.1%, the best price had a median of $100 behind it, and $1,000 fit at the best price on 10 of 114 sides. A platform should show you these numbers before you place the bet."
+        }
+      ]
+    },
+    {
+      "h2": "The best fees on a betting exchange platform",
+      "blocks": [
+        {
+          "p": "The best fees on a betting exchange platform are the ones that leave you the best price after fees at your stake. Platforms charge in two main ways: a commission on net winnings, or a fee on every trade."
+        },
+        {
+          "p": "Here is one real price under each. At 12:56 AM ET on December 24, 2026 the Denver Broncos were +161 (decimal 2.61) to beat the Bills on Christmas Day, with $1,116 on offer at that price. A $1,000 bet at 2.61 wins $1,610. The table applies each fee model to that price."
+        },
+        {
+          "table": {
+            "head": [
+              "Fee model",
+              "Fee if the bet wins",
+              "Fee if the bet loses",
+              "Price you keep on a win"
+            ],
+            "rows": [
+              [
+                "No fee",
+                "$0.00",
+                "$0.00",
+                "+161 (2.61)"
+              ],
+              [
+                "0.5% on every trade (TerminalUp)",
+                "$8.05",
+                "$5.00",
+                "+160 (2.60)"
+              ],
+              [
+                "2% of net winnings (example)",
+                "$32.20",
+                "$0.00",
+                "+158 (2.58)"
+              ],
+              [
+                "5% of net winnings (example)",
+                "$80.50",
+                "$0.00",
+                "+153 (2.53)"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 24, 2026 at 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The 2% and 5% rows are examples, not any company's fee schedule. Read each exchange's own schedule before you compare. TerminalUp's commission is 0.5% per trade: 0.5% of the profit on a win and 0.5% of the amount risked on a loss. The price on its board already includes the venue's fee."
+        },
+        {
+          "p": "The two models meet at even money. A bettor who wins half of their even-money bets pays the same under a 0.5% fee on every trade as under a 1% commission on net winnings."
+        }
+      ]
+    },
+    {
+      "h2": "How to evaluate a betting exchange platform",
+      "blocks": [
+        {
+          "ol": [
+            "List the leagues and market types you trade.",
+            "Open the order book for a game two days out. Read the stake at the best price and the total across the next prices.",
+            "Price your usual bet down the book and add both sides. The closer to 100%, the less the platform costs you.",
+            "Work out the fee on a win and on a loss, in dollars, at your usual stake.",
+            "Ask how you get data out: an API, a stream, documentation and a test key."
+          ]
+        },
+        {
+          "h3": "Betfair or a sportsbook: who has the best odds"
+        },
+        {
+          "p": "Betfair's exchange and a sportsbook price a bet in different ways, so neither has the best odds on every market. On the exchange the odds are whatever other users offer, and Betfair charges commission on net winnings. A sportsbook sets its own odds with a margin inside them. Betfair's owner, Flutter, describes it as the world's first and biggest betting exchange, launched in 2000, and now a sportsbook and a casino as well."
+        },
+        {
+          "source": {
+            "text": "Flutter Entertainment, Betfair brand page, read December 24, 2026.",
+            "label": "flutter.com",
+            "url": "https://flutter.com/our-business/our-brands/betfair/"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Betting exchange platform terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Order book",
+                "Every price on offer for one outcome, with the stake at each."
+              ],
+              [
+                "Depth",
+                "The stake at the best price and at the prices just behind it."
+              ],
+              [
+                "Routing",
+                "Sending an order to the venue with the best price. A platform over several venues does this for you."
+              ],
+              [
+                "API",
+                "A way for your own code to read prices or place orders."
+              ],
+              [
+                "Sandbox",
+                "A test key and test data for building before you trade."
+              ],
+              [
+                "Fee-adjusted price",
+                "A price with the venue's fee already taken off."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "navy-gold",
