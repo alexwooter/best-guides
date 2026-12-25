@@ -6,12 +6,12 @@
   "query": "what is ev in betting",
   "site_name": "What Is EV in Betting",
   "title": "What Is EV in Betting? Expected Value Explained (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-25",
   "published": "2026-11-18",
   "calculator": "ev",
   "calculator_position": "top",
   "calculator_name": "Expected value calculator",
-  "answer": "EV is expected value: the average amount a bet wins or loses per attempt if you could place it thousands of times. It equals (win probability x profit if it wins) minus (loss probability x stake). A bet at +110 that wins 50% of the time has an EV of +$5 per $100 staked. A bet at -110 that wins 50% of the time has an EV of -$4.76. Positive EV (+EV) means the price is better than the true chance; it says nothing about any one result.",
+  "answer": "EV is expected value: the average amount a bet wins or loses per attempt if you could place it thousands of times. It equals (win probability x profit if it wins) minus (loss probability x stake). A bet at +110 that wins 50% of the time has an EV of +$5 per $100 staked. A bet at -110 that wins 50% of the time has an EV of -$4.55. Positive EV (+EV) means the price is better than the true chance; it says nothing about any one result.",
   "sections": [
     {
       "h2": "The formula, with a worked example",
@@ -34,8 +34,8 @@
               [
                 "-110",
                 "50.0%",
-                "-$4.76",
-                "-4.8%"
+                "-$4.55",
+                "-4.5%"
               ],
               [
                 "-110",
@@ -46,7 +46,7 @@
               [
                 "-110",
                 "54.0%",
-                "+$3.05",
+                "+$3.09",
                 "+3.1%"
               ],
               [
@@ -111,10 +111,175 @@
       "h2": "Why most bets are negative EV",
       "blocks": [
         {
-          "p": "A sportsbook price carries the vig. At -110 on both sides you break even at 52.4%, so a coin-flip bet has an EV of -4.76 cents on the dollar. Parlays multiply the margin. Props and futures carry more. The only way a bet at a retail book is +EV is when the book is slow, wrong, or shading the other side."
+          "p": "A sportsbook price carries the vig. At -110 on both sides you break even at 52.4%, so a coin-flip bet has an EV of -4.55 cents on the dollar. Parlays multiply the margin. Props and futures carry more. The only way a bet at a retail book is +EV is when the book is slow, wrong, or shading the other side."
         },
         {
           "p": "Exchanges and prediction markets price without an overround, so a bet at the mid-price is roughly zero EV before commission. Beating them requires information or speed. Beating a retail book usually just requires the sharper venue's number and a faster click."
+        }
+      ]
+    },
+    {
+      "h2": "The EV of real prices on December 25, 2026",
+      "blocks": [
+        {
+          "p": "EV needs a true probability. The usual stand-in is the market's own price with the margin taken out. If that no-vig probability is right, the EV of a bet at the best price is 1 divided by the two sides added together, minus 1."
+        },
+        {
+          "p": "On December 25, 2026 at 12:54 AM ET we read every line on the public TerminalUp lines board: moneylines, main spreads and main totals in eleven leagues. In soccer each of the three results is its own yes or no line. Of 653 lines, 641 had a price on both sides."
+        },
+        {
+          "table": {
+            "head": [
+              "Time to start",
+              "Lines",
+              "Both sides added, median",
+              "EV per $100 at the best price",
+              "Lines cheaper than -110 on both sides"
+            ],
+            "rows": [
+              [
+                "Under 24 hours",
+                "38",
+                "101.5%",
+                "-$1.48",
+                "33"
+              ],
+              [
+                "1 to 3 days",
+                "171",
+                "101.6%",
+                "-$1.57",
+                "151"
+              ],
+              [
+                "3 to 7 days",
+                "158",
+                "104.0%",
+                "-$3.85",
+                "92"
+              ],
+              [
+                "More than 7 days",
+                "274",
+                "105.1%",
+                "-$4.85",
+                "101"
+              ],
+              [
+                "All lines",
+                "641",
+                "104.1%",
+                "-$3.94",
+                "377"
+              ],
+              [
+                "-110 on both sides",
+                "",
+                "104.8%",
+                "-$4.55",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 25, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The lowest pair of best prices added up to exactly 100.0%, so no line was +EV on the market's own numbers. A bet with no edge cost $1.48 to $1.57 per $100 on games within three days and $4.85 on games more than a week away. An edge has to beat that cost."
+        },
+        {
+          "h3": "One line worked through"
+        },
+        {
+          "p": "76ers vs. Lakers on Christmas Day: the 76ers were -106 and the Lakers +102. The implied probabilities are 51.3% and 49.3%, which add up to 100.6%. Divide each by 1.006 and the no-vig chances are 51.0% and 49.0%. The EV of either side is 1 divided by 1.006, minus 1: about 60 cents lost per $100."
+        }
+      ]
+    },
+    {
+      "h2": "The same team at seven prices",
+      "blocks": [
+        {
+          "p": "EV belongs to a price, not to a team. At 12:55 AM ET the board listed 53 spreads for Bills vs. Broncos on Christmas Day. The main line was Bills -3 at -110, with the Broncos +3 at +103. Seven of the half-point lines around it are below."
+        },
+        {
+          "table": {
+            "head": [
+              "Bills line",
+              "Bills price",
+              "Broncos price",
+              "Both sides added",
+              "Bills no-vig chance to cover"
+            ],
+            "rows": [
+              [
+                "-1.5",
+                "-149",
+                "+139",
+                "101.6%",
+                "58.9%"
+              ],
+              [
+                "-2.5",
+                "-135",
+                "+128",
+                "101.1%",
+                "56.7%"
+              ],
+              [
+                "-3.5",
+                "+115",
+                "-119",
+                "100.6%",
+                "46.0%"
+              ],
+              [
+                "-4.5",
+                "+128",
+                "-135",
+                "101.1%",
+                "43.3%"
+              ],
+              [
+                "-5.5",
+                "+139",
+                "-146",
+                "101.1%",
+                "41.3%"
+              ],
+              [
+                "-6.5",
+                "+161",
+                "-169",
+                "101.1%",
+                "37.9%"
+              ],
+              [
+                "-7.5",
+                "+205",
+                "-216",
+                "101.0%",
+                "32.4%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 25, 2026 at 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Moving from -2.5 to -3.5 took 10.7 points off the Bills' chance to cover. That gap is the market's price for the Bills winning by exactly three. Moving from -3.5 to -4.5 took 2.7 points. Crossing the 7, from -6.5 to -7.5, took 5.5."
+        },
+        {
+          "p": "So one opinion has a different EV at each line. Bills -3.5 at +115 (decimal 2.159) breaks even at 46.3%. A bettor who puts the true chance at 48% has an EV of +$3.63 per $100."
         }
       ]
     },
@@ -123,6 +288,103 @@
       "blocks": [
         {
           "p": "Once you know the edge, the Kelly criterion converts it into a stake: fraction of bankroll = edge divided by (decimal odds minus 1). A 3% edge at +100 is a 3% Kelly stake; most professionals bet a quarter to a half of that. The point is that a bigger edge earns a bigger stake, and no edge earns nothing."
+        }
+      ]
+    },
+    {
+      "h2": "Expected value in betting systems",
+      "blocks": [
+        {
+          "p": "A betting system is a rule for what to stake next: double after a loss, raise after a win, chain bets into a parlay. None of these changes the EV of the bets inside it. The expected value of a series of bets is the sum of the expected values of the single bets."
+        },
+        {
+          "source": {
+            "text": "Wikipedia, Martingale (betting system), read December 25, 2026.",
+            "label": "en.wikipedia.org",
+            "url": "https://en.wikipedia.org/wiki/Martingale_(betting_system)"
+          }
+        },
+        {
+          "p": "The table uses a bet at -110 that wins half the time. Its EV is -$4.55 per $100."
+        },
+        {
+          "table": {
+            "head": [
+              "System",
+              "What it does",
+              "Expected amount staked",
+              "Expected result",
+              "EV per $100 staked"
+            ],
+            "rows": [
+              [
+                "Flat betting",
+                "Six bets of $100",
+                "$600",
+                "-$27.27",
+                "-$4.55"
+              ],
+              [
+                "Martingale",
+                "Start at $100, double after a loss, six bets at most",
+                "$600",
+                "-$27.27",
+                "-$4.55"
+              ],
+              [
+                "Three-leg parlay",
+                "One $100 bet on three such games at once",
+                "$100",
+                "-$13.03",
+                "-$13.03"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The Martingale and the flat bettor lose the same amount on average. Only the shape changes. The Martingale ends ahead 15 times in 16, by $27.27 to $90.91. One time in 64 it loses all six bets, $6,300 in total."
+        },
+        {
+          "p": "The parlay is worse per dollar because the margin is charged three times. Only a better price or a better probability changes the EV."
+        }
+      ]
+    },
+    {
+      "h2": "Expected value terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "EV",
+                "Expected value. The chance of winning times the profit, minus the chance of losing times the stake."
+              ],
+              [
+                "+EV",
+                "A bet whose price pays more than the true chance justifies."
+              ],
+              [
+                "Edge",
+                "EV as a percentage of the stake."
+              ],
+              [
+                "Implied probability",
+                "The chance a price implies: 1 divided by the decimal odds."
+              ],
+              [
+                "Break-even rate",
+                "How often a bet must win for its EV to be zero. At -110 it is 52.4%."
+              ],
+              [
+                "No-vig probability",
+                "The implied probability with the margin taken out. The usual estimate of the true chance."
+              ]
+            ]
+          }
         }
       ]
     }
@@ -138,6 +400,22 @@
     "Finding +EV means knowing the best price across venues at the moment you bet. TerminalUp's board shows the best fee-adjusted price per outcome across the sportsbooks, betting exchanges and prediction markets it connects to, with available size, and routes the order to that venue from one account. Commission is 0.5% per trade (0.35% at the highest volume), no subscription; the account minimum is $10,000. You fund one TerminalUp account. Orders route to venues from it."
   ],
   "faq": [
+    {
+      "q": "What does EV mean in betting?",
+      "a": "EV means expected value: the average amount a bet wins or loses per attempt if you could place it many times. On December 25, 2026 a bet with no edge at the best price on the TerminalUp lines board had an EV of -$1.48 to -$1.57 per $100 on games within three days."
+    },
+    {
+      "q": "What is expected value betting?",
+      "a": "Expected value betting is placing only bets whose price is better than your estimate of the true chance, so that each bet has a positive EV. The estimate usually comes from the no-vig price at the sharpest venue."
+    },
+    {
+      "q": "Does a betting system change expected value?",
+      "a": "No. A betting system changes the size and order of the bets, not their expected value. Six $100 bets at -110 that win half the time lose $27.27 on average, and a six-step Martingale starting at $100 loses the same $27.27."
+    },
+    {
+      "q": "What are EV bets?",
+      "a": "EV bets are bets chosen for their expected value, not for the pick. In practice the phrase means +EV bets: prices that pay more than the no-vig chance implies."
+    },
     {
       "q": "What does +EV mean?",
       "a": "Positive expected value: the price you are getting pays more than the true probability justifies, so the bet makes money on average even though it loses some of the time."
@@ -184,5 +462,28 @@
     "favicon": "bars",
     "label": 2,
     "footer": 1
-  }
+  },
+  "steps_title": "How to work out the EV of a bet",
+  "steps": [
+    {
+      "name": "Write the price as a profit",
+      "text": "Turn the odds into the profit on your stake. +102 pays $102 on $100. -110 pays $90.91."
+    },
+    {
+      "name": "Get a probability",
+      "text": "Take both sides of the same line at the sharpest price you can find. Turn each into an implied probability and divide by their total."
+    },
+    {
+      "name": "Apply the formula",
+      "text": "Multiply the chance of winning by the profit. Multiply the chance of losing by the stake. Subtract the second from the first."
+    },
+    {
+      "name": "Take off the fees",
+      "text": "Subtract any commission or fee the price does not already include."
+    },
+    {
+      "name": "Check the stake",
+      "text": "If the best price covers only part of your bet, use the average price for the whole bet."
+    }
+  ]
 }

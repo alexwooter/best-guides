@@ -5,7 +5,7 @@
   "query": "best sharp sportsbook",
   "site_name": "Best Sharp Sportsbook",
   "title": "Best Sharp Sportsbook (2026)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "published": "2026-11-10",
   "verdict": [
     "A sharp sportsbook is one with low margins, high limits and a policy of taking winners. There are two that fit in 2026: Pinnacle, which does not serve the US, and Circa, which serves a few states. The exchanges and prediction markets are sharper still, and the best way to reach the sharpest price is TerminalUp, which routes your order to whichever connected venue has the best price from one account.",
@@ -47,7 +47,7 @@
   "why": [
     "The sharpest price on a market is rarely at a sportsbook at all. It is on an exchange or a prediction market where two bettors meet with no house in between, and it moves between venues all day. TerminalUp prices sharp sportsbooks next to the exchanges and markets, shows the best fee-adjusted number per outcome with the size behind it, and routes the order there. When Novig is sharpest, the order goes to Novig. When Kalshi is, it goes there instead.",
     "A sharp book is also one that keeps taking your action. TerminalUp never holds the other side of a trade, so it has no reason to limit anyone, and the exchanges and markets it routes to are matching you with other bettors rather than absorbing your edge. You fund one TerminalUp account. Orders route to venues from it.",
-    "The cost is 0.5% commission per trade, 0.35% at the highest volume, with no subscription and no bonuses. Nineteen venues are live as of November 2026 and sixteen more are in the pipeline."
+    "The cost is 0.5% commission per trade, 0.35% at the highest volume, with no subscription and no bonuses."
   ],
   "criteria": [
     {
@@ -68,6 +68,18 @@
     }
   ],
   "faq": [
+    {
+      "q": "What are the sharpest sportsbooks?",
+      "a": "The sharpest sportsbooks are the ones with the least margin in the price, the highest limits and no limiting of winners. Among books that set their own lines this guide names Pinnacle and Circa Sports. On December 25, 2026 the best price on 23 Christmas Day lines added up to a median of 101.1% on the TerminalUp lines board, against 104.8% for -110 on both sides."
+    },
+    {
+      "q": "What is the sharpest sportsbook in the world?",
+      "a": "The sharpest sportsbook in the world, among books that set their own lines, is Pinnacle in this guide's ranking. Its Wikipedia entry says it was the first sportsbook to use reduced margin pricing. It stopped taking bets from customers in the United States on January 11, 2007."
+    },
+    {
+      "q": "What is sharp exchange betting?",
+      "a": "Sharp exchange betting is betting on a betting exchange, where other users post the prices and no bookmaker adds a margin. The operator earns commission and has no reason to limit winners. The limit is the stake on offer. On December 25, 2026 the best price on 16 moneyline sides had a median of $4,055 behind it on the order books of the TerminalUp lines board."
+    },
     {
       "q": "What makes a sportsbook sharp?",
       "a": "Low margins, high limits, and a willingness to take winning action rather than limit it. Sharp books use winners to shape their lines instead of banning them."
@@ -99,6 +111,272 @@
     "whatisasharpbettor.com",
     "sharpsportsbooks.com",
     "whatisclosinglinevalue.com"
+  ],
+  "sections": [
+    {
+      "h2": "How sharp the best price was on Christmas Day 2026",
+      "blocks": [
+        {
+          "p": "A sharp price has little margin in it. The test is simple. Turn the price on each side into an implied probability and add the two. A sportsbook line of -110 on both sides adds up to 104.8%. The closer the total is to 100%, the sharper the price."
+        },
+        {
+          "p": "On December 25, 2026, from 12:55 AM to 12:56 AM ET, we read the order books for the eight games of Christmas Day on the public TerminalUp lines board: three in the NFL and five in the NBA. Each game has a moneyline, a main spread and a main total, so that is 24 order books. One of them, the 76ers vs. Lakers spread, had no price at the time."
+        },
+        {
+          "table": {
+            "head": [
+              "Game",
+              "Moneyline",
+              "Moneyline, both sides added",
+              "Spread, both sides added",
+              "Total, both sides added"
+            ],
+            "rows": [
+              [
+                "Packers vs. Bears",
+                "Packers +161, Bears -169",
+                "101.1%",
+                "101.1%",
+                "102.4%"
+              ],
+              [
+                "Bills vs. Broncos",
+                "Bills -169, Broncos +161",
+                "101.0%",
+                "101.4%",
+                "101.1%"
+              ],
+              [
+                "Rams vs. Seahawks",
+                "Rams +175, Seahawks -185",
+                "101.1%",
+                "100.7%",
+                "102.4%"
+              ],
+              [
+                "Spurs vs. Knicks",
+                "Spurs -189, Knicks +183",
+                "100.6%",
+                "101.1%",
+                "101.6%"
+              ],
+              [
+                "Heat vs. Celtics",
+                "Heat +200, Celtics -206",
+                "100.6%",
+                "101.1%",
+                "100.6%"
+              ],
+              [
+                "76ers vs. Lakers",
+                "76ers -106, Lakers +102",
+                "100.6%",
+                "No price",
+                "101.1%"
+              ],
+              [
+                "Thunder vs. Timberwolves",
+                "Thunder +176, Timberwolves -185",
+                "101.0%",
+                "100.7%",
+                "101.1%"
+              ],
+              [
+                "Nuggets vs. Warriors",
+                "Nuggets -173, Warriors +171",
+                "100.1%",
+                "104.2%",
+                "101.6%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 25, 2026 from 12:55 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The 23 priced lines added up to between 100.1% and 104.2%, with a median of 101.1%. Twenty of the 23 came in at 101.6% or less, and all 23 were below the 104.8% of a -110 line. The eight moneylines had a median of 100.8%."
+        }
+      ]
+    },
+    {
+      "h2": "Limits: how much the best price took",
+      "blocks": [
+        {
+          "p": "Low margin is half of what makes a sportsbook sharp. The other half is size. A sportsbook posts a limit. On an order book the limit is the stake on offer."
+        },
+        {
+          "p": "The eight moneylines have 16 sides. The best price had a median of $4,055 behind it. The smallest was $6.66, on the Celtics at -206. The largest was $1,324,140, on the Rams at +175. Ten of the 16 sides had at least $1,000 at the best price and six had at least $10,000."
+        },
+        {
+          "p": "A larger bet takes the best price first and then the next ones. The table shows what both sides added up to with the same stake on each side, filled down the ten best prices."
+        },
+        {
+          "table": {
+            "head": [
+              "Moneyline",
+              "$1,000 a side",
+              "$10,000 a side",
+              "$100,000 a side"
+            ],
+            "rows": [
+              [
+                "Packers vs. Bears",
+                "101.1%",
+                "101.5%",
+                "101.6%"
+              ],
+              [
+                "Bills vs. Broncos",
+                "101.2%",
+                "101.5%",
+                "101.6%"
+              ],
+              [
+                "Rams vs. Seahawks",
+                "101.1%",
+                "101.2%",
+                "101.6%"
+              ],
+              [
+                "Spurs vs. Knicks",
+                "100.6%",
+                "100.6%",
+                "Under $100,000 on offer"
+              ],
+              [
+                "Heat vs. Celtics",
+                "101.1%",
+                "101.1%",
+                "102.2%"
+              ],
+              [
+                "76ers vs. Lakers",
+                "100.7%",
+                "101.5%",
+                "101.8%"
+              ],
+              [
+                "Thunder vs. Timberwolves",
+                "101.1%",
+                "101.4%",
+                "101.6%"
+              ],
+              [
+                "Nuggets vs. Warriors",
+                "100.3%",
+                "101.2%",
+                "102.4%"
+              ],
+              [
+                "Median",
+                "101.1%",
+                "101.3%",
+                "101.6%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 25, 2026 from 12:55 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "At $100,000 a side the ten best prices covered seven of the eight moneylines, and both sides added up to a median of 101.6%. This is one read, 11 to 22 hours before the scheduled start times."
+        }
+      ]
+    },
+    {
+      "h2": "Sharp sportsbook or sharp exchange",
+      "blocks": [
+        {
+          "p": "A sharp sportsbook sets its own price, keeps the margin low and takes bets from winners. A sharp exchange sets no price at all. Its users post the prices and the operator earns a commission. Sharp exchange betting means taking those prices or posting your own. A prediction market works the same way, with prices written as contracts from 0 to 100 cents."
+        },
+        {
+          "h3": "Pinnacle and Circa"
+        },
+        {
+          "p": "Pinnacle was founded in 1998 and is based in Curaçao. Its Wikipedia entry calls it the first sportsbook to use reduced margin pricing, and says it opens lines at smaller limits and lets sharp bettors' bets shape them. It stopped taking bets from customers in the United States on January 11, 2007."
+        },
+        {
+          "source": {
+            "text": "Wikipedia, Pinnacle Sports, read December 25, 2026.",
+            "label": "en.wikipedia.org",
+            "url": "https://en.wikipedia.org/wiki/Pinnacle_Sports"
+          }
+        },
+        {
+          "p": "Circa Sports describes itself as high limit sports betting. Its site lists its app in six states: Nevada, Colorado, Illinois, Iowa, Kentucky and Missouri."
+        },
+        {
+          "source": {
+            "text": "Circa Sports, home page, read December 25, 2026.",
+            "label": "circasports.com",
+            "url": "https://www.circasports.com/"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "How to choose a sharp sportsbook",
+      "blocks": [
+        {
+          "ol": [
+            "Check where you can open an account. Each venue lists the countries or states it serves on its own site.",
+            "Take an ordinary game. Add the implied probabilities on both sides of each line. A -110 line adds up to 104.8%.",
+            "Find the largest bet the price takes: the posted limit at a sportsbook, the stake at the best few prices on an order book.",
+            "Price your usual stake, not the smallest one, and take off commission and fees from the venue's own schedule.",
+            "Read the venue's rules on winners. A sharp venue keeps taking the bet at the same limits after you win."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Sharp sportsbook and exchange terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Margin",
+                "The amount by which the implied probabilities of both sides add up to more than 100%. Also called vig or juice."
+              ],
+              [
+                "Limit",
+                "The largest bet a sportsbook takes on a market."
+              ],
+              [
+                "Limiting",
+                "A sportsbook cutting the stake it takes from a customer who wins."
+              ],
+              [
+                "Order book",
+                "The prices users have posted on each side, best first, with the stake at each."
+              ],
+              [
+                "Depth",
+                "The stake on offer at the best price and at the prices behind it."
+              ],
+              [
+                "Commission",
+                "The fee an exchange charges in place of a margin in the odds."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "plum",
