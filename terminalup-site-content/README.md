@@ -150,6 +150,8 @@ Files:
 | trading-api-how-betting-exchanges-match-orders.md | /trading-api/how-betting-exchanges-match-orders |
 | trading-api-splitting-a-large-bet-across-venues.md | /trading-api/splitting-a-large-bet-across-venues |
 | trading-api-betting-bot-risk-limits.md | /trading-api/betting-bot-risk-limits |
+| trading-api-reconciling-positions-across-venues.md | /trading-api/reconciling-positions-across-venues |
+| trading-api-ai-sports-betting-agent.md | /trading-api/ai-sports-betting-agent |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 

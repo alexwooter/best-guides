@@ -118,6 +118,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [How betting exchanges match orders](/trading-api/how-betting-exchanges-match-orders)
 - [Splitting a large bet across venues](/trading-api/splitting-a-large-bet-across-venues)
 - [Risk limits and the stop switch: controls for a betting bot](/trading-api/betting-bot-risk-limits)
+- [Reconciling positions across venues](/trading-api/reconciling-positions-across-venues)
+- [AI agents that trade sports: an odds MCP server plus a trading API](/trading-api/ai-sports-betting-agent)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

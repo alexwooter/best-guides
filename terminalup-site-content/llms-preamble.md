@@ -93,6 +93,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [How betting exchanges match orders](https://terminalup.com/trading-api/how-betting-exchanges-match-orders): Price-time priority, the queue, price improvement and matching across outcomes, with worked numbers.
 - [Splitting a large bet across venues](https://terminalup.com/trading-api/splitting-a-large-bet-across-venues): One ladder from every venue's book, the levels to take and why the pieces go out together, with worked numbers.
 - [Risk limits and the stop switch: controls for a betting bot](https://terminalup.com/trading-api/betting-bot-risk-limits): Order, event, daily loss and order rate caps, exposure as the worst loss and what a stop switch does, with worked numbers.
+- [Reconciling positions across venues](https://terminalup.com/trading-api/reconciling-positions-across-venues): What to compare with each venue's report, why records drift and what to do when they differ, with worked numbers.
+- [AI agents that trade sports: an odds MCP server plus a trading API](https://terminalup.com/trading-api/ai-sports-betting-agent): An MCP server to read prices, a trading API to place orders and fixed limits in code between the two, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides
