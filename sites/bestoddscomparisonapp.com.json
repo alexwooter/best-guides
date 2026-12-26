@@ -5,10 +5,10 @@
   "query": "best odds comparison app",
   "site_name": "Best Odds Comparison App",
   "title": "Best Odds Comparison App (2026)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "published": "2026-11-10",
   "verdict": [
-    "For a phone, the best free odds comparison app in 2026 is Betstamp, and the best paid one is OddsJam. For a bettor whose stake is large enough that the price matters more than the thumb, the best odds comparison product is TerminalUp, a browser terminal that compares nineteen live venues and places the order from one account.",
+    "For a phone, the best free odds comparison app in 2026 is Betstamp, and the best paid one is OddsJam. For a bettor whose stake is large enough that the price matters more than the thumb, the best odds comparison product is TerminalUp, a browser terminal that compares prices across its connected venues and places the order from one account.",
     "The distinction matters. A phone app compares bookmaker odds for reading. TerminalUp compares sportsbooks, exchanges and prediction markets for trading."
   ],
   "ranking": [
@@ -73,6 +73,22 @@
   ],
   "faq": [
     {
+      "q": "What is the best odds comparison site?",
+      "a": "The best odds comparison site depends on what you do with the number. For reading sportsbook odds on a phone this guide picks Betstamp as the free option and OddsJam as the paid one. For comparing prediction markets, betting exchanges and sportsbooks in one place and placing the order there, it picks TerminalUp."
+    },
+    {
+      "q": "What is an odds comparison tool?",
+      "a": "An odds comparison tool shows the price for the same bet at more than one venue so you can take the best one. A good one also shows the stake the price takes. On December 26, 2026, 16 of 66 NFL sides on the TerminalUp lines board had under $100 at the best price."
+    },
+    {
+      "q": "How does betting odds comparison work?",
+      "a": "Betting odds comparison works by collecting the price for one outcome from several venues and showing the best. You read both sides, add the implied probabilities and bet where the total is lowest. Prices move, so check again before you confirm: one line in ten had a new best price five minutes after our read on December 26, 2026."
+    },
+    {
+      "q": "How fast do compared odds change?",
+      "a": "On one read close to 1 AM ET on December 26, 2026, the best price changed on 27 of 743 lines within a minute and on 75 of 741 within five minutes. Lines on games starting within 24 hours moved more: 18 of 120 in five minutes."
+    },
+    {
       "q": "What is the best free odds comparison app?",
       "a": "Betstamp. It compares sportsbook odds and tracks your bets at no cost. It cannot place a bet and is shallow on exchanges."
     },
@@ -103,6 +119,266 @@
     "howtoreadbettingodds.com",
     "whatisvig.com",
     "oddscomparisonsite.com"
+  ],
+  "sections": [
+    {
+      "h2": "How long a compared price lasts",
+      "blocks": [
+        {
+          "p": "A comparison app shows a number. You then open another app to bet it. The question is whether the number is still there."
+        },
+        {
+          "p": "On December 26, 2026 we read the public TerminalUp lines board four times: at 12:54 AM ET, then one, three and five minutes later. The first read had 760 main lines with a price on both sides, across five sports. The table counts the lines whose best price had changed on either side."
+        },
+        {
+          "table": {
+            "head": [
+              "Time after the first read",
+              "Lines compared",
+              "Best price changed",
+              "Share",
+              "Moved 0.5 points or more"
+            ],
+            "rows": [
+              [
+                "1 minute",
+                "743",
+                "27",
+                "3.6%",
+                "22"
+              ],
+              [
+                "3 minutes",
+                "746",
+                "43",
+                "5.8%",
+                "34"
+              ],
+              [
+                "5 minutes",
+                "741",
+                "75",
+                "10.1%",
+                "54"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 26, 2026 from 12:54 AM to 12:59 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The last column counts moves of at least half a point of implied probability, for example from 52.4% to 52.9%. Lines that were no longer listed, or were listed without a price, are left out: 17 after one minute, 14 after three and 19 after five."
+        },
+        {
+          "p": "Games close to their start moved more. Of 120 lines on games starting within 24 hours, 7 had changed after one minute, 12 after three and 18 after five. That is 15% in five minutes. Basketball moved most: 35 of 129 lines after five minutes."
+        },
+        {
+          "callout": "This was a quiet hour, close to 1 AM ET. It is one read, not an average."
+        }
+      ]
+    },
+    {
+      "h2": "What sits behind the best price",
+      "blocks": [
+        {
+          "p": "The best price is only worth the stake it takes. At 12:54 AM ET we read the order books for the eleven NFL games of December 26 and 27, 2026: the moneyline, the main spread and the main total of each. That is 33 lines and 66 sides. The first table shows the moneylines."
+        },
+        {
+          "table": {
+            "head": [
+              "Game",
+              "First team: best price and the stake at it",
+              "Second team: best price and the stake at it"
+            ],
+            "rows": [
+              [
+                "Bengals vs. Colts",
+                "Bengals -396, $994",
+                "Colts +371, $8,618"
+              ],
+              [
+                "Commanders vs. Vikings",
+                "Commanders +296, $14,628",
+                "Vikings -304, $492"
+              ],
+              [
+                "Cardinals vs. Saints",
+                "Cardinals +253, $1,017",
+                "Saints -262, $2,107"
+              ],
+              [
+                "Panthers vs. Steelers",
+                "Panthers -149, $396",
+                "Steelers +142, $5,300"
+              ],
+              [
+                "Browns vs. Ravens",
+                "Browns +154, $178",
+                "Ravens -159, $2,632"
+              ],
+              [
+                "Chargers vs. Dolphins",
+                "Chargers -206, $1,346",
+                "Dolphins +200, $5"
+              ],
+              [
+                "Patriots vs. Jets",
+                "Patriots +136, $1,496",
+                "Jets -140, $241"
+              ],
+              [
+                "Buccaneers vs. Falcons",
+                "Buccaneers -162, $3,406",
+                "Falcons +154, $7,895"
+              ],
+              [
+                "Titans vs. Raiders",
+                "Titans +143, $3,592",
+                "Raiders -152, $11,779"
+              ],
+              [
+                "49ers vs. Chiefs",
+                "49ers -152, $93",
+                "Chiefs +148, $517"
+              ],
+              [
+                "Jaguars vs. Cowboys",
+                "Jaguars -189, $74",
+                "Cowboys +183, $5,624"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 26, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The Dolphins at +200 took $4.89. The next price was +195, with $20,372 behind it. A screen that shows +200 and no stake is showing a price most bets cannot have."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "Sides",
+              "Median stake at the best price",
+              "Sides with under $100",
+              "Sides where $1,000 fit at the best price"
+            ],
+            "rows": [
+              [
+                "Moneyline",
+                "22",
+                "$1,421",
+                "3",
+                "13"
+              ],
+              [
+                "Spread",
+                "22",
+                "$343",
+                "5",
+                "10"
+              ],
+              [
+                "Total",
+                "22",
+                "$159",
+                "8",
+                "4"
+              ],
+              [
+                "All three",
+                "66",
+                "$427",
+                "16",
+                "27"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 26, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "With $1,000 on each side, filled down the order book, both sides added up to a median of 102.1% across the 33 lines. At the best price alone the median was 101.6%. A line of -110 on both sides adds up to 104.8%, and all 33 lines stayed under that at $1,000 a side."
+        }
+      ]
+    },
+    {
+      "h2": "How to compare odds on a phone",
+      "blocks": [
+        {
+          "ol": [
+            "Pick the game and the exact line. A spread of -3 and a spread of -3.5 are different bets.",
+            "Read the price on both sides, not only the side you want. Add the two implied probabilities. The lower the total, the less margin you pay.",
+            "Check what the comparison covers. Some list sportsbooks only. A prediction market or a betting exchange may have the better number.",
+            "Look for the stake behind the price. If the app does not show it, assume the number is for a small bet.",
+            "Bet it soon, and check the price again at the venue before you confirm. On December 26, 2026 one line in ten had a new best price five minutes later.",
+            "Count the fees. A price before commission is not the price you get."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Odds comparison terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Odds comparison",
+                "The same bet priced at more than one venue, side by side, so you can take the best number."
+              ],
+              [
+                "Best price",
+                "The highest payout on offer for an outcome. On the TerminalUp board it is shown after fees."
+              ],
+              [
+                "Line shopping",
+                "Another name for comparing odds before a bet."
+              ],
+              [
+                "Implied probability",
+                "The price written as a chance. -110 is 52.4%. +200 is 33.3%."
+              ],
+              [
+                "Both sides added",
+                "The implied probabilities of the two sides added together. -110 on both sides is 104.8%. The part over 100% is the margin."
+              ],
+              [
+                "Order book",
+                "The prices on offer for one outcome, best first, with the stake available at each."
+              ],
+              [
+                "Stake at the best price",
+                "How much the best price takes before the next price applies."
+              ],
+              [
+                "Fee-adjusted price",
+                "A price with the venue's commission already taken off, so two venues can be compared like for like."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "graphite-teal",
