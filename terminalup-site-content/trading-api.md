@@ -120,6 +120,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Risk limits and the stop switch: controls for a betting bot](/trading-api/betting-bot-risk-limits)
 - [Reconciling positions across venues](/trading-api/reconciling-positions-across-venues)
 - [AI agents that trade sports: an odds MCP server plus a trading API](/trading-api/ai-sports-betting-agent)
+- [Sports trading API glossary](/trading-api/glossary)
+- [NFL in-play trading through an API](/trading-api/nfl-in-play-trading)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

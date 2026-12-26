@@ -95,6 +95,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Risk limits and the stop switch: controls for a betting bot](https://terminalup.com/trading-api/betting-bot-risk-limits): Order, event, daily loss and order rate caps, exposure as the worst loss and what a stop switch does, with worked numbers.
 - [Reconciling positions across venues](https://terminalup.com/trading-api/reconciling-positions-across-venues): What to compare with each venue's report, why records drift and what to do when they differ, with worked numbers.
 - [AI agents that trade sports: an odds MCP server plus a trading API](https://terminalup.com/trading-api/ai-sports-betting-agent): An MCP server to read prices, a trading API to place orders and fixed limits in code between the two, with worked numbers.
+- [Sports trading API glossary](https://terminalup.com/trading-api/glossary): The terms a sports trading API uses, in plain words: markets and prices, the order book, orders, fills and positions, with one worked order.
+- [NFL in-play trading through an API](https://terminalup.com/trading-api/nfl-in-play-trading): How the play clock, scoring and replay review shape live NFL prices, the game states a bot trades in and the rules it needs, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

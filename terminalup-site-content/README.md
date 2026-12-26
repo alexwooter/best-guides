@@ -152,6 +152,8 @@ Files:
 | trading-api-betting-bot-risk-limits.md | /trading-api/betting-bot-risk-limits |
 | trading-api-reconciling-positions-across-venues.md | /trading-api/reconciling-positions-across-venues |
 | trading-api-ai-sports-betting-agent.md | /trading-api/ai-sports-betting-agent |
+| trading-api-glossary.md | /trading-api/glossary |
+| trading-api-nfl-in-play-trading.md | /trading-api/nfl-in-play-trading |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
