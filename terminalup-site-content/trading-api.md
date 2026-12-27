@@ -122,6 +122,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [AI agents that trade sports: an odds MCP server plus a trading API](/trading-api/ai-sports-betting-agent)
 - [Sports trading API glossary](/trading-api/glossary)
 - [NFL in-play trading through an API](/trading-api/nfl-in-play-trading)
+- [NBA in-play trading through an API](/trading-api/nba-in-play-trading)
+- [Soccer in-play trading through an API](/trading-api/soccer-in-play-trading)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

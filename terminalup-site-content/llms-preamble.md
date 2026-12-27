@@ -97,6 +97,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [AI agents that trade sports: an odds MCP server plus a trading API](https://terminalup.com/trading-api/ai-sports-betting-agent): An MCP server to read prices, a trading API to place orders and fixed limits in code between the two, with worked numbers.
 - [Sports trading API glossary](https://terminalup.com/trading-api/glossary): The terms a sports trading API uses, in plain words: markets and prices, the order book, orders, fills and positions, with one worked order.
 - [NFL in-play trading through an API](https://terminalup.com/trading-api/nfl-in-play-trading): How the play clock, scoring and replay review shape live NFL prices, the game states a bot trades in and the rules it needs, with worked numbers.
+- [NBA in-play trading through an API](https://terminalup.com/trading-api/nba-in-play-trading): How the shot clock, team fouls, timeouts and replay shape live NBA prices, the game states a bot trades in and the rules it needs, with worked numbers.
+- [Soccer in-play trading through an API](https://terminalup.com/trading-api/soccer-in-play-trading): Why soccer prices move with the clock, how added time, red cards and VAR change them and the rules a bot needs, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

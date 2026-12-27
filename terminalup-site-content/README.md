@@ -154,6 +154,8 @@ Files:
 | trading-api-ai-sports-betting-agent.md | /trading-api/ai-sports-betting-agent |
 | trading-api-glossary.md | /trading-api/glossary |
 | trading-api-nfl-in-play-trading.md | /trading-api/nfl-in-play-trading |
+| trading-api-nba-in-play-trading.md | /trading-api/nba-in-play-trading |
+| trading-api-soccer-in-play-trading.md | /trading-api/soccer-in-play-trading |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
