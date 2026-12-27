@@ -6,7 +6,7 @@
   "query": "sports betting bankroll management",
   "site_name": "Sports Betting Bankroll Management",
   "title": "Sports Betting Bankroll Management (2026): Unit Sizing, Kelly and Drawdowns",
-  "updated": "2026-11-18",
+  "updated": "2026-12-27",
   "published": "2026-11-18",
   "calculator": "units",
   "calculator_position": "bottom",
@@ -92,6 +92,137 @@
       ]
     },
     {
+      "h2": "Quarter Kelly on twelve real moneylines",
+      "blocks": [
+        {
+          "p": "The formula is easier to judge on real prices. On December 27, 2026 at 12:54 AM ET we read that day's twelve NBA moneylines from the public TerminalUp lines board. For each side we took the best available price, removed the margin to get a fair chance, and assumed a bettor who rates that side 2 points higher. Each row is one game. The stake is quarter Kelly on a $10,000 bankroll."
+        },
+        {
+          "table": {
+            "head": [
+              "Favorite",
+              "Fair chance",
+              "Quarter Kelly",
+              "Underdog",
+              "Fair chance",
+              "Quarter Kelly"
+            ],
+            "rows": [
+              [
+                "Rockets -748",
+                "87.8%",
+                "$338",
+                "Thunder +719",
+                "12.2%",
+                "$56"
+              ],
+              [
+                "Knicks -432",
+                "80.5%",
+                "$165",
+                "Nets +407",
+                "19.5%",
+                "$57"
+              ],
+              [
+                "Heat -349",
+                "77.0%",
+                "$147",
+                "Hornets +331",
+                "23.0%",
+                "$58"
+              ],
+              [
+                "Magic -288",
+                "73.5%",
+                "$126",
+                "Bucks +274",
+                "26.5%",
+                "$60"
+              ],
+              [
+                "Jazz -132",
+                "56.3%",
+                "$85",
+                "Kings +126",
+                "43.7%",
+                "$71"
+              ],
+              [
+                "Cavaliers -444",
+                "81.0%",
+                "$180",
+                "Wizards +420",
+                "19.0%",
+                "$57"
+              ],
+              [
+                "Spurs -214",
+                "67.2%",
+                "$82",
+                "Hawks +200",
+                "32.8%",
+                "$58"
+              ],
+              [
+                "Pistons -140",
+                "58.0%",
+                "$99",
+                "Trail Blazers +136",
+                "42.0%",
+                "$76"
+              ],
+              [
+                "Nuggets -359",
+                "77.9%",
+                "$189",
+                "Pacers +350",
+                "22.1%",
+                "$61"
+              ],
+              [
+                "Timberwolves -116",
+                "53.2%",
+                "$79",
+                "Warriors +111",
+                "46.8%",
+                "$72"
+              ],
+              [
+                "Lakers -127",
+                "55.2%",
+                "$79",
+                "Grizzlies +120",
+                "44.8%",
+                "$68"
+              ],
+              [
+                "76ers -312",
+                "75.0%",
+                "$136",
+                "Clippers +296",
+                "25.0%",
+                "$59"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 27, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The edge is the same 2 points on every row. The stake is not. Quarter Kelly ran from $79 to $338 on the favorites, with a median of $131, and from $56 to $76 on the underdogs, with a median of about $60. Kelly stakes more on a short price because the bet wins more often and the swings are smaller."
+        },
+        {
+          "p": "Two cautions. The 2 points are an assumption, and nobody knows an edge that precisely. And the largest stakes land on the heaviest favorites, where an estimate that is too high costs the most. Cap any single stake at 2% to 3% of bankroll, whatever the formula says."
+        }
+      ]
+    },
+    {
       "h2": "Rules that keep the bankroll alive",
       "blocks": [
         {
@@ -115,10 +246,132 @@
       ]
     },
     {
+      "h2": "Does your unit fit at the best price? 78 real prices on December 27, 2026",
+      "blocks": [
+        {
+          "p": "A unit is only worth its number if all of it fits at the price you sized it for. On December 27, 2026 between 12:55 AM and 12:56 AM ET we read 39 order books from the public TerminalUp lines board: the moneyline, main spread and main total of that day's nine NFL games, and the moneylines of that day's twelve NBA games. That is 78 sides. For each we read the stake available at the best price."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "Sides",
+              "Median stake at the best price",
+              "$100 unit fits",
+              "$500 unit fits",
+              "$2,500 unit fits",
+              "$10,000 unit fits"
+            ],
+            "rows": [
+              [
+                "NFL moneylines",
+                "18",
+                "$7,623",
+                "16",
+                "14",
+                "11",
+                "6"
+              ],
+              [
+                "NFL spreads",
+                "18",
+                "$489",
+                "14",
+                "9",
+                "6",
+                "1"
+              ],
+              [
+                "NFL totals",
+                "18",
+                "$2,052",
+                "11",
+                "10",
+                "9",
+                "2"
+              ],
+              [
+                "NBA moneylines",
+                "24",
+                "$2,159",
+                "20",
+                "17",
+                "12",
+                "6"
+              ],
+              [
+                "All sides",
+                "78",
+                "$1,800",
+                "61",
+                "50",
+                "38",
+                "15"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 27, 2026 from 12:55 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Those four units are 1% of a $10,000, $50,000, $250,000 and $1,000,000 bankroll. The $100 unit got the best price in full on 61 of 78 sides. The $10,000 unit got it on 15. The rest of a unit fills at the next prices down the book, which are worse."
+        },
+        {
+          "p": "How much worse matters more than how often. Filled down the book, the $2,500 unit paid half a point of implied probability or more above the best price on 12 of 78 sides. The $10,000 unit did on 20 of the 76 sides where the ten best prices could hold it. On a bet near even money, half a point is about 1% of the stake. A bettor whose edge is 2% of stake gives back about half of it."
+        },
+        {
+          "callout": "Size the unit from the bankroll, then check it against the stake at the price. If it does not fit, stake what fits, or size for the worse average you will actually get."
+        },
+        {
+          "p": "This is one snapshot, read close to 1 AM ET, 12 to 20 hours before these games started."
+        }
+      ]
+    },
+    {
       "h2": "Bankroll across many venues",
       "blocks": [
         {
           "p": "Bettors who shop prices end up with money spread across sportsbooks, exchanges and prediction markets. That creates its own problem: the bankroll is fragmented, idle balances sit where there is no good price, and the unit you can actually place is limited by whichever account the best price happens to be in. Consolidating funds, whether by moving money deliberately or by using a venue that routes from one balance, is a bankroll decision as much as a convenience."
+        }
+      ]
+    },
+    {
+      "h2": "Bankroll terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Bankroll",
+                "Money set aside for betting that you can lose in full."
+              ],
+              [
+                "Unit",
+                "The standard stake, set as a fixed share of the bankroll."
+              ],
+              [
+                "Fractional Kelly",
+                "A set share of the Kelly stake, usually a quarter or a half."
+              ],
+              [
+                "Drawdown",
+                "The fall from a bankroll's high point to its next low."
+              ],
+              [
+                "Stake at the best price",
+                "How much you can bet at the best price before a worse price starts to fill."
+              ]
+            ]
+          }
         }
       ]
     }
@@ -157,6 +410,18 @@
     {
       "q": "How do I manage a bankroll across several sportsbooks?",
       "a": "Treat the total as one bankroll and size units from it. Move money toward where the prices are good, or use a venue that routes from a single balance so no part of the bankroll is stranded."
+    },
+    {
+      "q": "What is bankroll management in sports betting?",
+      "a": "Bankroll management in sports betting is setting aside money you can afford to lose and deciding how much of it to risk on each bet. The standard is a flat unit of 1% to 2% of the bankroll, raised only for bets with a measured edge."
+    },
+    {
+      "q": "Is there a bankroll calculator for sports betting?",
+      "a": "Yes. The bankroll and unit size calculator on this page takes a bankroll, a unit size and a losing streak. It returns the unit in dollars, the bankroll left after the streak, the drawdown, the straight losses that would halve the bankroll, and the full and quarter Kelly stake for a 55% bet at -110."
+    },
+    {
+      "q": "Does a bigger unit get a worse price?",
+      "a": "Often, yes. On December 27, 2026 a $100 unit fit at the best price on 61 of 78 NFL and NBA sides on the public TerminalUp lines board. A $10,000 unit fit on 15. The rest fills at worse prices."
     }
   ],
   "related": [
@@ -180,5 +445,32 @@
     "favicon": "ring",
     "label": 3,
     "footer": 2
-  }
+  },
+  "steps_title": "How to set a bankroll and a unit, step by step",
+  "steps": [
+    {
+      "name": "Fix the bankroll",
+      "text": "Pick an amount you can lose in full and keep it apart from everyday money."
+    },
+    {
+      "name": "Pick a unit of 1% to 2%",
+      "text": "Enter the bankroll and the unit size in the calculator below. It shows one unit in dollars."
+    },
+    {
+      "name": "Test it against a losing run",
+      "text": "Enter a streak of 10, then 20, and read the drawdown. If you could not sit through it, cut the unit."
+    },
+    {
+      "name": "Check the unit against the price",
+      "text": "Before a bet, read the stake available at the price you want. If the unit does not fit, stake what fits or size for the worse average."
+    },
+    {
+      "name": "Size up only with a measured edge",
+      "text": "Use quarter Kelly when your records support an edge, and cap any single stake at 2% to 3% of bankroll."
+    },
+    {
+      "name": "Recalculate on a schedule",
+      "text": "Reset the unit weekly or monthly from the current bankroll, and log every stake, price and result."
+    }
+  ]
 }

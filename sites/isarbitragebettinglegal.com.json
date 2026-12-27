@@ -6,7 +6,7 @@
   "query": "is arbitrage betting legal",
   "site_name": "Is Arbitrage Betting Legal",
   "title": "Is Arbitrage Betting Legal? (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-27",
   "published": "2026-11-18",
   "answer": "Yes. Arbitrage betting is legal wherever the underlying bets are legal: it is nothing more than placing lawful bets at lawful venues. No US state or federal law prohibits it, and the same is true in the UK, Europe and Australia. What is not guaranteed is access: sportsbooks may restrict, limit or close accounts under their terms of service, which is a contractual matter between you and the operator, not a criminal one. Exchanges and prediction markets do not restrict it.",
   "sections": [
@@ -75,6 +75,26 @@
         },
         {
           "p": "This is legal for the books because their terms allow it. Some jurisdictions have pushed back: New South Wales and Victoria in Australia require bookmakers to accept bets up to a minimum size on certain racing markets, and the UK Gambling Commission has examined restrictions, but no US state currently forces a book to take a bet it does not want."
+        },
+        {
+          "h3": "The Australian minimum bet rules, as published"
+        },
+        {
+          "p": "Racing Victoria's Minimum Bet Limit for the 2026-27 season covers fixed odds bets placed after final acceptances. An approved operator has to let a punter win up to $2,000 on a metropolitan win bet and $1,000 on a non-metropolitan one. Racing NSW has its own minimum bet condition, with a complaints process that can end in the operator being referred for prosecution. Both are rules about racing."
+        },
+        {
+          "source": {
+            "text": "Racing Victoria, Minimum Bet Limit, read December 27, 2026.",
+            "label": "racingvictoria.com.au",
+            "url": "https://www.racingvictoria.com.au/wagering/minimum-bet-limit"
+          }
+        },
+        {
+          "source": {
+            "text": "Racing NSW, Minimum Bet (Clause 5.7 of the race field conditions) and its complaints process, read December 27, 2026.",
+            "label": "racingnsw.com.au",
+            "url": "https://www.racingnsw.com.au/minimum-bet/"
+          }
         }
       ]
     },
@@ -87,10 +107,181 @@
       ]
     },
     {
+      "h2": "How often an arbitrage appears: 831 live lines on December 27, 2026",
+      "blocks": [
+        {
+          "p": "On December 27, 2026 at 12:54 AM ET we read every line on the public TerminalUp lines board: moneylines, main spreads and main totals for 361 games in 11 leagues. 831 lines had a price on both sides. For each one we took the best available price on each side, after fees, and added the two implied probabilities. A total under 100% is an arbitrage."
+        },
+        {
+          "table": {
+            "head": [
+              "Sport",
+              "Lines priced on both sides",
+              "Median total",
+              "At or under 101%",
+              "Under 100%"
+            ],
+            "rows": [
+              [
+                "American football (NFL, college)",
+                "124",
+                "102.45%",
+                "10",
+                "0"
+              ],
+              [
+                "Basketball (NBA, college)",
+                "202",
+                "105.9%",
+                "14",
+                "0"
+              ],
+              [
+                "Hockey (NHL)",
+                "107",
+                "106.6%",
+                "0",
+                "0"
+              ],
+              [
+                "Soccer (five leagues)",
+                "391",
+                "104.5%",
+                "10",
+                "1"
+              ],
+              [
+                "Counter-Strike",
+                "7",
+                "103.3%",
+                "0",
+                "0"
+              ],
+              [
+                "All lines",
+                "831",
+                "104.5%",
+                "34",
+                "1"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 27, 2026 at 12:54 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "One line in 831 was an arbitrage. Nine, that one included, sat at or under 100.5%. Games starting within 24 hours were tighter: 106 lines with a median of 101.4%, against 105.0% for the 725 further out."
+        },
+        {
+          "h3": "The one arbitrage, at the stake on offer"
+        },
+        {
+          "p": "It was the Crystal Palace vs. Arsenal spread at 1.5 goals: Crystal Palace +1.5 at -122 (54.8%) and Arsenal -1.5 at +121 (45.1%), a total of 99.9%. The best price on Crystal Palace had $2,991.71 behind it. Staking that, and $2,462.16 on Arsenal, returned $5,459.34 on either result for $5,453.87 staked. Profit: $5.47, or 0.1% of the stake. The same prices and the same stake were still on offer at 12:58 AM, 1:01 AM and 1:02 AM ET."
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 27, 2026 from 12:54 AM to 1:02 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        }
+      ]
+    },
+    {
       "h2": "Tax treatment in brief",
       "blocks": [
         {
           "p": "In the United States, gambling winnings are taxable income and losses are deductible only to the extent of winnings, and only if you itemize; professional gamblers file differently. Arbitrage generates many small winning and losing legs, so the gross figures can be large even when the net is modest. In the UK, gambling winnings are not taxed. This is general information, not tax advice; a return with real betting volume on it deserves an accountant who has seen one before."
+        },
+        {
+          "h3": "The 90% rule on 2026 US returns"
+        },
+        {
+          "p": "The US rule changed for the 2026 tax year. The One Big Beautiful Bill Act of July 2025 lets a bettor deduct only 90% of gambling losses, still capped at winnings. Covers gives the plain example: win $10,000, lose $10,000, deduct $9,000. That leaves $1,000 of taxable income in a year you broke even."
+        },
+        {
+          "source": {
+            "text": "Covers, updated November 10, 2026: the 90% cap applies to the 2026 tax year, the $10,000 example, and the September 16 committee vote. Read December 27, 2026.",
+            "label": "covers.com",
+            "url": "https://www.covers.com/industry/gambling-tax-fix-set-to-lose-house-backers-november-10-2026"
+          }
+        },
+        {
+          "p": "An arbitrage always has one winning leg and one losing leg, so the rule applies to every trade. Take the Crystal Palace line above. If Crystal Palace covers, the winning leg pays $2,467.63 over its stake and the other leg loses $2,462.16. The real profit is $5.47. Under the 90% rule only $2,215.94 of that loss is deductible, so the taxable figure is $251.69. If Arsenal covers, it is $304.64. This is arithmetic on the rule as described, for a bettor who itemizes. It is not tax advice."
+        },
+        {
+          "p": "The rule may still change. A House committee voted 38 to 5 on September 16 to advance a repeal dated back to January 1, 2026. On December 10, CDC Gaming reported that the Senate committee's government funding bill left it out. The IRS page on gambling income still describes the older rule. Check the current rule before you file."
+        },
+        {
+          "source": {
+            "text": "CDC Gaming, December 10, 2026: the Senate committee's funding bill did not include the repeal. Read December 27, 2026.",
+            "label": "cdcgaming.com",
+            "url": "https://cdcgaming.com/brief/repeal-of-90-gambling-loss-deduction-cap-ditched-by-senate-committee/"
+          }
+        },
+        {
+          "source": {
+            "text": "IRS Topic no. 419, Gambling income and losses, read December 27, 2026.",
+            "label": "irs.gov",
+            "url": "https://www.irs.gov/taxtopics/tc419"
+          }
+        },
+        {
+          "h3": "UK: a system does not make betting a trade"
+        },
+        {
+          "p": "HMRC's own manual says that having a system for placing bets, or earning a living from gambling, does not make the activity a trade. An arber with a staking plan is still placing bets."
+        },
+        {
+          "source": {
+            "text": "HMRC Business Income Manual, BIM22017, the professional gambler, read December 27, 2026.",
+            "label": "gov.uk",
+            "url": "https://www.gov.uk/hmrc-internal-manuals/business-income-manual/bim22017"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Arbitrage and the law: terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Arbitrage, arb, sure bet",
+                "Bets on every outcome of a market at prices that total under 100%."
+              ],
+              [
+                "Limiting",
+                "A sportsbook cutting the largest stake it will accept from one customer."
+              ],
+              [
+                "Palpable error",
+                "An obvious pricing mistake. Most venues can void bets struck at one."
+              ],
+              [
+                "Void",
+                "A bet cancelled and the stake returned."
+              ],
+              [
+                "Minimum bet limit",
+                "A rule that makes a bookmaker accept a bet up to a set size. Racing Victoria and Racing NSW each publish one."
+              ],
+              [
+                "90% rule",
+                "The US limit, from the 2026 tax year, that lets a bettor deduct only 90% of gambling losses."
+              ]
+            ]
+          }
         }
       ]
     }
@@ -129,6 +320,22 @@
     {
       "q": "Do I have to pay tax on arbitrage profits?",
       "a": "In the US, yes: gambling winnings are taxable income. In the UK, gambling winnings are not taxed. Rules differ elsewhere; this is not tax advice."
+    },
+    {
+      "q": "Is arbitrage illegal?",
+      "a": "No. Arbitrage betting is not illegal. Each leg is an ordinary bet, and betting both sides of an event at two venues breaks no US federal or state law. What can break a rule is how you reach a venue: a VPN, another person's account, or a book not licensed where you are."
+    },
+    {
+      "q": "Is sports arbitrage betting legal?",
+      "a": "Yes. Sports arbitrage betting is legal wherever the bets that make it up are legal: every US state with legal sports betting, the UK, the EU, Australia and Canada. The risk is to your sportsbook accounts."
+    },
+    {
+      "q": "How often does a real arbitrage appear?",
+      "a": "Rarely, and it is small. On December 27, 2026 one of 831 live lines on the public TerminalUp lines board added up to less than 100%. At the stake on offer it was worth $5.47 on $5,453.87 staked."
+    },
+    {
+      "q": "Does the 2026 US tax change affect arbitrage bettors?",
+      "a": "Yes. From the 2026 tax year a bettor can deduct only 90% of gambling losses, and every arbitrage has a losing leg. On the $5.47 arbitrage found here on December 27, 2026, the taxable figure under that rule is $251.69 or $304.64, depending on which side wins."
     }
   ],
   "related": [
@@ -152,5 +359,28 @@
     "favicon": "chevron",
     "label": 7,
     "footer": 1
-  }
+  },
+  "steps_title": "How to keep an arbitrage inside the rules, step by step",
+  "steps": [
+    {
+      "name": "Check each venue is licensed where you are",
+      "text": "Bet only at venues allowed to take your bet in the state or country you are in. If you would need a VPN, stop."
+    },
+    {
+      "name": "Use your own accounts",
+      "text": "One account per venue, in your own name, funded by you. Do not bet through another person's account."
+    },
+    {
+      "name": "Read both venues' settlement rules",
+      "text": "Check overtime, pushes, voids and postponed games on both legs, and the rule on obvious pricing errors."
+    },
+    {
+      "name": "Check the price and the stake on both sides",
+      "text": "Add the two implied probabilities after fees. Under 100% is an arbitrage. The smaller stake available sets the size."
+    },
+    {
+      "name": "Record every leg",
+      "text": "Keep the date, venue, stake, price and result. In the US you need a record of winnings and losses to deduct any losses."
+    }
+  ]
 }
