@@ -124,6 +124,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [NFL in-play trading through an API](/trading-api/nfl-in-play-trading)
 - [NBA in-play trading through an API](/trading-api/nba-in-play-trading)
 - [Soccer in-play trading through an API](/trading-api/soccer-in-play-trading)
+- [Betfair API alternatives for traders outside the UK](/trading-api/betfair-api-alternatives)
+- [Bet broker or trading API](/trading-api/bet-broker-vs-trading-api)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

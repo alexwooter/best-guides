@@ -99,6 +99,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [NFL in-play trading through an API](https://terminalup.com/trading-api/nfl-in-play-trading): How the play clock, scoring and replay review shape live NFL prices, the game states a bot trades in and the rules it needs, with worked numbers.
 - [NBA in-play trading through an API](https://terminalup.com/trading-api/nba-in-play-trading): How the shot clock, team fouls, timeouts and replay shape live NBA prices, the game states a bot trades in and the rules it needs, with worked numbers.
 - [Soccer in-play trading through an API](https://terminalup.com/trading-api/soccer-in-play-trading): Why soccer prices move with the clock, how added time, red cards and VAR change them and the rules a bot needs, with worked numbers.
+- [Betfair API alternatives for traders outside the UK](https://terminalup.com/trading-api/betfair-api-alternatives): What the Betfair Exchange API asks for, where its requests are blocked and three kinds of alternative: another exchange's API, a prediction market API or one cross-venue trading API.
+- [Bet broker or trading API](https://terminalup.com/trading-api/bet-broker-vs-trading-api): What a bet broker does, what a trading API does, where they overlap and six questions to ask either one, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides
