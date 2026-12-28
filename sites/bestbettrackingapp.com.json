@@ -5,7 +5,7 @@
   "query": "best bet tracking app",
   "site_name": "Best Bet Tracking App",
   "title": "Best Bet Tracking App (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "published": "2026-11-18",
   "verdict": [
     "The best bet tracking app in 2026 depends on where your bets are. If they are spread across US sportsbooks, Pikkit is the easiest complete record: free, automatic, verified. If they go through one account that routes to many venues, TerminalUp is the tracker by construction, because every fill is recorded with its venue and price as it happens. Juice Reel tracks the widest range of books and adds verified picks records; Betstamp pairs tracking with a serious odds screen.",
@@ -94,6 +94,22 @@
     {
       "q": "Does TerminalUp import bets from other books?",
       "a": "No. It records what is placed through it. For bets elsewhere, use Pikkit or Juice Reel."
+    },
+    {
+      "q": "What is a bet tracker app?",
+      "a": "A bet tracker app is a record of every bet you place: the event, the line, the price, the stake, the venue and the result. The better ones fill it in without typing and add the closing price, so you can see whether you beat the market and not only whether you won."
+    },
+    {
+      "q": "What is the best sports bet tracker app for serious bettors?",
+      "a": "The best sports bet tracker app for serious bettors is one that records the executed price and the closing price on every bet without manual entry. For bets at US sportsbooks, Pikkit syncs them automatically and Juice Reel adds closing line value. For bets routed from one account to prediction markets, betting exchanges and sportsbooks, TerminalUp logs each fill as it happens."
+    },
+    {
+      "q": "What should a betting tracker record?",
+      "a": "A betting tracker should record the line, the price you were filled at, the stake, the venue, the time, the closing price and the result. On December 28, 2026 a $1,000 bet on the Celtics -9.5 showed -110 on the screen and filled at an average of -112. The record should say -112."
+    },
+    {
+      "q": "How many bets do I need to track?",
+      "a": "Track at least a few hundred bets before you judge the record, and a thousand is better. At -110, a bettor with no edge still shows a profit after 100 bets about 31% of the time, and a bettor who wins 54% is behind about 38% of the time."
     }
   ],
   "related": [
@@ -105,6 +121,247 @@
     "bestlineshoppingapp.com",
     "bestsharpbettingtools.com",
     "whatisevinbetting.com"
+  ],
+  "sections": [
+    {
+      "h2": "What a bet tracker has to record: five real bets, December 28, 2026",
+      "blocks": [
+        {
+          "p": "A tracker is only as good as the price it records. On December 28, 2026 at 12:56 AM ET we read the order books on the public TerminalUp lines board for the favorite on the main spread in each of that day's five games. We priced a $1,000 bet on each, filled down the order book. We read the same lines again 13 minutes later."
+        },
+        {
+          "table": {
+            "head": [
+              "Bet",
+              "Best price, 12:56 AM",
+              "Stake at it",
+              "A $1,000 bet filled at",
+              "Best price, 13 minutes later"
+            ],
+            "rows": [
+              [
+                "Raptors -5.5",
+                "+107",
+                "$9,057",
+                "+107",
+                "+107"
+              ],
+              [
+                "Celtics -9.5",
+                "-110",
+                "$268",
+                "-112",
+                "-112"
+              ],
+              [
+                "Suns -9.5",
+                "-112",
+                "$18.48",
+                "-115",
+                "-115"
+              ],
+              [
+                "Nuggets -5.5",
+                "-102",
+                "$0.75",
+                "Not filled: $755 on offer",
+                "-104"
+              ],
+              [
+                "Lions -6.5",
+                "-112",
+                "$55,335",
+                "-112",
+                "-110"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 28, 2026 at 12:56 AM ET and from 1:09 AM to 1:10 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Two of the five bets filled at the price on the screen. Two filled at a worse average, because the best price held less than $1,000. The fifth could not be filled: the ten best prices held $755 between them. A record that says -102 for that bet records a price that held 75 cents."
+        },
+        {
+          "p": "Thirteen minutes later four of the five best prices were different. On the board, the main Raptors spread itself had moved from 5.5 to 5. A tracker needs the line, the price, the stake and the time. Without all four, the comparison with the closing price means nothing."
+        }
+      ]
+    },
+    {
+      "h2": "Screen price against filled price, by stake",
+      "blocks": [
+        {
+          "p": "The same check across all three main lines of the five games: moneyline, spread and total, 30 sides in all. The median stake at the best price was $99."
+        },
+        {
+          "table": {
+            "head": [
+              "Stake",
+              "Fit at the best price",
+              "Filled within the ten best prices",
+              "Filled half a point or more worse"
+            ],
+            "rows": [
+              [
+                "$100",
+                "15 of 30",
+                "30",
+                "5"
+              ],
+              [
+                "$1,000",
+                "9 of 30",
+                "28",
+                "12"
+              ],
+              [
+                "$5,000",
+                "6 of 30",
+                "21",
+                "6"
+              ],
+              [
+                "$25,000",
+                "3 of 30",
+                "12",
+                "3"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 28, 2026 at 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Half a point is half a point of implied probability, for example 52.4% against 52.9%. At that size it is about the gap between -110 and -112. For a $1,000 bet that filled, the median was 0.4 points worse than the best price."
+        },
+        {
+          "p": "If you log bets by hand, log the price you were filled at, not the price you saw. If an app logs them for you, check which of the two it stores."
+        }
+      ]
+    },
+    {
+      "h2": "How many bets before a record means anything",
+      "blocks": [
+        {
+          "p": "Results swing. This table is arithmetic, not data: flat $100 bets at -110, and the chance that the record shows a profit."
+        },
+        {
+          "table": {
+            "head": [
+              "Bets",
+              "Wins needed for a profit",
+              "No edge: wins 50%",
+              "Wins 54%",
+              "Wins 55%"
+            ],
+            "rows": [
+              [
+                "100",
+                "53",
+                "30.9%",
+                "61.9%",
+                "69.3%"
+              ],
+              [
+                "500",
+                "262",
+                "15.2%",
+                "77.7%",
+                "88.7%"
+              ],
+              [
+                "1,000",
+                "524",
+                "6.9%",
+                "85.2%",
+                "95.4%"
+              ],
+              [
+                "5,000",
+                "2,620",
+                "under 0.1%",
+                "98.9%",
+                "over 99.9%"
+              ]
+            ]
+          }
+        },
+        {
+          "callout": "Arithmetic on independent flat bets at -110. Not a forecast and not betting advice."
+        },
+        {
+          "p": "After 100 bets, a bettor with no edge shows a profit 31 times in 100. A bettor who wins 54% is behind 38 times in 100. Wins and losses cannot tell the two apart yet. That is why a serious tracker stores the closing price on every bet."
+        }
+      ]
+    },
+    {
+      "h2": "How to track your bets",
+      "blocks": [
+        {
+          "ol": [
+            "Record the bet when you place it: event, market, line and side.",
+            "Record the price you were filled at and the stake. If it filled at more than one price, record the average.",
+            "Record the time and the venue.",
+            "Record the closing price on the same line. A different line number is a different bet.",
+            "Record the result and the fees.",
+            "Review by closing price first and by profit second, and only after a few hundred bets."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Bet tracking terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Bet tracker",
+                "A record of every bet: line, price, stake, venue, time and result."
+              ],
+              [
+                "Unit",
+                "A fixed stake size, used to compare bets of different amounts."
+              ],
+              [
+                "ROI",
+                "Profit divided by the total staked."
+              ],
+              [
+                "Closing line",
+                "The last price on a line before the game starts."
+              ],
+              [
+                "Closing line value",
+                "The price you took against the closing line, on the same line."
+              ],
+              [
+                "Executed price",
+                "The price a bet filled at. It can differ from the price on the screen."
+              ],
+              [
+                "Sync",
+                "An app reading your bets from a sportsbook account, so you do not type them."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "mint",
