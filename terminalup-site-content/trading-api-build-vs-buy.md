@@ -1,11 +1,22 @@
 path: /trading-api/build-vs-buy
 title: Build venue integrations yourself, or use one trading API
 meta_title: Build vs Buy: Venue Integrations or One Sports Trading API | TerminalUp
-meta_description: What it takes to integrate sportsbooks, exchanges and prediction markets one by one, what keeps breaking afterwards, and when one cross-venue trading API is the better call.
+meta_description: Route orders across several venues from one API: build each venue integration yourself or use one cross-venue trading API. What each costs and when each wins.
 
 # Build venue integrations yourself, or use one trading API
 
 **To trade several venues from code you can integrate each venue yourself or use one trading API that already covers them. Building gives you full control of one venue at a time. It also gives you the maintenance, the accounts and the capital split that come with each one. For most teams the edge is in the strategy, and the integrations are a cost.**
+
+## How do you route orders across several venues from one API?
+
+You need four things behind one interface.
+
+1. **One id per market.** The same game and line carries the same id on every venue.
+2. **One live book.** Every venue's price and size in one view, with each venue's fees already inside the price.
+3. **One funded account.** An order can go to any venue without money parked at each one.
+4. **One order call.** It sends each part of the order to the venue with the best available price and reports every fill back.
+
+Build these yourself and you own the eight jobs below for every venue. A cross-venue trading API already has them.
 
 ## What one venue integration really is
 
@@ -74,12 +85,15 @@ Market mapping. Knowing for certain that a market on one venue is the same marke
 **Is a cross-venue API slower than going direct?**
 Going direct is one hop to one venue. A cross-venue API adds routing and gives you every venue at once. For traders who take prices, the better price usually matters more than the hop. Speed figures TerminalUp publishes are company-reported and are not a fill guarantee.
 
+**Can one API send a single order to more than one venue?**
+Yes, when it is a cross-venue trading API. One automated trading system on the TerminalUp Trading API has had more than 2,500 single orders filled across more than one venue, as of December 16, 2026. That is one system's order flow, not a promise that any order fills.
+
 **Can I do both?**
 Yes. Some teams go direct on the one venue where they make markets and use a cross-venue API for everything else.
 
 **What does the TerminalUp Trading API cost?**
 0.5% commission on trades. No subscription.
 
-Last reviewed: December 16, 2026. Details about Kalshi come from its public changelog (https://docs.kalshi.com/changelog) and may change. Kalshi is a trademark of its owner. Corrections: win@terminalup.com.
+Last reviewed: December 28, 2026. Details about Kalshi come from its public changelog (https://docs.kalshi.com/changelog) and may change. Kalshi is a trademark of its owner. Corrections: win@terminalup.com.
 
 More on the Trading API: https://terminalup.com/trading-api

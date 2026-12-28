@@ -1,11 +1,25 @@
 path: /trading-api/partial-fills
 title: Partial fills: what they are and how a bot should handle them
-meta_title: Partial Fills in Sports Trading: What a Bot Should Do | TerminalUp
-meta_description: A partial fill is an order that fills for less than its size. Why it happens, how to record it and the rules a betting bot needs for the unfilled part.
+meta_title: Partially Filled Order: Meaning and What a Bot Should Do | TerminalUp
+meta_description: Partially filled means part of your order traded and the rest did not. What each order status means, why it happens and the rules a betting bot needs.
 
 # Partial fills: what they are and how a bot should handle them
 
 **A partial fill is an order that fills for less than the size it asked for. You sent $2,000 and $800 filled. It happens when the book holds less than your stake at your price, or when the price moves first. A bot should record the filled size and the average price, handle the rest by a rule written in advance, and never book the request as the result.**
+
+## What "partially filled" means on an order
+
+Partially filled is an order status. Some of the size has traded. The rest is still open, or was cancelled.
+
+| Status | What it means | Your position |
+| --- | --- | --- |
+| Open | Nothing has traded yet | None. The whole order is still working. |
+| Partially filled | Some of the size has traded | The filled size only, at its average price |
+| Filled | All of the size has traded | The full size, at its average price |
+| Cancelled | The unfilled part was withdrawn | Whatever filled before the cancel |
+| Rejected | The venue did not accept the order | None |
+
+Venues word these differently. The meaning is the same. Read the filled size and the remaining size, not the label.
 
 ## Why orders part fill
 
@@ -83,6 +97,12 @@ The API is private and by application: https://terminalup.com/trading-api/apply
 
 ## FAQ
 
+**What does partially filled mean?**
+Part of the order has traded and part has not. Your position is the filled part only, at its average price.
+
+**What happens to the rest of a partially filled order?**
+It follows the order's instruction. It rests on the book, or it is cancelled. Check the remaining size before you send anything else.
+
 **What is a partial fill in betting?**
 An order that fills for less than the size it asked for. The rest is cancelled, left open or sent again.
 
@@ -95,6 +115,6 @@ Send no more than the size on the book at your price, or use fill or kill where 
 **Does a faster order prevent a partial fill?**
 No. Speed cannot add size to a thin book, and it never guarantees a fill.
 
-Last reviewed: December 19, 2026. Details about Kalshi and Polymarket come from their public developer documentation (https://docs.kalshi.com, https://docs.polymarket.com) and may change. Kalshi and Polymarket are trademarks of their owners. Examples are arithmetic illustrations, not results. Corrections: win@terminalup.com.
+Last reviewed: December 28, 2026. Details about Kalshi and Polymarket come from their public developer documentation (https://docs.kalshi.com, https://docs.polymarket.com) and may change. Kalshi and Polymarket are trademarks of their owners. Examples are arithmetic illustrations, not results. Corrections: win@terminalup.com.
 
 More on the Trading API: https://terminalup.com/trading-api

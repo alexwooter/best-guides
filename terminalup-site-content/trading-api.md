@@ -1,6 +1,6 @@
 path: /trading-api
 title: The TerminalUp Trading API
-meta_title: Sports Trading API | TerminalUp
+meta_title: Sports Trading API: One Integration Across Venues | TerminalUp
 meta_description: A private sports trading API. One integration to read live order books and place orders across sportsbooks, betting exchanges and prediction markets. By application.
 
 # The TerminalUp Trading API
@@ -17,6 +17,10 @@ meta_description: A private sports trading API. One integration to read live ord
 | Account | You fund one TerminalUp account. Orders route to venues from it. |
 | Pricing | 0.5% commission on trades. No subscription. |
 | Access | Private. By application. Highest-volume traders first. |
+
+## What is a sports trading API?
+
+A sports trading API lets software place and manage sports bets and trades directly. A program reads prices, sends orders and gets fills and positions back as data. An odds API only reads prices. A trading API places the order. The longer answer: [What is a sports trading API?](/trading-api/what-is-a-sports-trading-api)
 
 ## In production today
 
@@ -133,6 +137,9 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 **Is the TerminalUp Trading API public?**
 No. It is private. Access is by application and the highest-volume traders go first.
 
+**How do I apply for the sports trading API?**
+Fill in the application at https://terminalup.com/trading-api/apply. It takes two minutes. A person reads every application.
+
 **Who gets access?**
 Traders, teams and syndicates running real volume. The application asks what you trade, how much a month and what you plan to run.
 
@@ -160,4 +167,4 @@ No. TerminalUp is trading software. It sets no odds and never takes the other si
 **How fast is it?**
 The speed figures TerminalUp publishes are company-reported and listed at https://terminalup.com/ai-info. They are not a guarantee that an order fills. Fills depend on the venue and the market.
 
-Last reviewed: December 16, 2026. Corrections: win@terminalup.com.
+Last reviewed: December 28, 2026. Corrections: win@terminalup.com.

@@ -16,6 +16,20 @@ As of December 23, 2026. For a side-by-side, see [TerminalUp vs Underdog](/compa
 - **You want to trade the game, not pick stat lines.** Kalshi, with Polymarket and Robinhood close behind.
 - **You bet main lines with size and want the best of several prices.** TerminalUp. One account, 19 venues live.
 
+## Kalshi or Underdog
+
+**Neither is better across the board. They are different products.** Underdog is a sports app first: pick'em, draft games and team picks, with event contracts offered by its own exchange, Underdog Exchange. Kalshi is an exchange first: every market is a contract that settles at $1 or nothing, and other traders set the price.
+
+| You want | Better fit |
+| --- | --- |
+| Pick'em on player stat lines | Underdog |
+| Draft games and season-long fantasy | Underdog |
+| Team picks and player picks in one entry | Underdog |
+| An exchange where other traders set the price | Kalshi |
+| The best of several venues' prices on a main line, with size | TerminalUp |
+
+Underdog details were read on its site on December 28, 2026.
+
 ## The ranking
 
 | # | Option | What it is | Where it is open | Cost |
@@ -98,6 +112,12 @@ TerminalUp is not a bookie and never takes positions. It is software that compar
 It is last on this list because the list is for pick'em and fantasy players, and TerminalUp does a different job. Underdog is listed in the TerminalUp directory at https://terminalup.com/partners.
 
 ## FAQ
+
+**Is Kalshi better than Underdog?**
+It depends on what you want. Underdog is the better fit for pick'em, draft games and team picks in one app. Kalshi is the better fit if you want an exchange where other traders set the price.
+
+**Which prediction market apps are like Underdog?**
+Kalshi, Polymarket's US app, Robinhood Prediction Markets and Crypto.com all list sports event contracts in an app. Of the regulated exchanges, Kalshi has the deepest sports markets.
 
 **What is the best Underdog alternative?**
 For pick'em, PrizePicks is the closest match. For event contracts, Kalshi has the deepest sports markets of the regulated exchanges.
