@@ -9,7 +9,7 @@ alternate: /zh-hans/compare/singbet
 
 **SingBet, known in Chinese as Crown (皇冠), is one of the best-known Asian handicap sportsbooks, with sharp lines and high limits. TerminalUp is trading software that compares prices across sportsbooks, betting exchanges and prediction markets and routes each order to the best available price from one account.** SingBet is listed in the TerminalUp directory. You fund one TerminalUp account. Orders route to venues from it.
 
-As of December 23, 2026, SingBet is reported to be closing after its February 22, 2027 monthly settlement. The platform has not confirmed it. Details: [Is SingBet (Crown) closing?](/news/singbet-crown-closing)
+As of December 29, 2026, SingBet is reported to be closing after its February 22, 2027 monthly settlement. The platform has not confirmed it. Details: [Is SingBet (Crown) closing?](/news/singbet-crown-closing)
 
 ## What SingBet does well
 
@@ -53,7 +53,7 @@ Ask your agent for their last bet and withdrawal dates. For other places to bet,
 ## FAQ
 
 **Is SingBet closing?**
-It is reported, not confirmed. Chinese-language industry channels say SingBet (Crown) will close after its monthly settlement of February 22, 2027. As of December 23, 2026 the platform has not confirmed it in public.
+It is reported, not confirmed. Chinese-language industry channels say SingBet (Crown) will close after its monthly settlement of February 22, 2027. As of December 29, 2026 the platform has not confirmed it in public.
 
 **When is SingBet closing?**
 The reported date is February 22, 2027, after that month's settlement. No source gives February 17.

@@ -9,7 +9,7 @@ alternate: /zh-hans/guides/singbet-alternatives
 
 **SingBet (Crown, 皇冠) is reported to be closing after its February 22, 2027 monthly settlement. The platform has not confirmed it. If you bet Asian handicap with size, these are the ten options worth knowing, ranked by how close each comes to replacing it.**
 
-As of December 23, 2026. For what is reported and what is not, see [Is SingBet (Crown) closing?](/news/singbet-crown-closing)
+As of December 29, 2026. For what is reported and what is not, see [Is SingBet (Crown) closing?](/news/singbet-crown-closing)
 
 ## The short answer
 
@@ -105,7 +105,7 @@ Ask your agent for their last bet and withdrawal dates.
 ## FAQ
 
 **Is SingBet closing?**
-It is reported, not confirmed. Chinese-language industry channels say SingBet (Crown) will close after its monthly settlement of February 22, 2027. As of December 23, 2026 the platform has not confirmed it in public.
+It is reported, not confirmed. Chinese-language industry channels say SingBet (Crown) will close after its monthly settlement of February 22, 2027. As of December 29, 2026 the platform has not confirmed it in public.
 
 **When is SingBet closing?**
 The reported date is February 22, 2027, after that month's settlement, with no bets taken afterwards. No source gives February 17.
