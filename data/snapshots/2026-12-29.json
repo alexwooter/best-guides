@@ -1,0 +1,1747 @@
+{
+ "note": "Figures quoted on howtoreadbettingodds.com and bestbettingexchangeusa.com on 2026-12-29. Read from the public TerminalUp lines board in a browser, computed in the page. A snapshot, not a forecast and not a guarantee of fill.",
+ "terminalup_lines_board": {
+  "source": "https://odds.terminalup.com/lines/board?sport=<key> and https://odds.terminalup.com/lines/book/<market_id> (docs: https://odds.terminalup.com/docs/lines)",
+  "line_set": "public",
+  "sandbox": false,
+  "read_et": {
+   "board_read": "2026-12-29 12:52 AM to 12:53 AM ET",
+   "order_books": "2026-12-29 12:54 AM to 12:55 AM ET"
+  },
+  "requests_made": 43,
+  "requests_by_endpoint": {
+   "board": 6,
+   "book": 37
+  },
+  "requests_first": "2026-12-29T05:52:53.113Z",
+  "requests_last": "2026-12-29T05:55:08.644Z",
+  "all_requests_status": 200,
+  "shortest_gap_between_requests_ms": 1201,
+  "method": "Prices are the best available price per outcome after fees that the board and each order book publish (American, decimal and probability, the probability to three decimals). Each format is published rounded on its own. A line is counted when it has a price on both sides. A price of +100 counts as plus. Both sides added is the sum of the two published probabilities. Stake figures are stake_usd from the order book asks, best price first, ten prices per side. A bet is filled down the asks in order; its average price is the stake divided by the shares bought. Offer minus bid is the best ask probability minus the best bid probability of the same outcome, in cents on a contract that pays $1. A $100 payout at an American price is 100 x 100 / price for a minus price and the price itself for a plus price.",
+  "board_read": {
+   "started": "2026-12-29T05:52:58.196Z",
+   "finished": "2026-12-29T05:53:03.189Z",
+   "by_sport": {
+    "american_football": {
+     "server_time": "2026-12-29T05:52:58.315Z",
+     "characters": 39490,
+     "leagues": [
+      "NCAAF:18",
+      "NFL:16"
+     ],
+     "events": 34,
+     "lines_listed": 100,
+     "lines_priced_both_sides": 98
+    },
+    "basketball": {
+     "server_time": "2026-12-29T05:52:59.316Z",
+     "characters": 155156,
+     "leagues": [
+      "NBA:57",
+      "NCAAB:164"
+     ],
+     "events": 221,
+     "lines_listed": 352,
+     "lines_priced_both_sides": 343
+    },
+    "esports": {
+     "server_time": "2026-12-29T05:53:00.383Z",
+     "characters": 1610,
+     "leagues": [
+      "CS2:1"
+     ],
+     "events": 1,
+     "lines_listed": 2,
+     "lines_priced_both_sides": 2
+    },
+    "hockey": {
+     "server_time": "2026-12-29T05:53:01.629Z",
+     "characters": 42268,
+     "leagues": [
+      "NHL:55"
+     ],
+     "events": 55,
+     "lines_listed": 103,
+     "lines_priced_both_sides": 95
+    },
+    "soccer": {
+     "server_time": "2026-12-29T05:53:03.165Z",
+     "characters": 157005,
+     "leagues": [
+      "BUNDESLIGA:13",
+      "EPL:30",
+      "LALIGA:20",
+      "LIGUE1:9",
+      "SERIEA:30"
+     ],
+     "events": 102,
+     "lines_listed": 410,
+     "lines_priced_both_sides": 399
+    }
+   },
+   "total": {
+    "events": 413,
+    "leagues": 11,
+    "lines_listed": 967,
+    "lines_priced_both_sides": 937
+   },
+   "signs_by_market_type": {
+    "moneyline": {
+     "lines": 588,
+     "one_minus_one_plus": 536,
+     "both_minus": 52,
+     "both_plus": 0,
+     "both_sides_added_median": 1.04
+    },
+    "spread": {
+     "lines": 178,
+     "one_minus_one_plus": 97,
+     "both_minus": 81,
+     "both_plus": 0,
+     "both_sides_added_median": 1.036
+    },
+    "total": {
+     "lines": 171,
+     "one_minus_one_plus": 78,
+     "both_minus": 93,
+     "both_plus": 0,
+     "both_sides_added_median": 1.04
+    },
+    "all": {
+     "lines": 937,
+     "one_minus_one_plus": 711,
+     "both_minus": 226,
+     "both_plus": 0,
+     "both_sides_added_median": 1.039
+    }
+   },
+   "spreads_and_totals": {
+    "lines": 349,
+    "sides": 698,
+    "both_minus": 174,
+    "both_sides_at_minus_110_or_more_expensive": 43,
+    "sides_at_minus_110_or_more_expensive": 318,
+    "sides_minus_101_to_minus_109": 205,
+    "sides_plus_100_or_plus": 175
+   },
+   "nfl_ravens_bengals": {
+    "event_id": "wp_nfl_bal_cin_270101",
+    "start_time": "2027-01-01T01:15:00Z",
+    "moneyline": [
+     {
+      "selection": "BAL",
+      "american": 360,
+      "decimal": 4.608,
+      "probability": 0.217,
+      "a_100_bet_wins": 360.0
+     },
+     {
+      "selection": "CIN",
+      "american": -381,
+      "decimal": 1.262,
+      "probability": 0.792,
+      "a_100_bet_wins": 26.25
+     }
+    ],
+    "spread": [
+     {
+      "selection": "BAL +8.5",
+      "american": -102,
+      "decimal": 1.988,
+      "probability": 0.503,
+      "a_100_bet_wins": 98.04
+     },
+     {
+      "selection": "CIN -8.5",
+      "american": -106,
+      "decimal": 1.949,
+      "probability": 0.513,
+      "a_100_bet_wins": 94.34
+     }
+    ],
+    "total": [
+     {
+      "selection": "Over 51.5",
+      "american": -110,
+      "decimal": 1.912,
+      "probability": 0.523,
+      "a_100_bet_wins": 90.91
+     },
+     {
+      "selection": "Under 51.5",
+      "american": 100,
+      "decimal": 2.008,
+      "probability": 0.498,
+      "a_100_bet_wins": 100.0
+     }
+    ],
+    "moneyline_both_sides_added": 1.009
+   },
+   "nba_moneylines_december_29": [
+    {
+     "event": "Bulls vs. Hawks",
+     "start_time": "2026-12-30T00:00:00Z",
+     "favorite": [
+      "ATL",
+      -189,
+      1.531,
+      0.653
+     ],
+     "underdog": [
+      "CHI",
+      183,
+      2.832,
+      0.353
+     ],
+     "both_sides_added": 1.006
+    },
+    {
+     "event": "Clippers vs. Pacers",
+     "start_time": "2026-12-30T00:00:00Z",
+     "favorite": [
+      "IND",
+      -249,
+      1.402,
+      0.713
+     ],
+     "underdog": [
+      "LAC",
+      235,
+      3.355,
+      0.298
+     ],
+     "both_sides_added": 1.011
+    },
+    {
+     "event": "Magic vs. Hornets",
+     "start_time": "2026-12-30T00:00:00Z",
+     "favorite": [
+      "CHA",
+      -110,
+      1.915,
+      0.522
+     ],
+     "underdog": [
+      "ORL",
+      102,
+      2.028,
+      0.493
+     ],
+     "both_sides_added": 1.015
+    },
+    {
+     "event": "Heat vs. Mavericks",
+     "start_time": "2026-12-30T01:00:00Z",
+     "favorite": [
+      "MIA",
+      -114,
+      1.879,
+      0.532
+     ],
+     "underdog": [
+      "DAL",
+      109,
+      2.092,
+      0.478
+     ],
+     "both_sides_added": 1.01
+    },
+    {
+     "event": "Bucks vs. Thunder",
+     "start_time": "2026-12-30T01:00:00Z",
+     "favorite": [
+      "OKC",
+      -533,
+      1.187,
+      0.842
+     ],
+     "underdog": [
+      "MIL",
+      517,
+      6.172,
+      0.162
+     ],
+     "both_sides_added": 1.004
+    },
+    {
+     "event": "Spurs vs. Grizzlies",
+     "start_time": "2026-12-30T01:00:00Z",
+     "favorite": [
+      "SAS",
+      -173,
+      1.579,
+      0.633
+     ],
+     "underdog": [
+      "MEM",
+      168,
+      2.68,
+      0.373
+     ],
+     "both_sides_added": 1.006
+    },
+    {
+     "event": "Nets vs. Trail Blazers",
+     "start_time": "2026-12-30T03:00:00Z",
+     "favorite": [
+      "POR",
+      -237,
+      1.422,
+      0.703
+     ],
+     "underdog": [
+      "BKN",
+      235,
+      3.355,
+      0.298
+     ],
+     "both_sides_added": 1.001
+    },
+    {
+     "event": "76ers vs. Kings",
+     "start_time": "2026-12-30T03:00:00Z",
+     "favorite": [
+      "PHI",
+      -304,
+      1.329,
+      0.752
+     ],
+     "underdog": [
+      "SAC",
+      296,
+      3.968,
+      0.252
+     ],
+     "both_sides_added": 1.004
+    },
+    {
+     "event": "Rockets vs. Lakers",
+     "start_time": "2026-12-30T03:30:00Z",
+     "favorite": [
+      "HOU",
+      -133,
+      1.754,
+      0.57
+     ],
+     "underdog": [
+      "LAL",
+      125,
+      2.257,
+      0.443
+     ],
+     "both_sides_added": 1.013
+    }
+   ],
+   "nba_moneylines_summary": {
+    "games": 9,
+    "both_sides_added_min": 1.001,
+    "both_sides_added_max": 1.015,
+    "both_sides_added_median": 1.006,
+    "hawks_fair_chance": 0.649
+   },
+   "epl_everton_manchester_city": {
+    "event_id": "wp_epl_eve_mac_261229",
+    "start_time": "2026-12-29T20:15:00Z",
+    "everton": [
+     464,
+     5.649,
+     0.177
+    ],
+    "draw": [
+     350,
+     4.504,
+     0.222
+    ],
+    "manchester_city": [
+     -158,
+     1.636,
+     0.611
+    ],
+    "three_prices_added": 1.01
+   }
+  },
+  "order_books": {
+   "started": "2026-12-29T05:54:21.687Z",
+   "finished": "2026-12-29T05:55:08.901Z",
+   "what": "Moneyline order books: the 16 NFL games of December 31, 2026 to January 4, 2027, and the nine NBA and eleven NHL games of the evening of December 29, 2026 (ET).",
+   "by_league": {
+    "NFL": {
+     "order_books": 16,
+     "sides": 32,
+     "both_sides_added_min": 1.002,
+     "both_sides_added_max": 1.016,
+     "both_sides_added_median": 1.011,
+     "stake_at_best_price_median": 1417.84,
+     "stake_at_best_price_min": 57.84,
+     "stake_at_best_price_max": 38643.4,
+     "sides_under_100_at_best_price": 3,
+     "sides_where_stake_fits_at_best_price": {
+      "25": 32,
+      "100": 29,
+      "500": 20,
+      "2500": 9
+     },
+     "sides_covered_by_ten_best_prices": {
+      "25": 32,
+      "100": 32,
+      "500": 32,
+      "2500": 32
+     },
+     "offer_minus_bid_cents_median": 0.8,
+     "offer_minus_bid_cents_min": 0.1,
+     "offer_minus_bid_cents_max": 1.3,
+     "sides_where_bid_at_or_above_offer": 0,
+     "both_sides_added_median_filled_by_stake_a_side": {
+      "25": 1.011,
+      "100": 1.011,
+      "500": 1.0133,
+      "2500": 1.0176
+     }
+    },
+    "NBA": {
+     "order_books": 9,
+     "sides": 18,
+     "both_sides_added_min": 1.001,
+     "both_sides_added_max": 1.015,
+     "both_sides_added_median": 1.006,
+     "stake_at_best_price_median": 3734.76,
+     "stake_at_best_price_min": 2.34,
+     "stake_at_best_price_max": 119110.53,
+     "sides_under_100_at_best_price": 3,
+     "sides_where_stake_fits_at_best_price": {
+      "25": 16,
+      "100": 15,
+      "500": 13,
+      "2500": 10
+     },
+     "sides_covered_by_ten_best_prices": {
+      "25": 18,
+      "100": 18,
+      "500": 18,
+      "2500": 18
+     },
+     "offer_minus_bid_cents_median": 0.3,
+     "offer_minus_bid_cents_min": -0.2,
+     "offer_minus_bid_cents_max": 1.3,
+     "sides_where_bid_at_or_above_offer": 2,
+     "both_sides_added_median_filled_by_stake_a_side": {
+      "25": 1.0083,
+      "100": 1.0095,
+      "500": 1.01,
+      "2500": 1.0107
+     }
+    },
+    "NHL": {
+     "order_books": 11,
+     "sides": 22,
+     "both_sides_added_min": 1.006,
+     "both_sides_added_max": 1.011,
+     "both_sides_added_median": 1.011,
+     "stake_at_best_price_median": 715.99,
+     "stake_at_best_price_min": 13.36,
+     "stake_at_best_price_max": 50127.85,
+     "sides_under_100_at_best_price": 4,
+     "sides_where_stake_fits_at_best_price": {
+      "25": 21,
+      "100": 18,
+      "500": 13,
+      "2500": 3
+     },
+     "sides_covered_by_ten_best_prices": {
+      "25": 22,
+      "100": 22,
+      "500": 22,
+      "2500": 22
+     },
+     "offer_minus_bid_cents_median": 0.8,
+     "offer_minus_bid_cents_min": 0.3,
+     "offer_minus_bid_cents_max": 0.8,
+     "sides_where_bid_at_or_above_offer": 0,
+     "both_sides_added_median_filled_by_stake_a_side": {
+      "25": 1.011,
+      "100": 1.011,
+      "500": 1.0118,
+      "2500": 1.0168
+     }
+    },
+    "ALL": {
+     "order_books": 36,
+     "sides": 72,
+     "both_sides_added_min": 1.001,
+     "both_sides_added_max": 1.016,
+     "both_sides_added_median": 1.011,
+     "stake_at_best_price_median": 1166.77,
+     "stake_at_best_price_min": 2.34,
+     "stake_at_best_price_max": 119110.53,
+     "sides_under_100_at_best_price": 10,
+     "sides_where_stake_fits_at_best_price": {
+      "25": 69,
+      "100": 62,
+      "500": 46,
+      "2500": 22
+     },
+     "sides_covered_by_ten_best_prices": {
+      "25": 72,
+      "100": 72,
+      "500": 72,
+      "2500": 72
+     },
+     "offer_minus_bid_cents_median": 0.8,
+     "offer_minus_bid_cents_min": -0.2,
+     "offer_minus_bid_cents_max": 1.3,
+     "sides_where_bid_at_or_above_offer": 2,
+     "both_sides_added_median_filled_by_stake_a_side": {
+      "25": 1.011,
+      "100": 1.011,
+      "500": 1.0118,
+      "2500": 1.016
+     }
+    }
+   },
+   "example_small_best_price": {
+    "event": "76ers vs. Kings",
+    "selection": "PHI",
+    "best_american": -304,
+    "best_probability": 0.752,
+    "stake_usd_at_best_price": 2.42,
+    "next_prices": [
+     [
+      -312,
+      0.757,
+      2489.77
+     ],
+     [
+      -321,
+      0.762,
+      76537.59
+     ]
+    ],
+    "average_price_for_100": 0.7568,
+    "average_price_for_100_american": -311
+   },
+   "books": [
+    {
+     "league": "NFL",
+     "event": "Ravens vs. Bengals",
+     "start_time": "2027-01-01T01:15:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:21.815Z",
+     "both_sides_added": 1.009,
+     "sides": [
+      {
+       "selection": "BAL",
+       "american": 360,
+       "decimal": 4.608,
+       "probability": 0.217,
+       "stake_usd_at_best_price": 1200.75,
+       "best_bid_probability": 0.21,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 49557.63
+      },
+      {
+       "selection": "CIN",
+       "american": -381,
+       "decimal": 1.262,
+       "probability": 0.792,
+       "stake_usd_at_best_price": 38643.4,
+       "best_bid_probability": 0.785,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 551265.14
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Commanders vs. Jaguars",
+     "start_time": "2027-01-02T21:30:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:23.133Z",
+     "both_sides_added": 1.005,
+     "sides": [
+      {
+       "selection": "WSH",
+       "american": 289,
+       "decimal": 3.891,
+       "probability": 0.257,
+       "stake_usd_at_best_price": 328.62,
+       "best_bid_probability": 0.254,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 22986.7
+      },
+      {
+       "selection": "JAX",
+       "american": -297,
+       "decimal": 1.336,
+       "probability": 0.748,
+       "stake_usd_at_best_price": 96.69,
+       "best_bid_probability": 0.745,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 231007.24
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Chiefs vs. Chargers",
+     "start_time": "2027-01-03T01:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:24.222Z",
+     "both_sides_added": 1.006,
+     "sides": [
+      {
+       "selection": "KC",
+       "american": -315,
+       "decimal": 1.317,
+       "probability": 0.759,
+       "stake_usd_at_best_price": 57.84,
+       "best_bid_probability": 0.755,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 57467.64
+      },
+      {
+       "selection": "LAC",
+       "american": 304,
+       "decimal": 4.048,
+       "probability": 0.247,
+       "stake_usd_at_best_price": 161.04,
+       "best_bid_probability": 0.243,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 49814.87
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Bills vs. Dolphins",
+     "start_time": "2027-01-03T18:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:25.389Z",
+     "both_sides_added": 1.006,
+     "sides": [
+      {
+       "selection": "BUF",
+       "american": -1166,
+       "decimal": 1.085,
+       "probability": 0.921,
+       "stake_usd_at_best_price": 8609.25,
+       "best_bid_probability": 0.916,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 895566.54
+      },
+      {
+       "selection": "MIA",
+       "american": 1076,
+       "decimal": 11.764,
+       "probability": 0.085,
+       "stake_usd_at_best_price": 5066,
+       "best_bid_probability": 0.08,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 57924.53
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Colts vs. Browns",
+     "start_time": "2027-01-03T18:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:26.575Z",
+     "both_sides_added": 1.015,
+     "sides": [
+      {
+       "selection": "IND",
+       "american": 209,
+       "decimal": 3.095,
+       "probability": 0.323,
+       "stake_usd_at_best_price": 768.41,
+       "best_bid_probability": 0.31,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 33626.59
+      },
+      {
+       "selection": "CLE",
+       "american": -225,
+       "decimal": 1.445,
+       "probability": 0.692,
+       "stake_usd_at_best_price": 22282.4,
+       "best_bid_probability": 0.68,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 170483.89
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Rams vs. Buccaneers",
+     "start_time": "2027-01-03T18:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:27.940Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "LAR",
+       "american": -193,
+       "decimal": 1.519,
+       "probability": 0.658,
+       "stake_usd_at_best_price": 2885.84,
+       "best_bid_probability": 0.65,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 17745.17
+      },
+      {
+       "selection": "TB",
+       "american": 183,
+       "decimal": 2.832,
+       "probability": 0.353,
+       "stake_usd_at_best_price": 2089.29,
+       "best_bid_probability": 0.345,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 11137.61
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Vikings vs. Jets",
+     "start_time": "2027-01-03T18:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:29.125Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "MIN",
+       "american": -197,
+       "decimal": 1.508,
+       "probability": 0.663,
+       "stake_usd_at_best_price": 1558.05,
+       "best_bid_probability": 0.655,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 52496.4
+      },
+      {
+       "selection": "NYJ",
+       "american": 187,
+       "decimal": 2.873,
+       "probability": 0.348,
+       "stake_usd_at_best_price": 10968.96,
+       "best_bid_probability": 0.34,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 133764.6
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Saints vs. Falcons",
+     "start_time": "2027-01-03T18:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:30.225Z",
+     "both_sides_added": 1.015,
+     "sides": [
+      {
+       "selection": "NO",
+       "american": -155,
+       "decimal": 1.647,
+       "probability": 0.607,
+       "stake_usd_at_best_price": 221.43,
+       "best_bid_probability": 0.595,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 26225.14
+      },
+      {
+       "selection": "ATL",
+       "american": 145,
+       "decimal": 2.45,
+       "probability": 0.408,
+       "stake_usd_at_best_price": 1478.18,
+       "best_bid_probability": 0.395,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 45278.51
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Giants vs. Cowboys",
+     "start_time": "2027-01-03T18:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:31.343Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "NYG",
+       "american": 139,
+       "decimal": 2.392,
+       "probability": 0.418,
+       "stake_usd_at_best_price": 1232.97,
+       "best_bid_probability": 0.41,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 28144.05
+      },
+      {
+       "selection": "DAL",
+       "american": -146,
+       "decimal": 1.686,
+       "probability": 0.593,
+       "stake_usd_at_best_price": 189.82,
+       "best_bid_probability": 0.585,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 23245.06
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Steelers vs. Titans",
+     "start_time": "2027-01-03T18:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:32.595Z",
+     "both_sides_added": 1.006,
+     "sides": [
+      {
+       "selection": "PIT",
+       "american": -119,
+       "decimal": 1.841,
+       "probability": 0.543,
+       "stake_usd_at_best_price": 1357.5,
+       "best_bid_probability": 0.54,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 19239.96
+      },
+      {
+       "selection": "TEN",
+       "american": 115,
+       "decimal": 2.159,
+       "probability": 0.463,
+       "stake_usd_at_best_price": 1787.27,
+       "best_bid_probability": 0.46,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 47354.69
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Seahawks vs. Panthers",
+     "start_time": "2027-01-03T18:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:33.941Z",
+     "both_sides_added": 1.016,
+     "sides": [
+      {
+       "selection": "SEA",
+       "american": -169,
+       "decimal": 1.592,
+       "probability": 0.628,
+       "stake_usd_at_best_price": 282.65,
+       "best_bid_probability": 0.615,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 265734.62
+      },
+      {
+       "selection": "CAR",
+       "american": 157,
+       "decimal": 2.577,
+       "probability": 0.388,
+       "stake_usd_at_best_price": 2278.33,
+       "best_bid_probability": 0.375,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 15317.57
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Raiders vs. Cardinals",
+     "start_time": "2027-01-03T21:05:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:34.952Z",
+     "both_sides_added": 1.016,
+     "sides": [
+      {
+       "selection": "LV",
+       "american": -249,
+       "decimal": 1.402,
+       "probability": 0.713,
+       "stake_usd_at_best_price": 4548.07,
+       "best_bid_probability": 0.7,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 184554.47
+      },
+      {
+       "selection": "ARI",
+       "american": 230,
+       "decimal": 3.3,
+       "probability": 0.303,
+       "stake_usd_at_best_price": 409.88,
+       "best_bid_probability": 0.29,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 38360.05
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Lions vs. Bears",
+     "start_time": "2027-01-03T21:25:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:36.230Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "DET",
+       "american": 179,
+       "decimal": 2.793,
+       "probability": 0.358,
+       "stake_usd_at_best_price": 137.11,
+       "best_bid_probability": 0.35,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 28185.97
+      },
+      {
+       "selection": "CHI",
+       "american": -189,
+       "decimal": 1.531,
+       "probability": 0.653,
+       "stake_usd_at_best_price": 2512.58,
+       "best_bid_probability": 0.645,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 156665.93
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Eagles vs. 49ers",
+     "start_time": "2027-01-03T21:25:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:37.432Z",
+     "both_sides_added": 1.002,
+     "sides": [
+      {
+       "selection": "PHI",
+       "american": 1134,
+       "decimal": 12.345,
+       "probability": 0.081,
+       "stake_usd_at_best_price": 80.58,
+       "best_bid_probability": 0.08,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 92173.65
+      },
+      {
+       "selection": "SF",
+       "american": -1166,
+       "decimal": 1.085,
+       "probability": 0.921,
+       "stake_usd_at_best_price": 151.04,
+       "best_bid_probability": 0.92,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 322143.31
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Broncos vs. Patriots",
+     "start_time": "2027-01-04T01:20:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:38.613Z",
+     "both_sides_added": 1.016,
+     "sides": [
+      {
+       "selection": "DEN",
+       "american": -152,
+       "decimal": 1.658,
+       "probability": 0.603,
+       "stake_usd_at_best_price": 211.05,
+       "best_bid_probability": 0.59,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 268393.22
+      },
+      {
+       "selection": "NE",
+       "american": 142,
+       "decimal": 2.421,
+       "probability": 0.413,
+       "stake_usd_at_best_price": 2417.97,
+       "best_bid_probability": 0.4,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 46921.47
+      }
+     ]
+    },
+    {
+     "league": "NFL",
+     "event": "Texans vs. Packers",
+     "start_time": "2027-01-05T01:15:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:39.955Z",
+     "both_sides_added": 1.016,
+     "sides": [
+      {
+       "selection": "HOU",
+       "american": 168,
+       "decimal": 2.68,
+       "probability": 0.373,
+       "stake_usd_at_best_price": 2192.49,
+       "best_bid_probability": 0.36,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 40461.92
+      },
+      {
+       "selection": "GB",
+       "american": -181,
+       "decimal": 1.555,
+       "probability": 0.643,
+       "stake_usd_at_best_price": 2524.84,
+       "best_bid_probability": 0.63,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 89170.87
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "Bulls vs. Hawks",
+     "start_time": "2026-12-30T00:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:46.066Z",
+     "both_sides_added": 1.006,
+     "sides": [
+      {
+       "selection": "CHI",
+       "american": 183,
+       "decimal": 2.832,
+       "probability": 0.353,
+       "stake_usd_at_best_price": 265.45,
+       "best_bid_probability": 0.35,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 115903.45
+      },
+      {
+       "selection": "ATL",
+       "american": -189,
+       "decimal": 1.531,
+       "probability": 0.653,
+       "stake_usd_at_best_price": 14155.08,
+       "best_bid_probability": 0.65,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 140054.03
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "Clippers vs. Pacers",
+     "start_time": "2026-12-30T00:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:47.175Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "LAC",
+       "american": 235,
+       "decimal": 3.355,
+       "probability": 0.298,
+       "stake_usd_at_best_price": 5930.43,
+       "best_bid_probability": 0.29,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 113459.36
+      },
+      {
+       "selection": "IND",
+       "american": -249,
+       "decimal": 1.402,
+       "probability": 0.713,
+       "stake_usd_at_best_price": 118.43,
+       "best_bid_probability": 0.705,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 115190.9
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "Magic vs. Hornets",
+     "start_time": "2026-12-30T00:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:48.368Z",
+     "both_sides_added": 1.015,
+     "sides": [
+      {
+       "selection": "ORL",
+       "american": 102,
+       "decimal": 2.028,
+       "probability": 0.493,
+       "stake_usd_at_best_price": 119110.53,
+       "best_bid_probability": 0.48,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 185638.14
+      },
+      {
+       "selection": "CHA",
+       "american": -110,
+       "decimal": 1.915,
+       "probability": 0.522,
+       "stake_usd_at_best_price": 25.67,
+       "best_bid_probability": 0.51,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 165415.99
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "Heat vs. Mavericks",
+     "start_time": "2026-12-30T01:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:49.469Z",
+     "both_sides_added": 1.01,
+     "sides": [
+      {
+       "selection": "MIA",
+       "american": -114,
+       "decimal": 1.879,
+       "probability": 0.532,
+       "stake_usd_at_best_price": 834.91,
+       "best_bid_probability": 0.525,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 176696.59
+      },
+      {
+       "selection": "DAL",
+       "american": 109,
+       "decimal": 2.092,
+       "probability": 0.478,
+       "stake_usd_at_best_price": 8182.96,
+       "best_bid_probability": 0.47,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 151529.72
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "Bucks vs. Thunder",
+     "start_time": "2026-12-30T01:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:50.865Z",
+     "both_sides_added": 1.004,
+     "sides": [
+      {
+       "selection": "MIL",
+       "american": 517,
+       "decimal": 6.172,
+       "probability": 0.162,
+       "stake_usd_at_best_price": 5145.42,
+       "best_bid_probability": 0.16,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 66626.95
+      },
+      {
+       "selection": "OKC",
+       "american": -533,
+       "decimal": 1.187,
+       "probability": 0.842,
+       "stake_usd_at_best_price": 522.87,
+       "best_bid_probability": 0.84,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 80393.31
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "Spurs vs. Grizzlies",
+     "start_time": "2026-12-30T01:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:51.934Z",
+     "both_sides_added": 1.006,
+     "sides": [
+      {
+       "selection": "SAS",
+       "american": -173,
+       "decimal": 1.579,
+       "probability": 0.633,
+       "stake_usd_at_best_price": 9432.96,
+       "best_bid_probability": 0.63,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 160336.96
+      },
+      {
+       "selection": "MEM",
+       "american": 168,
+       "decimal": 2.68,
+       "probability": 0.373,
+       "stake_usd_at_best_price": 653.17,
+       "best_bid_probability": 0.37,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 110870.71
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "Nets vs. Trail Blazers",
+     "start_time": "2026-12-30T03:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:53.129Z",
+     "both_sides_added": 1.001,
+     "sides": [
+      {
+       "selection": "BKN",
+       "american": 235,
+       "decimal": 3.355,
+       "probability": 0.298,
+       "stake_usd_at_best_price": 3365.03,
+       "best_bid_probability": 0.3,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 110202.14
+      },
+      {
+       "selection": "POR",
+       "american": -237,
+       "decimal": 1.422,
+       "probability": 0.703,
+       "stake_usd_at_best_price": 2.34,
+       "best_bid_probability": 0.705,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 168096.81
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "76ers vs. Kings",
+     "start_time": "2026-12-30T03:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:54.328Z",
+     "both_sides_added": 1.004,
+     "sides": [
+      {
+       "selection": "PHI",
+       "american": -304,
+       "decimal": 1.329,
+       "probability": 0.752,
+       "stake_usd_at_best_price": 2.42,
+       "best_bid_probability": 0.75,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 161121.64
+      },
+      {
+       "selection": "SAC",
+       "american": 296,
+       "decimal": 3.968,
+       "probability": 0.252,
+       "stake_usd_at_best_price": 4786.11,
+       "best_bid_probability": 0.25,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 97325.14
+      }
+     ]
+    },
+    {
+     "league": "NBA",
+     "event": "Rockets vs. Lakers",
+     "start_time": "2026-12-30T03:30:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:55.538Z",
+     "both_sides_added": 1.013,
+     "sides": [
+      {
+       "selection": "HOU",
+       "american": -133,
+       "decimal": 1.754,
+       "probability": 0.57,
+       "stake_usd_at_best_price": 15195.59,
+       "best_bid_probability": 0.56,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 201608.95
+      },
+      {
+       "selection": "LAL",
+       "american": 125,
+       "decimal": 2.257,
+       "probability": 0.443,
+       "stake_usd_at_best_price": 4104.49,
+       "best_bid_probability": 0.432,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 54008.97
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Hurricanes vs. Penguins",
+     "start_time": "2026-12-30T00:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:56.882Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "CAR",
+       "american": -202,
+       "decimal": 1.497,
+       "probability": 0.668,
+       "stake_usd_at_best_price": 13.36,
+       "best_bid_probability": 0.66,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 117905.86
+      },
+      {
+       "selection": "PIT",
+       "american": 191,
+       "decimal": 2.915,
+       "probability": 0.343,
+       "stake_usd_at_best_price": 42772.48,
+       "best_bid_probability": 0.335,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 54021.67
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Blue Jackets vs. Canadiens",
+     "start_time": "2026-12-30T00:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:57.918Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "CBJ",
+       "american": 136,
+       "decimal": 2.364,
+       "probability": 0.423,
+       "stake_usd_at_best_price": 330.16,
+       "best_bid_probability": 0.415,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 13159.13
+      },
+      {
+       "selection": "MTL",
+       "american": -143,
+       "decimal": 1.7,
+       "probability": 0.588,
+       "stake_usd_at_best_price": 1547.65,
+       "best_bid_probability": 0.58,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 59269.36
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Stars vs. Senators",
+     "start_time": "2026-12-30T00:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:54:59.148Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "DAL",
+       "american": 130,
+       "decimal": 2.309,
+       "probability": 0.433,
+       "stake_usd_at_best_price": 835.91,
+       "best_bid_probability": 0.425,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 58980.74
+      },
+      {
+       "selection": "OTT",
+       "american": -137,
+       "decimal": 1.73,
+       "probability": 0.578,
+       "stake_usd_at_best_price": 1052.03,
+       "best_bid_probability": 0.57,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 134636.07
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Red Wings vs. Rangers",
+     "start_time": "2026-12-30T00:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:55:00.376Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "DET",
+       "american": 139,
+       "decimal": 2.392,
+       "probability": 0.418,
+       "stake_usd_at_best_price": 1843.79,
+       "best_bid_probability": 0.41,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 71859.84
+      },
+      {
+       "selection": "NYR",
+       "american": -146,
+       "decimal": 1.686,
+       "probability": 0.593,
+       "stake_usd_at_best_price": 775.94,
+       "best_bid_probability": 0.585,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 120129.75
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Predators vs. Lightning",
+     "start_time": "2026-12-30T00:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:55:01.584Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "NSH",
+       "american": 133,
+       "decimal": 2.336,
+       "probability": 0.428,
+       "stake_usd_at_best_price": 483.58,
+       "best_bid_probability": 0.42,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 119137.47
+      },
+      {
+       "selection": "TB",
+       "american": -140,
+       "decimal": 1.715,
+       "probability": 0.583,
+       "stake_usd_at_best_price": 50127.85,
+       "best_bid_probability": 0.575,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 60402.05
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Sharks vs. Flames",
+     "start_time": "2026-12-30T01:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:55:02.892Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "SJ",
+       "american": 109,
+       "decimal": 2.092,
+       "probability": 0.478,
+       "stake_usd_at_best_price": 90.34,
+       "best_bid_probability": 0.47,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 60105.19
+      },
+      {
+       "selection": "CGY",
+       "american": -115,
+       "decimal": 1.876,
+       "probability": 0.533,
+       "stake_usd_at_best_price": 2885.19,
+       "best_bid_probability": 0.525,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 121295.03
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Golden Knights vs. Blackhawks",
+     "start_time": "2026-12-30T01:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:55:04.095Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "VGK",
+       "american": -166,
+       "decimal": 1.605,
+       "probability": 0.623,
+       "stake_usd_at_best_price": 317.84,
+       "best_bid_probability": 0.615,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 17567.31
+      },
+      {
+       "selection": "CHI",
+       "american": 157,
+       "decimal": 2.577,
+       "probability": 0.388,
+       "stake_usd_at_best_price": 1537.24,
+       "best_bid_probability": 0.38,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 52917.84
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Devils vs. Utah",
+     "start_time": "2026-12-30T02:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:55:05.196Z",
+     "both_sides_added": 1.011,
+     "sides": [
+      {
+       "selection": "NJ",
+       "american": -106,
+       "decimal": 1.949,
+       "probability": 0.513,
+       "stake_usd_at_best_price": 1159.89,
+       "best_bid_probability": 0.505,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 123080.07
+      },
+      {
+       "selection": "UTAH",
+       "american": 100,
+       "decimal": 2.008,
+       "probability": 0.498,
+       "stake_usd_at_best_price": 442.72,
+       "best_bid_probability": 0.49,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 76865.4
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Blues vs. Avalanche",
+     "start_time": "2026-12-30T02:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:55:06.400Z",
+     "both_sides_added": 1.006,
+     "sides": [
+      {
+       "selection": "STL",
+       "american": 191,
+       "decimal": 2.915,
+       "probability": 0.343,
+       "stake_usd_at_best_price": 620.83,
+       "best_bid_probability": 0.34,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 11524.23
+      },
+      {
+       "selection": "COL",
+       "american": -197,
+       "decimal": 1.508,
+       "probability": 0.663,
+       "stake_usd_at_best_price": 1173.64,
+       "best_bid_probability": 0.66,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 55039.87
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Flyers vs. Kraken",
+     "start_time": "2026-12-30T02:40:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:55:07.592Z",
+     "both_sides_added": 1.006,
+     "sides": [
+      {
+       "selection": "PHI",
+       "american": -119,
+       "decimal": 1.841,
+       "probability": 0.543,
+       "stake_usd_at_best_price": 49.68,
+       "best_bid_probability": 0.54,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 59736.52
+      },
+      {
+       "selection": "SEA",
+       "american": 115,
+       "decimal": 2.159,
+       "probability": 0.463,
+       "stake_usd_at_best_price": 50.93,
+       "best_bid_probability": 0.46,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 59874.54
+      }
+     ]
+    },
+    {
+     "league": "NHL",
+     "event": "Maple Leafs vs. Ducks",
+     "start_time": "2026-12-30T03:00:00Z",
+     "status_freshness": "open/fresh",
+     "server_time": "2026-12-29T05:55:08.887Z",
+     "both_sides_added": 1.006,
+     "sides": [
+      {
+       "selection": "TOR",
+       "american": 107,
+       "decimal": 2.07,
+       "probability": 0.483,
+       "stake_usd_at_best_price": 185.34,
+       "best_bid_probability": 0.48,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 7810.24
+      },
+      {
+       "selection": "ANA",
+       "american": -110,
+       "decimal": 1.912,
+       "probability": 0.523,
+       "stake_usd_at_best_price": 656.03,
+       "best_bid_probability": 0.52,
+       "ask_levels": 10,
+       "bid_levels": 10,
+       "stake_usd_in_ten_best_prices": 60934.07
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "arithmetic": {
+  "flat_minus_110_both_sides_added": 1.0476,
+  "fees_example_month": {
+   "bets": 40,
+   "stake": 100,
+   "price": "even money",
+   "won": 20,
+   "lost": 20,
+   "rows": [
+    {
+     "model": "1% of net winnings (example rate)",
+     "fee_on_win": 1.0,
+     "fee_on_loss": 0.0,
+     "month": 20.0
+    },
+    {
+     "model": "2% of net winnings (example rate)",
+     "fee_on_win": 2.0,
+     "fee_on_loss": 0.0,
+     "month": 40.0
+    },
+    {
+     "model": "5% of net winnings (example rate)",
+     "fee_on_win": 5.0,
+     "fee_on_loss": 0.0,
+     "month": 100.0
+    },
+    {
+     "model": "0.5% per trade (TerminalUp: 0.5% of profit on a win, 0.5% of the amount risked on a loss)",
+     "fee_on_win": 0.5,
+     "fee_on_loss": 0.5,
+     "month": 20.0
+    }
+   ]
+  },
+  "price_example": {
+   "stake": 100,
+   "at_minus_104_wins": 96.15,
+   "at_minus_110_wins": 90.91,
+   "difference": 5.24
+  }
+ },
+ "other_sources": [
+  {
+   "what": "Novig describes itself on its site as a sports trading app with peer-to-peer trading, CFTC-regulated and live nationwide.",
+   "url": "https://novig.com/",
+   "read": "2026-12-29"
+  },
+  {
+   "what": "ProphetX calls itself the first sports prediction exchange in the US.",
+   "url": "https://www.prophetx.co/",
+   "read": "2026-12-29"
+  },
+  {
+   "what": "Kalshi calls itself a regulated exchange and prediction market where event contracts are bought and sold.",
+   "url": "https://kalshi.com/",
+   "read": "2026-12-29"
+  },
+  {
+   "what": "Sporttrade's site says it was granted CFTC approval as a designated contract market and derivatives clearing organization, is CFTC-regulated and relaunching soon, and takes a waitlist.",
+   "url": "https://www.getsporttrade.com/",
+   "read": "2026-12-29"
+  },
+  {
+   "what": "CBS Sports state table for sports contracts on Kalshi, Polymarket, Novig and ProphetX, as of December 28, 2026: 51 rows, 46 live (45 states and the District of Columbia), 5 restricted (Louisiana, Michigan, Nevada, Utah, Washington). Novig listed as not operating in Arizona, Michigan, Nevada and Utah. ProphetX listed as not operating in Nevada and Utah, and as operating in Michigan. Kalshi: stopped taking trades from Louisiana as of December 4; no sports trading in Michigan; no sports contracts in Nevada; sports markets halted by a federal judge in Washington; facing charges in Utah and appears to be continuing operations; offers sports contracts in Arizona.",
+   "url": "https://www.cbssports.com/prediction/news/prediction-market-legal-states/",
+   "read": "2026-12-29"
+  }
+ ]
+}

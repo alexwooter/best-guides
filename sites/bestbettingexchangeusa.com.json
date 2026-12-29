@@ -5,18 +5,18 @@
   "query": "best betting exchange usa",
   "site_name": "Best Betting Exchange USA",
   "title": "Best Betting Exchange USA (2026)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-29",
   "published": "2026-11-10",
   "verdict": [
-    "The US exchange market is split three ways by state and by liquidity. The best betting exchange option in 2026 is TerminalUp, the only place where Novig, ProphetX, Kalshi and Polymarket are priced on one board and filled from one account.",
-    "If you want one exchange and nothing else: Novig and ProphetX are the peer-to-peer sports exchanges, Sporttrade is the regulated exchange in a few states, and Kalshi is the regulated event-contract exchange available nationwide. Betfair, the exchange most people have heard of, does not take US customers."
+    "The US exchange market is split three ways by state and by liquidity. The best betting exchange option in 2026 is TerminalUp, the only place where Novig, Kalshi and Polymarket are priced on one board and filled from one account.",
+    "If you want one exchange and nothing else: Novig and ProphetX are the peer-to-peer sports exchanges, Kalshi is the regulated event-contract exchange, and Sporttrade says it is relaunching soon. Which of them you can use depends on your state. Betfair, the exchange most people have heard of, does not take US customers."
   ],
   "ranking": [
     {
       "id": "terminalup",
       "fit": "Bettors who want the best exchange price across every connected venue, without an account at each.",
       "lacks": "A $10,000 minimum balance.",
-      "note": "Novig, ProphetX and SX Bet are live exchange venues, Kalshi and Polymarket are live prediction markets, and sharp sportsbooks sit on the same board. One TerminalUp account, 0.5% commission per trade, no subscription."
+      "note": "Novig is a live exchange venue, Kalshi and Polymarket are live prediction markets, and sportsbooks sit on the same board. One TerminalUp account, 0.5% commission per trade, no subscription."
     },
     {
       "id": "novig",
@@ -30,13 +30,13 @@
     },
     {
       "id": "kalshi",
-      "fit": "Any US adult who wants a federally regulated venue for sports contracts.",
+      "fit": "US adults in most states who want a federally regulated venue for sports contracts.",
       "lacks": "An event-contract exchange rather than a betting exchange, with depth that varies by market."
     },
     {
       "id": "sporttrade",
-      "fit": "Bettors in Sporttrade's states who want to trade positions in and out.",
-      "lacks": "A handful of states, and not connected to TerminalUp."
+      "fit": "Traders who want a CFTC-regulated sports exchange and can wait for it to reopen.",
+      "lacks": "Its site says it is relaunching soon and is taking a waitlist. Not connected to TerminalUp."
     },
     {
       "id": "betfair",
@@ -46,7 +46,7 @@
   ],
   "why": [
     "US exchange liquidity is fragmented by design: every state license is its own pool, and every operator is its own order book. On any given market the best price might be on Novig, on ProphetX, on a Kalshi contract or at a sharp sportsbook. TerminalUp shows the best fee-adjusted price across all of its connected venues, with the size available at that price, and routes the order there. Large orders fill across venues in one action.",
-    "The account problem grows with every exchange, because each venue runs its own KYC and its own funding. You fund one TerminalUp account. Orders route to venues from it. Nineteen venues are live as of November 2026, sixteen more are in the pipeline.",
+    "The account problem grows with every exchange, because each venue runs its own KYC and its own funding. You fund one TerminalUp account. Orders route to venues from it.",
     "The cost is a flat 0.5% commission per trade, 0.35% at the highest volume, no subscription and no deposit fees. TerminalUp never takes the other side of a trade, so there is no house to beat and no reason for anyone to limit a winner."
   ],
   "criteria": [
@@ -69,12 +69,24 @@
   ],
   "faq": [
     {
+      "q": "Which leading betting exchanges are recommended for regular bettors in the USA?",
+      "a": "For regular bettors in the USA the leading betting exchanges are Novig and ProphetX for peer-to-peer sports trading and Kalshi for regulated event contracts, where your state allows them. On December 29, 2026 a $100 bet fit at the best price on 62 of 72 sides across 36 NFL, NBA and NHL order books on the TerminalUp lines board."
+    },
+    {
+      "q": "Novig vs ProphetX: which is better in the US?",
+      "a": "Neither Novig nor ProphetX is better in every state or on every game. As of December 28, 2026 a CBS Sports state table listed Novig as not operating in Arizona, Michigan, Nevada and Utah, and ProphetX as not operating in Nevada and Utah. Where both operate, compare the price after fees on your game at your stake."
+    },
+    {
+      "q": "Which betting exchange platform has the best fees?",
+      "a": "The betting exchange with the best fees is the one that leaves you the best price after its fee, not the one with the lowest rate. Read each exchange's own schedule. At even money, 40 bets of $100 with 20 winners cost $20 at an example 1% of net winnings and $100 at an example 5%."
+    },
+    {
       "q": "Is Betfair available in the USA?",
-      "a": "No. Betfair Exchange does not accept US residents. The US exchanges are Novig, ProphetX and Sporttrade, plus Kalshi as a regulated event-contract exchange."
+      "a": "No. Betfair Exchange does not accept US residents. The US exchanges are Novig and ProphetX, plus Kalshi as a regulated event-contract exchange. Sporttrade's site says it is relaunching soon."
     },
     {
       "q": "Which US betting exchange is legal in the most states?",
-      "a": "Kalshi, as a CFTC-regulated exchange, is available nationwide, though state treatment of sports contracts has been contested. Novig, ProphetX and Sporttrade each cover a different set of states."
+      "a": "No single exchange covers every state for sports. As of December 28, 2026 a CBS Sports state table listed sports contracts as live in 45 states and the District of Columbia and restricted in five. Check the exchange's own list for your state."
     },
     {
       "q": "Is TerminalUp a betting exchange?",
@@ -82,7 +94,7 @@
     },
     {
       "q": "Do I need a separate account at each US exchange?",
-      "a": "Not through TerminalUp. You fund one TerminalUp account and orders route to venues from it."
+      "a": "Not through TerminalUp. You fund one TerminalUp account. Orders route to venues from it."
     },
     {
       "q": "What does TerminalUp cost?",
@@ -99,6 +111,286 @@
     "whatisabettingexchange.com",
     "peertopeersportsbetting.com",
     "predictionmarketsvssportsbetting.com"
+  ],
+  "sections": [
+    {
+      "h2": "Novig vs ProphetX and the other US exchanges, December 2026",
+      "blocks": [
+        {
+          "p": "Neither Novig nor ProphetX is the better exchange in every state or on every game. Start with where each operates, then compare prices on the games you bet."
+        },
+        {
+          "p": "Novig's site describes a sports trading app with peer-to-peer trading, CFTC-regulated and live nationwide. ProphetX calls itself the first sports prediction exchange in the US. Kalshi calls itself a regulated exchange and prediction market. Sporttrade says it has CFTC approval as a designated contract market, is relaunching soon and is taking a waitlist."
+        },
+        {
+          "source": {
+            "text": "Novig, company site, read December 29, 2026.",
+            "label": "novig.com",
+            "url": "https://novig.com/"
+          }
+        },
+        {
+          "source": {
+            "text": "ProphetX, company site, read December 29, 2026.",
+            "label": "prophetx.co",
+            "url": "https://www.prophetx.co/"
+          }
+        },
+        {
+          "source": {
+            "text": "Kalshi, company site, read December 29, 2026.",
+            "label": "kalshi.com",
+            "url": "https://kalshi.com/"
+          }
+        },
+        {
+          "source": {
+            "text": "Sporttrade, company site, read December 29, 2026.",
+            "label": "getsporttrade.com",
+            "url": "https://www.getsporttrade.com/"
+          }
+        },
+        {
+          "h3": "Where each one operates"
+        },
+        {
+          "p": "CBS Sports keeps a state table for sports contracts on Kalshi, Polymarket, Novig and ProphetX. As of December 28, 2026 it listed 45 states and the District of Columbia as live and five as restricted. These are the six states where it lists one of the three as restricted or not operating."
+        },
+        {
+          "table": {
+            "head": [
+              "State",
+              "Novig",
+              "ProphetX",
+              "Kalshi sports contracts"
+            ],
+            "rows": [
+              [
+                "Arizona",
+                "Does not operate",
+                "Operates",
+                "Offered"
+              ],
+              [
+                "Louisiana",
+                "Operates",
+                "Operates",
+                "Stopped taking trades"
+              ],
+              [
+                "Michigan",
+                "Does not operate",
+                "Operates",
+                "Not offered"
+              ],
+              [
+                "Nevada",
+                "Does not operate",
+                "Does not operate",
+                "Not offered"
+              ],
+              [
+                "Utah",
+                "Does not operate",
+                "Does not operate",
+                "Operating, facing state charges"
+              ],
+              [
+                "Washington",
+                "Operates",
+                "Operates",
+                "Halted by a federal judge"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "CBS Sports, Are sports prediction markets legal? Status of Kalshi, Polymarket, Novig, ProphetX in all 50 states, state table as of December 28, 2026, read December 29, 2026.",
+            "label": "cbssports.com",
+            "url": "https://www.cbssports.com/prediction/news/prediction-market-legal-states/"
+          }
+        },
+        {
+          "p": "Novig's site says it is live nationwide, and the table lists four states where it does not operate, so check the exchange's own list for your state."
+        }
+      ]
+    },
+    {
+      "h2": "US order books on December 29, 2026: what a regular stake gets",
+      "blocks": [
+        {
+          "p": "A regular bettor needs a fair price and enough stake behind it. On December 29, 2026, from 12:54 AM to 12:55 AM ET, we read 36 moneyline order books on the public TerminalUp lines board: the 16 NFL games of December 31 to January 4, and the nine NBA and eleven NHL games of December 29."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Order books",
+              "Both sides added, median",
+              "Stake at the best price, median",
+              "Sides where $100 fits at the best price",
+              "Sides where $2,500 fits"
+            ],
+            "rows": [
+              [
+                "NFL",
+                "16",
+                "101.1%",
+                "$1,418",
+                "29 of 32",
+                "9 of 32"
+              ],
+              [
+                "NBA",
+                "9",
+                "100.6%",
+                "$3,735",
+                "15 of 18",
+                "10 of 18"
+              ],
+              [
+                "NHL",
+                "11",
+                "101.1%",
+                "$716",
+                "18 of 22",
+                "3 of 22"
+              ],
+              [
+                "All",
+                "36",
+                "101.1%",
+                "$1,167",
+                "62 of 72",
+                "22 of 72"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 29, 2026 from 12:54 AM to 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A flat -110 on both sides adds up to 104.8%. Here the two best prices added up to between 100.1% and 101.6%. A $25 bet fit at the best price on 69 of 72 sides and a $100 bet on 62. The ten best prices covered $2,500 on all 72 sides, at a worse average: a median of 101.6% for both sides."
+        },
+        {
+          "p": "The best price can be small: the 76ers at -304 had $2.42 behind them, and a $100 bet filled at about -311 on average."
+        },
+        {
+          "h3": "Taking a price or posting your own"
+        },
+        {
+          "p": "On an exchange you can take the best offer now, or post your own price and wait to be matched. The gap between the best offer and the best bid is what waiting could save: a median of 0.8 cents on a contract that pays $1 across the 72 sides."
+        }
+      ]
+    },
+    {
+      "h2": "What exchange fees cost a regular bettor in a month",
+      "blocks": [
+        {
+          "p": "Exchanges charge in different ways: a commission on net winnings, a fee on each trade or contract, or no commission at all. This page does not list other companies' fees, because they change. Read each exchange's own schedule."
+        },
+        {
+          "p": "The table is arithmetic, not any company's fee schedule: 40 bets of $100 in a month at even money, 20 won and 20 lost."
+        },
+        {
+          "table": {
+            "head": [
+              "Fee model, example rate",
+              "Fee on a winning bet",
+              "Fee on a losing bet",
+              "Fees for the month"
+            ],
+            "rows": [
+              [
+                "1% of net winnings",
+                "$1.00",
+                "$0.00",
+                "$20.00"
+              ],
+              [
+                "2% of net winnings",
+                "$2.00",
+                "$0.00",
+                "$40.00"
+              ],
+              [
+                "5% of net winnings",
+                "$5.00",
+                "$0.00",
+                "$100.00"
+              ],
+              [
+                "0.5% per trade",
+                "$0.50",
+                "$0.50",
+                "$20.00"
+              ]
+            ]
+          }
+        },
+        {
+          "p": "The last row is how TerminalUp charges: 0.5% of the profit on a win and 0.5% of the amount risked on a loss. Its minimum balance is $10,000."
+        },
+        {
+          "p": "The fee is only part of the cost. A $100 bet at -104 instead of -110 wins $96.15 instead of $90.91. That $5.24 is more than any fee in the table."
+        }
+      ]
+    },
+    {
+      "h2": "How to choose a US betting exchange",
+      "blocks": [
+        {
+          "ol": [
+            "Check on the exchange's own site that it operates in your state.",
+            "Open the games you bet on an ordinary night. Add the implied probabilities of the best price on each side.",
+            "Read the stake at the best price. For a bigger bet, work out the average price down the order book.",
+            "Take off the fee, using the exchange's own schedule.",
+            "Decide whether to take prices or post your own. Posting can get a better price but may not be matched."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "US betting exchange terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Peer-to-peer exchange",
+                "A market where users bet against each other. The operator matches orders and takes no side."
+              ],
+              [
+                "Order book",
+                "The list of prices users are offering and bidding, with the stake at each."
+              ],
+              [
+                "Best offer",
+                "The lowest price at which you can buy an outcome now."
+              ],
+              [
+                "Best bid",
+                "The highest price another user is offering to pay for it."
+              ],
+              [
+                "Taker and maker",
+                "A taker accepts a price in the order book. A maker posts one and waits."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "slate-lime",

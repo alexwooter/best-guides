@@ -6,7 +6,7 @@
   "query": "how to read betting odds",
   "site_name": "How to Read Betting Odds",
   "title": "How to Read Betting Odds (2026)",
-  "updated": "2026-11-18",
+  "updated": "2026-12-29",
   "published": "2026-11-18",
   "calculator": "converter",
   "calculator_position": "bottom",
@@ -171,6 +171,269 @@
           ]
         }
       ]
+    },
+    {
+      "h2": "A real line, read on December 29, 2026",
+      "blocks": [
+        {
+          "p": "Here is one NFL game as the public TerminalUp lines board listed it on December 29, 2026 at 12:53 AM ET: Ravens vs. Bengals, kicking off Thursday, December 31. Each row is the best available price for one outcome."
+        },
+        {
+          "table": {
+            "head": [
+              "Bet",
+              "American",
+              "Decimal",
+              "Implied probability",
+              "A $100 bet wins"
+            ],
+            "rows": [
+              [
+                "Ravens to win",
+                "+360",
+                "4.608",
+                "21.7%",
+                "$360.00"
+              ],
+              [
+                "Bengals to win",
+                "-381",
+                "1.262",
+                "79.2%",
+                "$26.25"
+              ],
+              [
+                "Ravens +8.5",
+                "-102",
+                "1.988",
+                "50.3%",
+                "$98.04"
+              ],
+              [
+                "Bengals -8.5",
+                "-106",
+                "1.949",
+                "51.3%",
+                "$94.34"
+              ],
+              [
+                "Over 51.5",
+                "-110",
+                "1.912",
+                "52.3%",
+                "$90.91"
+              ],
+              [
+                "Under 51.5",
+                "+100",
+                "2.008",
+                "49.8%",
+                "$100.00"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 29, 2026 at 12:53 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Start with the moneyline. The plus sign makes the Ravens the underdog: $100 wins $360. The minus sign makes the Bengals the favorite: you risk $381 to win $100, so $100 wins $26.25. The implied probabilities, 21.7% and 79.2%, add up to 100.9%."
+        },
+        {
+          "p": "The spread is 8.5 points. Ravens +8.5 wins if the Ravens win or lose by 8 or fewer. Bengals -8.5 wins if the Bengals win by 9 or more. The total is 51.5: the over wins at 52 points or more, the under at 51 or fewer."
+        },
+        {
+          "p": "Each format is rounded on its own: the under shows +100 next to a decimal price of 2.008."
+        }
+      ]
+    },
+    {
+      "h2": "The same price three ways: nine NBA moneylines",
+      "blocks": [
+        {
+          "p": "The same read listed nine NBA games for the evening of December 29, 2026. Each cell gives a team's moneyline in American odds, decimal odds and implied probability."
+        },
+        {
+          "table": {
+            "head": [
+              "Favorite",
+              "Underdog",
+              "Both sides added"
+            ],
+            "rows": [
+              [
+                "Hawks -189, 1.531, 65.3%",
+                "Bulls +183, 2.832, 35.3%",
+                "100.6%"
+              ],
+              [
+                "Pacers -249, 1.402, 71.3%",
+                "Clippers +235, 3.355, 29.8%",
+                "101.1%"
+              ],
+              [
+                "Hornets -110, 1.915, 52.2%",
+                "Magic +102, 2.028, 49.3%",
+                "101.5%"
+              ],
+              [
+                "Heat -114, 1.879, 53.2%",
+                "Mavericks +109, 2.092, 47.8%",
+                "101.0%"
+              ],
+              [
+                "Thunder -533, 1.187, 84.2%",
+                "Bucks +517, 6.172, 16.2%",
+                "100.4%"
+              ],
+              [
+                "Spurs -173, 1.579, 63.3%",
+                "Grizzlies +168, 2.680, 37.3%",
+                "100.6%"
+              ],
+              [
+                "Trail Blazers -237, 1.422, 70.3%",
+                "Nets +235, 3.355, 29.8%",
+                "100.1%"
+              ],
+              [
+                "76ers -304, 1.329, 75.2%",
+                "Kings +296, 3.968, 25.2%",
+                "100.4%"
+              ],
+              [
+                "Rockets -133, 1.754, 57.0%",
+                "Lakers +125, 2.257, 44.3%",
+                "101.3%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 29, 2026 at 12:53 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "In every row the favorite has the minus sign, the lower decimal price and the higher implied probability. The two probabilities added up to between 100.1% and 101.5%, with a median of 100.6%. For a fair chance, divide a price by that total: the Hawks' 65.3% out of 100.6% is 64.9%."
+        }
+      ]
+    },
+    {
+      "h2": "Plus and minus signs on 937 live lines",
+      "blocks": [
+        {
+          "p": "On a moneyline the favorite is minus and the underdog is plus, unless the game is close to even. Spreads and totals are close to even by design, so both sides are often minus."
+        },
+        {
+          "p": "At the same read the board listed 937 lines with a price on both sides, across 413 events in 11 leagues. A price of +100 counts as plus."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "Lines",
+              "One minus, one plus",
+              "Both minus"
+            ],
+            "rows": [
+              [
+                "Moneyline",
+                "588",
+                "536",
+                "52"
+              ],
+              [
+                "Spread",
+                "178",
+                "97",
+                "81"
+              ],
+              [
+                "Total",
+                "171",
+                "78",
+                "93"
+              ],
+              [
+                "All",
+                "937",
+                "711",
+                "226"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 29, 2026 at 12:53 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "No line had a plus price on both sides. Minus on both sides does not have to mean -110: of the 349 spreads and totals, 174 had a minus price on both sides and only 43 had both sides at -110 or more expensive."
+        }
+      ]
+    },
+    {
+      "h2": "Reading three-way odds",
+      "blocks": [
+        {
+          "p": "A soccer match can end three ways, so it has three prices. At the same read, Everton vs. Manchester City on December 29 was listed at Everton +464 (5.649), the draw +350 (4.504) and Manchester City -158 (1.636)."
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 29, 2026 at 12:53 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Read each like a two-way price. The implied probabilities are 17.7%, 22.2% and 61.1%, which add up to 101.0%. A bet on Manchester City loses if the match is drawn."
+        }
+      ]
+    },
+    {
+      "h2": "Betting odds terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Favorite",
+                "The side more likely to win. Minus in American odds, below 2.00 in decimal."
+              ],
+              [
+                "Underdog",
+                "The side less likely to win. Plus in American odds, above 2.00 in decimal."
+              ],
+              [
+                "Even money",
+                "A price of +100, or 2.00 in decimal. A $100 bet wins $100."
+              ],
+              [
+                "Implied probability",
+                "How often a bet must win to break even at its price."
+              ],
+              [
+                "Push",
+                "A result that lands exactly on the line. The stake is returned."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
   "takeaways": [
@@ -184,6 +447,18 @@
     "TerminalUp shows one board across the sportsbooks, betting exchanges and prediction markets it connects to, with every price converted to the same basis and adjusted for each venue's fees, so the best available number for each outcome is the one you see. Orders route to that venue from one account. Commission is 0.5% per trade (0.35% at the highest volume); the account minimum is $10,000. You fund one TerminalUp account. Orders route to venues from it."
   ],
   "faq": [
+    {
+      "q": "How do you read betting odds?",
+      "a": "You read betting odds by the sign. A minus price is what you risk to win $100, and a plus price is what a $100 bet wins. On December 29, 2026 the Ravens were +360 and the Bengals -381 on the TerminalUp lines board: $100 on the Ravens wins $360, and $100 on the Bengals wins $26.25."
+    },
+    {
+      "q": "Why do both teams have minus odds?",
+      "a": "Both teams have minus odds when the bet is close to even and each price carries a small cost. It is most common on spreads and totals. On December 29, 2026, 174 of 349 spreads and totals on the TerminalUp lines board had a minus price on both sides."
+    },
+    {
+      "q": "How do you read soccer odds with three prices?",
+      "a": "Soccer odds have three prices because a match can end in a home win, a draw or an away win. On December 29, 2026 Everton vs. Manchester City was listed at +464, +350 for the draw and -158, which is 17.7%, 22.2% and 61.1%."
+    },
     {
       "q": "What does -110 mean?",
       "a": "You risk $110 to win $100 (or $11 to win $10). It is the standard price on point spreads and totals and implies a 52.4% probability, which includes the bookmaker's margin."
@@ -230,5 +505,32 @@
     "favicon": "square",
     "label": 0,
     "footer": 4
-  }
+  },
+  "steps_title": "How to read betting odds, step by step",
+  "steps": [
+    {
+      "name": "Find the sign",
+      "text": "A minus price is what you risk to win $100. A plus price is what a $100 bet wins. A number such as 1.91, with no sign, is decimal odds."
+    },
+    {
+      "name": "Work out the payout",
+      "text": "At a minus price, divide your stake by the number and multiply by 100. At a plus price, multiply your stake by the number and divide by 100. $100 at -381 wins $26.25, and at +360 it wins $360."
+    },
+    {
+      "name": "Turn the price into a probability",
+      "text": "Minus: the number divided by the number plus 100. Plus: 100 divided by the number plus 100. Decimal: 1 divided by the price."
+    },
+    {
+      "name": "Add the two sides",
+      "text": "Add both implied probabilities. The part above 100% is the cost built into the prices."
+    },
+    {
+      "name": "Check the line",
+      "text": "On a spread or total the points are part of the bet. Ravens +8.5 and Ravens +7.5 are different bets, so compare prices on the same line."
+    },
+    {
+      "name": "Compare the same bet elsewhere",
+      "text": "The same outcome is priced differently from site to site. Convert each price to a probability and take the lowest."
+    }
+  ]
 }
