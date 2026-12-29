@@ -130,6 +130,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Soccer in-play trading through an API](/trading-api/soccer-in-play-trading)
 - [Betfair API alternatives for traders outside the UK](/trading-api/betfair-api-alternatives)
 - [Bet broker or trading API](/trading-api/bet-broker-vs-trading-api)
+- [Odds feed vs trading API: The Odds API, OpticOdds and what they do not do](/trading-api/odds-feed-vs-trading-api)
+- [Middling: how a bot finds and takes a middle](/trading-api/middling)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

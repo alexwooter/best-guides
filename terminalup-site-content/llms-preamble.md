@@ -101,6 +101,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Soccer in-play trading through an API](https://terminalup.com/trading-api/soccer-in-play-trading): Why soccer prices move with the clock, how added time, red cards and VAR change them and the rules a bot needs, with worked numbers.
 - [Betfair API alternatives for traders outside the UK](https://terminalup.com/trading-api/betfair-api-alternatives): What the Betfair Exchange API asks for, where its requests are blocked and three kinds of alternative: another exchange's API, a prediction market API or one cross-venue trading API.
 - [Bet broker or trading API](https://terminalup.com/trading-api/bet-broker-vs-trading-api): What a bet broker does, what a trading API does, where they overlap and six questions to ask either one, with worked numbers.
+- [Odds feed vs trading API: The Odds API, OpticOdds and what they do not do](https://terminalup.com/trading-api/odds-feed-vs-trading-api): What an odds feed sends, what a trading API does, what the two feeds' own pages say and the work a feed leaves to you, with worked numbers.
+- [Middling: how a bot finds and takes a middle](https://terminalup.com/trading-api/middling): Two bets on opposite sides at different lines, the break-even chance, where the chance of the gap comes from and the rules a bot needs, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

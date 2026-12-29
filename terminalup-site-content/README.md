@@ -158,6 +158,8 @@ Files:
 | trading-api-soccer-in-play-trading.md | /trading-api/soccer-in-play-trading |
 | trading-api-betfair-api-alternatives.md | /trading-api/betfair-api-alternatives |
 | trading-api-bet-broker-vs-trading-api.md | /trading-api/bet-broker-vs-trading-api |
+| trading-api-odds-feed-vs-trading-api.md | /trading-api/odds-feed-vs-trading-api |
+| trading-api-middling.md | /trading-api/middling |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
