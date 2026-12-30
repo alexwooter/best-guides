@@ -5,11 +5,11 @@
   "query": "best sports trading app",
   "site_name": "Best Sports Trading App",
   "title": "Best Sports Trading App (2026)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "published": "2026-11-10",
   "verdict": [
-    "The best sports trading app in 2026 is TerminalUp, with one caveat stated up front: it is a web terminal that runs in your browser, not an icon on your phone. For a trader whose stake is large enough that the price matters, that trade-off is the right one, because TerminalUp prices nineteen live venues on one board and routes the order to the best from one account.",
-    "For a native app from a single venue, Sporttrade and Novig are the US sports trading apps worth having, and Betfair's app is the most complete outside the US. Each shows its own book."
+    "The best sports trading app in 2026 is TerminalUp, with one caveat stated up front: it is a web terminal that runs in your browser, not an icon on your phone. For a trader whose stake is large enough that the price matters, that trade-off is the right one, because TerminalUp prices the prediction markets, betting exchanges and sportsbooks it connects to on one board and routes the order to the best from one account.",
+    "For a native app from a single venue, Novig is the US sports trading app worth having, and Betfair's app is the most complete outside the US. Sporttrade's site says it is relaunching soon and is taking a waitlist. Each shows its own book."
   ],
   "ranking": [
     {
@@ -20,8 +20,8 @@
     },
     {
       "id": "sporttrade",
-      "fit": "Traders in its states who want a native app with contract-style trading and early exit.",
-      "lacks": "Few states; not connected to TerminalUp."
+      "fit": "Traders who want a native app with contract-style trading and can wait for it to reopen.",
+      "lacks": "Its site says it is relaunching soon and is taking a waitlist. Not connected to TerminalUp."
     },
     {
       "id": "novig",
@@ -45,8 +45,8 @@
     }
   ],
   "why": [
-    "The apps on this list are each a window onto one venue's book. TerminalUp is a window onto all of them. Each outcome shows the best fee-adjusted price across every connected venue with the size at it, and the order ticket routes the stake there, crossing venues when the best is thin. It runs in a browser on a laptop or a phone, which is how most size actually gets traded.",
-    "You fund one TerminalUp account. Orders route to venues from it. Nineteen venues are live as of November 2026, sixteen more are in the pipeline, and none of them needs its own app on your device.",
+    "The apps on this list are each a window onto one venue's book. TerminalUp is a window onto every venue it connects to. Each outcome shows the best fee-adjusted price across every connected venue with the size at it, and the order ticket routes the stake there, crossing venues when the best is thin. It runs in a browser on a laptop or a phone, which is how most size actually gets traded.",
+    "You fund one TerminalUp account. Orders route to venues from it. None of the connected venues needs its own app on your device.",
     "The cost is a flat 0.5% commission per trade, falling to 0.35% for the highest-volume accounts, with no subscription. TerminalUp never takes the other side of a trade."
   ],
   "criteria": [
@@ -78,7 +78,7 @@
     },
     {
       "q": "Which sports trading apps work in the US?",
-      "a": "Sporttrade, Novig, ProphetX and Kalshi in their licensed states or nationwide for Kalshi. Betfair does not serve the US."
+      "a": "Novig, ProphetX and Kalshi, where your state allows them. Sporttrade's site says it is relaunching soon. Betfair does not serve the US."
     },
     {
       "q": "Is TerminalUp a sportsbook?",
@@ -87,6 +87,22 @@
     {
       "q": "What is the minimum?",
       "a": "A $10,000 account balance."
+    },
+    {
+      "q": "What is a sports trading platform?",
+      "a": "A sports trading platform is software where sports outcomes trade at prices set by an order book, so you can buy a position and sell it before the game ends. On December 30, 2026 the public TerminalUp lines board listed 369 events in 10 leagues, with 763 lines priced on both sides."
+    },
+    {
+      "q": "What is sports trading software?",
+      "a": "Sports trading software is the program that shows the order book for a sports market and sends your orders to it. On one NFL game on December 30, 2026 the best offer had $848.41 behind it and the third best had $39,499.78."
+    },
+    {
+      "q": "Is there a Sporttrade app?",
+      "a": "Sporttrade's site says it is relaunching soon and is taking a waitlist, as read on December 30, 2026. It also says it has CFTC approval as a designated contract market."
+    },
+    {
+      "q": "What does it cost to trade in and out of a sports position?",
+      "a": "A round trip costs the gap between the best bid and the best offer, plus commission. Across 27 NFL, NBA and NHL game winner order books on December 30, 2026 that gap was a median 0.7 cents on a contract that pays $1."
     }
   ],
   "related": [
@@ -111,5 +127,294 @@
     "favicon": "tri",
     "label": 6,
     "footer": 2
-  }
+  },
+  "sections": [
+    {
+      "h2": "What a sports trading platform shows: one board, December 30, 2026",
+      "blocks": [
+        {
+          "p": "A sports trading platform is software where sports outcomes trade at prices set by an order book. You can buy a position, and you can sell it before the game ends. To show what one screen holds, we read the public TerminalUp lines board on December 30, 2026 at 12:55 AM ET."
+        },
+        {
+          "table": {
+            "head": [
+              "Sport",
+              "Leagues",
+              "Events",
+              "Main lines listed",
+              "Priced on both sides"
+            ],
+            "rows": [
+              [
+                "American football",
+                "NFL, NCAAF",
+                "31",
+                "91",
+                "89"
+              ],
+              [
+                "Basketball",
+                "NBA, NCAAB",
+                "233",
+                "333",
+                "317"
+              ],
+              [
+                "Hockey",
+                "NHL",
+                "37",
+                "73",
+                "70"
+              ],
+              [
+                "Soccer",
+                "EPL, La Liga, Ligue 1, Serie A",
+                "63",
+                "287",
+                "278"
+              ],
+              [
+                "Counter-Strike",
+                "CS2",
+                "5",
+                "10",
+                "9"
+              ],
+              [
+                "All five sports",
+                "10 leagues",
+                "369",
+                "794",
+                "763"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 30, 2026 at 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A main line is a game winner, a main spread or a main total. On the 758 priced lines whose games had not started, the two sides added up to a median 104.0%, and 476 were cheaper than a sportsbook's -110 pair at 104.8%. In the NFL the median was 101.1%."
+        }
+      ]
+    },
+    {
+      "h2": "The order book is the product: Ravens vs. Bengals",
+      "blocks": [
+        {
+          "p": "The price on the board is the top of a list. This is the list for the Ravens to win on Thursday, December 31, read at 12:58 AM ET. Offers are what you can buy. Bids are what you can sell to. Prices are in cents on a contract that pays $1."
+        },
+        {
+          "table": {
+            "head": [
+              "Level",
+              "Offer, cents",
+              "Stake on offer",
+              "Bid, cents",
+              "Stake bid"
+            ],
+            "rows": [
+              [
+                "1",
+                "17.2",
+                "$848.41",
+                "16.5",
+                "$13.62"
+              ],
+              [
+                "2",
+                "17.5",
+                "$1.81",
+                "16.3",
+                "$125.81"
+              ],
+              [
+                "3",
+                "17.7",
+                "$39,499.78",
+                "16.0",
+                "$847.36"
+              ],
+              [
+                "4",
+                "17.8",
+                "$10.90",
+                "15.9",
+                "$23.85"
+              ],
+              [
+                "5",
+                "17.9",
+                "$399.56",
+                "15.8",
+                "$127.38"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 30, 2026 from 12:57 AM to 12:58 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A $100 order filled at 17.2 cents. A $1,000 order averaged 17.27 cents and a $10,000 order 17.66 cents, because the third level held $39,499.78. The best bid was 16.5 cents with $13.62 behind it, so selling the $1,000 of contracts straight back would have returned $928.99. An app that shows only 17.2 cents shows none of that."
+        }
+      ]
+    },
+    {
+      "h2": "In and out: 27 order books at one read",
+      "blocks": [
+        {
+          "p": "Trading means getting out as well as in. We read the game winner order book on 27 games from 12:57 to 12:58 AM ET: the 16 NFL games from December 31 to January 4, the six NBA games of December 30 and the five NHL games of December 30."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Order books",
+              "Bid to offer gap (median)",
+              "Stake at the best offer (median)",
+              "Sides where $1,000 fit at the best offer",
+              "Sides where $10,000 fit in the ten best prices",
+              "Sides where $100,000 fit"
+            ],
+            "rows": [
+              [
+                "NFL",
+                "16",
+                "0.7 cents",
+                "$1,498",
+                "20 of 32",
+                "29 of 32",
+                "3 of 32"
+              ],
+              [
+                "NBA",
+                "6",
+                "0.75 cents",
+                "$1,148",
+                "6 of 12",
+                "12 of 12",
+                "9 of 12"
+              ],
+              [
+                "NHL",
+                "5",
+                "0.3 cents",
+                "$938",
+                "5 of 10",
+                "9 of 10",
+                "4 of 10"
+              ],
+              [
+                "All three",
+                "27",
+                "0.7 cents",
+                "$1,311",
+                "31 of 54",
+                "50 of 54",
+                "16 of 54"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 30, 2026 from 12:57 AM to 12:58 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Across the 27 books the two sides added up to a median 100.9% at the best offer, and to 102.2% for $10,000 a side on the 23 books where both sides fit. On 6 of the 54 sides the best offer sat below the best bid, and on one they were equal. The ladder is put together from more than one venue, so their prices can overlap."
+        }
+      ]
+    },
+    {
+      "h2": "Platform, software, app: what each word means",
+      "blocks": [
+        {
+          "p": "A sports trading platform is the market, or the layer on top of several markets, where orders meet prices. Sports trading software is the program that shows those prices and sends the order. A sports trading app is how you reach it."
+        },
+        {
+          "h3": "The Sporttrade app"
+        },
+        {
+          "p": "Sporttrade is the name many people mean when they search for a sports trading app. Its site says it has CFTC approval as a designated contract market, that it is relaunching soon, and that it is taking a waitlist."
+        },
+        {
+          "source": {
+            "text": "Sporttrade, company site, read December 30, 2026.",
+            "label": "getsporttrade.com",
+            "url": "https://www.getsporttrade.com/"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "How to choose a sports trading app",
+      "blocks": [
+        {
+          "ol": [
+            "Check that it shows an order book, not one price.",
+            "Add the two sides of a market you trade. On December 30, 2026 the 16 NFL game winners on the public board added up to a median 100.9%.",
+            "Look at the size at the price you see. At that read the best offer had a median $1,311 behind it, and less than $100 on 8 of 54 sides.",
+            "Check the way out. The bid to offer gap is what a round trip costs, so look at the bid before you buy.",
+            "Count the accounts. A single-venue app shows one book.",
+            "Read the fees in each venue's own schedule, and compare prices after them."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Sports trading terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Order book",
+                "The list of bids and offers on one outcome, with the stake at each price."
+              ],
+              [
+                "Offer",
+                "The lowest price a seller will take. You buy at it."
+              ],
+              [
+                "Bid",
+                "The highest price a buyer will pay. You sell at it."
+              ],
+              [
+                "Bid to offer gap",
+                "The offer minus the bid. The cost of buying and selling straight back."
+              ],
+              [
+                "Limit order",
+                "An order at your own price that waits in the book until someone takes it."
+              ],
+              [
+                "Trade out",
+                "Selling a position before the result, for a profit or a smaller loss."
+              ],
+              [
+                "Commission",
+                "What the platform charges per trade. TerminalUp charges 0.5% per trade."
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
 }

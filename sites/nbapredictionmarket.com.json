@@ -6,7 +6,7 @@
   "query": "nba prediction market",
   "site_name": "NBA Prediction Market",
   "title": "NBA Prediction Markets (2026): Venues, Markets and How the Prices Behave",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "published": "2026-11-18",
   "venues_title": "Where NBA contracts trade",
   "venues_intro": "All of these list NBA game winners; props, series and futures depth vary.",
@@ -40,8 +40,8 @@
     },
     {
       "id": "sporttrade",
-      "note": "NBA sides, totals and futures in cents on a state-licensed exchange.",
-      "access": "A few states"
+      "note": "A sports exchange with prices in cents. Its site says it is relaunching soon.",
+      "access": "Waitlist"
     },
     {
       "id": "robinhood_pm",
@@ -155,6 +155,210 @@
           "p": "The venues are CFTC-designated and operate nationwide. Sports contracts specifically are contested by several states; federal appeals courts have split; the CFTC is suing states to assert exclusive jurisdiction; and petitions are pending at the Supreme Court as of November 2026. A few states restrict sports contracts by court order and the venues hide those markets there. Check the venue's own state list."
         }
       ]
+    },
+    {
+      "h2": "NBA markets on the board, December 30, 2026",
+      "blocks": [
+        {
+          "p": "We read the public TerminalUp lines board on December 30, 2026 at 12:55 AM ET. It listed 56 NBA games, the last on January 12. One was already in progress. The six games tipping off that evening each had a game winner, a main spread and a main total, with 666 alternate spreads and totals between them. The other 49 games listed the game winner only."
+        },
+        {
+          "p": "Each game winner is a pair of contracts. The price in cents is the chance the market gives that team, and a winning contract pays $1. This is the order book behind each one, read from 12:57 to 12:58 AM ET."
+        },
+        {
+          "table": {
+            "head": [
+              "Game, tip-off (ET)",
+              "Best offer, cents",
+              "Both sides added",
+              "Stake at the best offer",
+              "Stake within one cent of it"
+            ],
+            "rows": [
+              [
+                "Pelicans vs. Pistons, 7:00 PM",
+                "NOP 23.2, DET 77.2",
+                "100.4%",
+                "$9.93 and $774.41",
+                "$66,239 and $78,155"
+              ],
+              [
+                "Wizards vs. Raptors, 7:30 PM",
+                "WAS 28.6, TOR 72.3",
+                "100.9%",
+                "$1.40 and $74,634.09",
+                "$83,215 and $124,004"
+              ],
+              [
+                "Celtics vs. Bulls, 8:00 PM",
+                "BOS 82.6, CHI 18.2",
+                "100.8%",
+                "$384.57 and $31.19",
+                "$70,433 and $49,164"
+              ],
+              [
+                "Knicks vs. Jazz, 9:00 PM",
+                "NYK 66.3, UTA 34.8",
+                "101.1%",
+                "$88,045.83 and $3,039.43",
+                "$119,805 and $103,468"
+              ],
+              [
+                "76ers vs. Suns, 9:00 PM",
+                "PHI 42.3, PHX 58.8",
+                "101.1%",
+                "$106,393.76 and $147.00",
+                "$124,214 and $109,390"
+              ],
+              [
+                "Rockets vs. Warriors, 10:00 PM",
+                "HOU 71.8, GSW 29.3",
+                "101.1%",
+                "$1,521.44 and $75,587.05",
+                "$94,367 and $100,239"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 30, 2026 from 12:57 AM to 12:58 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The two sides added up to a median 101.0%. A $1,000 order on each side, filled down the book, added up to a median 101.2%, and a $10,000 order to 101.6%. The gap between the best bid and the best offer was a median 0.75 cents. The stake at the very best price ran from $1.40 to $106,393.76, but every side had at least $49,164 within one cent of it. The main spreads and totals of the same games were thinner: a $10,000 order fit within the ten best prices on 1 of 24 sides, against 12 of 12 on the game winners."
+        }
+      ]
+    },
+    {
+      "h2": "Tonight against later in the week",
+      "blocks": [
+        {
+          "p": "A prediction market price is not equally good on every date. This is the game winner on every priced NBA game at the 12:55 AM ET board read, grouped by game day. At -110 on both sides a sportsbook pair adds up to 104.8%."
+        },
+        {
+          "table": {
+            "head": [
+              "Game day",
+              "Games priced",
+              "Both sides added (median)",
+              "Cost per $100 with no edge"
+            ],
+            "rows": [
+              [
+                "December 30",
+                "6",
+                "100.95%",
+                "$0.94"
+              ],
+              [
+                "December 31",
+                "9",
+                "101.4%",
+                "$1.38"
+              ],
+              [
+                "January 1",
+                "6",
+                "103.55%",
+                "$3.43"
+              ],
+              [
+                "January 2 to 5",
+                "31",
+                "109.0%",
+                "$8.26"
+              ],
+              [
+                "A -110 pair, for comparison",
+                "",
+                "104.8%",
+                "$4.55"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 30, 2026 at 12:55 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Three more games had no price on both sides. Through January 1 the market was cheaper than a sportsbook pair. From January 2 on it was more expensive. The order books showed the same slope: the December 31 game winners had a median $4,025 a side across the ten best prices, against $121,491 for December 30."
+        }
+      ]
+    },
+    {
+      "h2": "One NBA trade, start to finish",
+      "blocks": [
+        {
+          "p": "Take the Celtics against the Bulls. At 12:57 AM ET the Celtics contract was offered at 82.6 cents, with $384.57 available at that price and the next offer at 82.7 cents. A $1,000 order would have bought 1,209.76 contracts at an average of 82.66 cents. If the Celtics win, each contract pays $1: $1,209.76 back, a profit of $209.76 before commission. If they lose, the $1,000 is gone."
+        },
+        {
+          "p": "The position can be sold before the game ends. The best bid at the same read was 82.0 cents. Selling all 1,209.76 contracts straight back into the bids would have returned $982.41, a cost of $17.59 for the round trip. That gap is what trading in and out costs."
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 30, 2026 from 12:57 AM to 12:58 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Comparing NBA prediction market sites",
+      "blocks": [
+        {
+          "p": "The table below lists where NBA contracts trade. Compare the same contract at the same moment, at your stake, after fees. One change to that table: Sporttrade's site says it is CFTC-regulated and relaunching soon, and it is taking a waitlist."
+        },
+        {
+          "source": {
+            "text": "Sporttrade, company site, read December 30, 2026.",
+            "label": "getsporttrade.com",
+            "url": "https://www.getsporttrade.com/"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "NBA prediction market terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Contract",
+                "A yes or no position on one outcome. It pays $1 if the outcome happens and nothing if it does not."
+              ],
+              [
+                "Bid and offer",
+                "The bid is the highest price a buyer will pay. The offer is the lowest price a seller will take."
+              ],
+              [
+                "Bid to offer gap",
+                "The offer minus the bid. It is the cost of buying and selling straight back."
+              ],
+              [
+                "Game winner",
+                "The contract on which team wins the game. Sportsbooks call it the moneyline."
+              ],
+              [
+                "Alternate line",
+                "A spread or total at a different number from the main one, each with its own contract."
+              ]
+            ]
+          }
+        }
+      ]
     }
   ],
   "takeaways": [
@@ -191,6 +395,22 @@
     {
       "q": "Is an NBA prediction market cheaper than a sportsbook?",
       "a": "On liquid games, usually, by one to three points. On thin midweek slates a market's spread can widen past the book's margin. Compare the two before trading."
+    },
+    {
+      "q": "What are NBA betting markets?",
+      "a": "NBA betting markets are the separate outcomes you can bet or trade on in one game: the game winner, the point spread and the total points, plus alternate spreads and totals. On December 30, 2026 the TerminalUp lines board listed all three for each of that night's six games, with 666 alternate lines between them."
+    },
+    {
+      "q": "What are the best NBA prediction market sites?",
+      "a": "The best NBA prediction market site for a game is the one with the lowest price on your side after fees and enough size behind it, and that changes from game to game. Kalshi, Polymarket and Novig all list NBA game winners. On December 30, 2026 the best prices on six game winners added up to a median 101.0%, against 104.8% for a -110 pair."
+    },
+    {
+      "q": "How do people use prediction markets to bet on the NBA?",
+      "a": "People use prediction markets to bet on the NBA by buying a contract on an outcome, such as a team to win, at a price in cents that pays $1 if it happens. On December 30, 2026 a Celtics contract was offered at 82.6 cents, so $1,000 bought about 1,210 contracts and stood to make about $210 if Boston won."
+    },
+    {
+      "q": "How does an NBA prediction market trade work?",
+      "a": "An NBA prediction market trade is a buy or a sell of a contract, matched against another trader's order in the order book. On the six game winners of December 30, 2026 the gap between the two was a median 0.75 cents."
     }
   ],
   "related": [
@@ -214,5 +434,32 @@
     "favicon": "square",
     "label": 2,
     "footer": 3
-  }
+  },
+  "steps_title": "How to trade an NBA prediction market, step by step",
+  "steps": [
+    {
+      "name": "Pick the game and the market",
+      "text": "Choose the game winner, the spread or the total. On December 30, 2026 the game winner was the market with the size."
+    },
+    {
+      "name": "Read the price as a chance",
+      "text": "A contract offered at 82.6 cents says the market gives that team an 82.6% chance. It pays $1 if the team wins."
+    },
+    {
+      "name": "Add the two sides",
+      "text": "Add the offer on both teams. The part over 100 is what the pair costs. The six games of December 30 added up to a median 101.0%."
+    },
+    {
+      "name": "Look down the order book",
+      "text": "The best price may have a few dollars behind it. Check the stake at that price and within a cent of it."
+    },
+    {
+      "name": "Place the order",
+      "text": "Take the offer, or leave a limit order at your own price and wait for a seller."
+    },
+    {
+      "name": "Hold or sell",
+      "text": "Hold to the final buzzer for $1 or nothing, or sell to the best bid before then."
+    }
+  ]
 }
