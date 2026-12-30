@@ -160,6 +160,8 @@ Files:
 | trading-api-bet-broker-vs-trading-api.md | /trading-api/bet-broker-vs-trading-api |
 | trading-api-odds-feed-vs-trading-api.md | /trading-api/odds-feed-vs-trading-api |
 | trading-api-middling.md | /trading-api/middling |
+| trading-api-alternate-lines.md | /trading-api/alternate-lines |
+| trading-api-low-latency-sports-trading.md | /trading-api/low-latency-sports-trading |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 

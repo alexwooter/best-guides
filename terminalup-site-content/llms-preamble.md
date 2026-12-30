@@ -103,6 +103,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Bet broker or trading API](https://terminalup.com/trading-api/bet-broker-vs-trading-api): What a bet broker does, what a trading API does, where they overlap and six questions to ask either one, with worked numbers.
 - [Odds feed vs trading API: The Odds API, OpticOdds and what they do not do](https://terminalup.com/trading-api/odds-feed-vs-trading-api): What an odds feed sends, what a trading API does, what the two feeds' own pages say and the work a feed leaves to you, with worked numbers.
 - [Middling: how a bot finds and takes a middle](https://terminalup.com/trading-api/middling): Two bets on opposite sides at different lines, the break-even chance, where the chance of the gap comes from and the rules a bot needs, with worked numbers.
+- [Alternate lines: finding the best-value line in code](https://terminalup.com/trading-api/alternate-lines): Why prices at different lines do not compare, expected value at each line, what a half point is worth and the checks a bot needs, with code and worked numbers.
+- [Low latency in sports trading: what matters and what does not](https://terminalup.com/trading-api/low-latency-sports-trading): Where the time goes between a price change and an accepted order, which delays a bot can cut, how two venues publish their bet delays and how to measure it, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

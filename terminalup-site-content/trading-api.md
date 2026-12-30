@@ -132,6 +132,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Bet broker or trading API](/trading-api/bet-broker-vs-trading-api)
 - [Odds feed vs trading API: The Odds API, OpticOdds and what they do not do](/trading-api/odds-feed-vs-trading-api)
 - [Middling: how a bot finds and takes a middle](/trading-api/middling)
+- [Alternate lines: finding the best-value line in code](/trading-api/alternate-lines)
+- [Low latency in sports trading: what matters and what does not](/trading-api/low-latency-sports-trading)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ
