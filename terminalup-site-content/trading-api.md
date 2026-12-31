@@ -134,6 +134,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Middling: how a bot finds and takes a middle](/trading-api/middling)
 - [Alternate lines: finding the best-value line in code](/trading-api/alternate-lines)
 - [Low latency in sports trading: what matters and what does not](/trading-api/low-latency-sports-trading)
+- [API security for trading bots: keys, wallets and logs](/trading-api/trading-bot-api-security)
+- [Backtesting a betting model against closing prices](/trading-api/backtesting-a-betting-model)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

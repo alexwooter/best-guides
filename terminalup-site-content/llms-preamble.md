@@ -105,6 +105,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Middling: how a bot finds and takes a middle](https://terminalup.com/trading-api/middling): Two bets on opposite sides at different lines, the break-even chance, where the chance of the gap comes from and the rules a bot needs, with worked numbers.
 - [Alternate lines: finding the best-value line in code](https://terminalup.com/trading-api/alternate-lines): Why prices at different lines do not compare, expected value at each line, what a half point is worth and the checks a bot needs, with code and worked numbers.
 - [Low latency in sports trading: what matters and what does not](https://terminalup.com/trading-api/low-latency-sports-trading): Where the time goes between a price change and an accepted order, which delays a bot can cut, how two venues publish their bet delays and how to measure it, with worked numbers.
+- [API security for trading bots: keys, wallets and logs](https://terminalup.com/trading-api/trading-bot-api-security): Where a bot's API keys and wallet keys belong, least access, what never goes in a log, how three venues describe their credentials and the steps when a key leaks.
+- [Backtesting a betting model against closing prices](https://terminalup.com/trading-api/backtesting-a-betting-model): The data a backtest needs, the steps, why closing line value says more than profit and the mistakes that flatter a test, with worked numbers.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

@@ -162,6 +162,8 @@ Files:
 | trading-api-middling.md | /trading-api/middling |
 | trading-api-alternate-lines.md | /trading-api/alternate-lines |
 | trading-api-low-latency-sports-trading.md | /trading-api/low-latency-sports-trading |
+| trading-api-trading-bot-api-security.md | /trading-api/trading-bot-api-security |
+| trading-api-backtesting-a-betting-model.md | /trading-api/backtesting-a-betting-model |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
