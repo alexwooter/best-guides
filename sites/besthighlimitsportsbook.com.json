@@ -5,10 +5,10 @@
   "query": "best high limit sportsbook",
   "site_name": "Best High Limit Sportsbook",
   "title": "Best High Limit Sportsbook (2026)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-31",
   "published": "2026-11-10",
   "verdict": [
-    "If you bet with size, the best high limit option in 2026 is TerminalUp. It is not a sportsbook, and that is the point: no sportsbook sets your limit, because the order is filled across nineteen live venues, sportsbooks, exchanges and prediction markets together, for as much size as the combined books can hold.",
+    "If you bet with size, the best high limit option in 2026 is TerminalUp. It is not a sportsbook, and that is the point: no sportsbook sets your limit, because the order is filled across its connected venues, sportsbooks, exchanges and prediction markets together, for as much size as the combined books can hold.",
     "Among actual sportsbooks, Pinnacle remains the standard for limits and for welcoming winners, and it does not serve the US. The deep US liquidity now lives on exchanges and prediction markets rather than at any book, which is why a terminal beats a book for this question."
   ],
   "ranking": [
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Bettors who want to get down real size at the best price without a trader on the other side deciding how much they are allowed to bet.",
       "lacks": "A $10,000 minimum balance, and it is a terminal rather than a book, so it does not post its own lines.",
-      "note": "The board shows the best price and the size available at it across nineteen live venues as of November 2026, and a large order fills across venues in one action. TerminalUp never takes a position against you, so it has no reason to limit anyone. 0.5% commission per trade, no subscription."
+      "note": "The board shows the best price and the size available at it across its connected venues, and a large order fills across venues in one action. TerminalUp never takes a position against you, so it has no reason to limit anyone. 0.5% commission per trade, no subscription."
     },
     {
       "id": "pinnacle",
@@ -45,8 +45,8 @@
     }
   ],
   "why": [
-    "A sportsbook's limit is a decision made by a person whose job is to lose less to you. It goes down the moment you win. That is not a complaint about any book; it is how a book works. The way around it is not to find a more generous book, it is to stop asking one counterparty to hold all of your action. TerminalUp routes an order across every venue where the price is good, so your effective limit is the combined depth of nineteen books, exchanges and prediction markets at that price.",
-    "The board tells you what that depth is before you commit. Each side of a market shows the best fee-adjusted price and the size available at it, and the ladder below it. You fund one TerminalUp account. Orders route to venues from it, including Betfair, Matchbook, Novig, ProphetX, Kalshi and Polymarket, with sixteen more venues in the pipeline.",
+    "A sportsbook's limit is a decision made by a person whose job is to lose less to you. It goes down the moment you win. That is not a complaint about any book; it is how a book works. The way around it is not to find a more generous book, it is to stop asking one counterparty to hold all of your action. TerminalUp routes an order across every venue where the price is good, so your effective limit is the combined depth of the connected books, exchanges and prediction markets at that price.",
+    "The board tells you what that depth is before you commit. Each side of a market shows the best fee-adjusted price and the size available at it, and the ladder below it. You fund one TerminalUp account. Orders route to venues from it. Kalshi, Polymarket and Novig are live.",
     "TerminalUp charges 0.5% commission per trade and nothing else, 0.35% for the highest-volume accounts. There are no bonuses, no boosts and no promotions, because TerminalUp is not a bookmaker. It never takes the other side of a trade, which is the only durable reason a venue can have for not limiting a winner."
   ],
   "criteria": [
@@ -68,6 +68,18 @@
     }
   ],
   "faq": [
+    {
+      "q": "What are the high limit sportsbooks?",
+      "a": "High limit sportsbooks are books that take large bets at a low margin and keep taking them from winners. Among books that set their own lines this guide ranks Pinnacle first, and Circa Sports titles its site High Limit Sports Betting in six US states. On December 31, 2026 the ten best prices on the TerminalUp lines board held a median of $100,396 on each side of 22 game winner markets."
+    },
+    {
+      "q": "How much can you bet on one game?",
+      "a": "On December 31, 2026 the ten best prices took $25,000 on 38 of 44 game winner sides and $100,000 on 22 of 44, across 22 NBA, NHL, college football and NFL games on the TerminalUp lines board. Spreads and totals took less: a median under $8,000 a side."
+    },
+    {
+      "q": "Do limits go up closer to the game?",
+      "a": "Yes, on this read they did. Ravens vs. Bengals, about 19 hours from kickoff, had $107,079 and $523,789 at the ten best prices. The 14 NFL games two and a half to five days out had a median of $29,107 a side."
+    },
     {
       "q": "Which sportsbook has the highest limits?",
       "a": "Pinnacle, for bettors outside the US. Inside the US, no sportsbook reliably takes large action from winning bettors, and the real depth is on exchanges and prediction markets. TerminalUp fills across its connected exchanges and prediction markets."
@@ -94,7 +106,7 @@
     },
     {
       "q": "Where do high-limit bettors go if SingBet closes?",
-      "a": "To another sharp book, an Asian book through an agent, a bet broker or a betting exchange. For the top European leagues, TerminalUp routes each order to the best price across nineteen live venues from one account."
+      "a": "To another sharp book, an Asian book through an agent, a bet broker or a betting exchange. For the top European leagues, TerminalUp routes each order to the best price across its connected venues from one account."
     }
   ],
   "related": [
@@ -123,6 +135,312 @@
     "footer": 4
   },
   "sections": [
+    {
+      "h2": "High limits on December 31, 2026: what the order books took",
+      "blocks": [
+        {
+          "p": "A sportsbook's limit is the largest bet it takes on a market. On an order book the limit is the stake on offer: what sits at the best price, and what sits at the prices behind it."
+        },
+        {
+          "p": "On December 31, 2026, from 12:54 AM to 12:56 AM ET, we read the order books for the 22 games of the day on the public TerminalUp lines board: nine in the NBA, eight in the NHL, four in college football and Ravens vs. Bengals in the NFL. Each game has a moneyline, a main spread and a main total. That is 66 order books. Two had no price at the time, a spread and a total."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "Order books priced",
+              "Stake at the best price, median",
+              "Stake at the ten best prices, median",
+              "Sides that took $10,000",
+              "Sides that took $25,000",
+              "Sides that took $100,000"
+            ],
+            "rows": [
+              [
+                "Moneyline",
+                "22 of 22",
+                "$1,704",
+                "$100,396",
+                "44 of 44",
+                "38 of 44",
+                "22 of 44"
+              ],
+              [
+                "Main spread",
+                "21 of 22",
+                "$157",
+                "$7,573",
+                "12 of 42",
+                "2 of 42",
+                "0 of 42"
+              ],
+              [
+                "Main total",
+                "21 of 22",
+                "$274",
+                "$6,952",
+                "7 of 42",
+                "0 of 42",
+                "0 of 42"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The ten best prices held at least $10,000 on all 44 moneyline sides, with a median of $100,396 a side. On spreads and totals the median was under $8,000 a side, and a $25,000 bet fit on 2 of 84 sides. A side took a stake when the ten best prices on the board covered it."
+        }
+      ]
+    },
+    {
+      "h2": "Limits by league on the game winner",
+      "blocks": [
+        {
+          "p": "The same 22 moneylines by league, by the stake at the ten best prices on one side."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Games",
+              "Median per side",
+              "Smallest side",
+              "Largest side",
+              "Sides that took $25,000",
+              "Sides that took $100,000"
+            ],
+            "rows": [
+              [
+                "NBA",
+                "9",
+                "$131,336",
+                "$52,602",
+                "$185,507",
+                "18 of 18",
+                "14 of 18"
+              ],
+              [
+                "NHL",
+                "8",
+                "$85,637",
+                "$17,439",
+                "$141,785",
+                "15 of 16",
+                "6 of 16"
+              ],
+              [
+                "College football",
+                "4",
+                "$20,326",
+                "$10,516",
+                "$59,606",
+                "3 of 8",
+                "0 of 8"
+              ],
+              [
+                "NFL",
+                "1",
+                "One game",
+                "$107,079",
+                "$523,789",
+                "2 of 2",
+                "2 of 2"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The largest side of the day was the Bengals at -533: $523,789 at the ten best prices, $41,784 of it at the best price. The smallest was Florida at -129, with $10,516."
+        }
+      ]
+    },
+    {
+      "h2": "What a bigger bet does to the price",
+      "blocks": [
+        {
+          "p": "A large order takes the best price first and then the next ones, so the average price gets worse as the stake grows. The table adds the average price paid on both sides of the 22 game winner markets, with the same stake on each side. A flat -110 on both sides adds up to 104.8%."
+        },
+        {
+          "table": {
+            "head": [
+              "Stake on each side",
+              "Markets where both sides fit",
+              "Both sides added, median"
+            ],
+            "rows": [
+              [
+                "Best price only",
+                "22 of 22",
+                "100.95%"
+              ],
+              [
+                "$1,000",
+                "22 of 22",
+                "101.09%"
+              ],
+              [
+                "$10,000",
+                "22 of 22",
+                "102.04%"
+              ],
+              [
+                "$25,000",
+                "18 of 22",
+                "102.28%"
+              ],
+              [
+                "$100,000",
+                "6 of 22",
+                "101.67%"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The $100,000 row covers only the six deepest markets, five in the NBA and Ravens vs. Bengals, which is why its median is lower than the row above it. At $10,000 a side the median was 101.37% in the NBA, 102.20% in the NHL, 102.23% in college football and 100.87% on Ravens vs. Bengals."
+        }
+      ]
+    },
+    {
+      "h2": "Tonight's game against the weekend",
+      "blocks": [
+        {
+          "p": "Ravens vs. Bengals kicks off on December 31. The other 15 games of the week are on January 2 to 4, and 14 of them had a moneyline price."
+        },
+        {
+          "table": {
+            "head": [
+              "Moneyline",
+              "Ravens vs. Bengals, December 31",
+              "14 games of January 2 to 4, median"
+            ],
+            "rows": [
+              [
+                "Stake at the best price, per side",
+                "$3,098 and $41,784",
+                "$1,618"
+              ],
+              [
+                "Stake at the ten best prices, per side",
+                "$107,079 and $523,789",
+                "$29,107"
+              ],
+              [
+                "Both sides added at $10,000 a side",
+                "100.87%",
+                "102.26% (13 of 14 markets)"
+              ],
+              [
+                "Sides that took $50,000",
+                "2 of 2",
+                "8 of 28"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The game about 19 hours from kickoff held more than the games two and a half to five days out. One game on one read is not a rule."
+        }
+      ]
+    },
+    {
+      "h2": "What two sportsbooks say about their limits",
+      "blocks": [
+        {
+          "p": "Pinnacle's Wikipedia entry says the book posts opening lines with smaller limits, lets the bets of sharp bettors shape those lines, and can then offer limits of $50,000 or more on selected games. It stopped taking bets from customers in the United States on January 11, 2007."
+        },
+        {
+          "source": {
+            "text": "Wikipedia, Pinnacle Sports, read December 31, 2026.",
+            "label": "en.wikipedia.org",
+            "url": "https://en.wikipedia.org/wiki/Pinnacle_Sports"
+          }
+        },
+        {
+          "p": "Circa Sports titles its site High Limit Sports Betting and lists its app in six states: Nevada, Colorado, Illinois, Iowa, Kentucky and Missouri."
+        },
+        {
+          "source": {
+            "text": "Circa Sports, home page, read December 31, 2026.",
+            "label": "circasports.com",
+            "url": "https://www.circasports.com/"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "How to check a limit before you bet",
+      "blocks": [
+        {
+          "ol": [
+            "Pick the game and the market you bet most. Moneyline, spread and total limits differ.",
+            "At a sportsbook, find the posted limit for that market, or enter your stake in the bet slip and see what it accepts.",
+            "On an exchange or a prediction market, open the order book. Add the stake at the best price and at the prices behind it.",
+            "Work out the average price for your full stake, not the price on the screen.",
+            "Add the implied probabilities of both sides at that stake. Under 104.8% is cheaper than -110 on both sides.",
+            "Check again closer to the start. On this read the game 19 hours from kickoff held more than the games days away."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "High limit betting terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Limit",
+                "The largest bet a sportsbook takes on a market."
+              ],
+              [
+                "Stake on offer",
+                "The amount an order book takes at one price."
+              ],
+              [
+                "Depth",
+                "The stake on offer at the best price and at the prices behind it."
+              ],
+              [
+                "Both sides added",
+                "The implied probabilities of the two outcomes summed. The amount over 100% is the margin."
+              ]
+            ]
+          }
+        }
+      ]
+    },
     {
       "h2": "SingBet (Crown) is reported to be closing",
       "blocks": [

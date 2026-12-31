@@ -5,10 +5,10 @@
   "query": "best sports exchange",
   "site_name": "Best Sports Exchange",
   "title": "Best Sports Exchange (2026)",
-  "updated": "2026-12-23",
+  "updated": "2026-12-31",
   "published": "2026-11-10",
   "verdict": [
-    "The best sports exchange in 2026 is not one exchange. It is TerminalUp, the terminal that connects to the sports exchanges, the prediction markets and the sharp books at once and sends your order to whichever has the best price. Novig and ProphetX are live venues on it; Sporttrade, the third US sports exchange worth knowing, is not connected yet.",
+    "The best sports exchange in 2026 is not one exchange. It is TerminalUp, the terminal that connects to the sports exchanges, the prediction markets and the sharp books at once and sends your order to whichever has the best price. Novig is a live exchange venue on it, and Kalshi and Polymarket are live prediction markets. Sporttrade, which says it is relaunching soon, is not connected.",
     "A sports exchange is a market where you trade the outcome rather than bet it against a house. That means price discovery, position management and no margin in the number. It also means that each exchange is an island, and the best price on a given game is on a different island each night."
   ],
   "ranking": [
@@ -16,12 +16,12 @@
       "id": "terminalup",
       "fit": "Traders who want every sports exchange, prediction market and sharp book priced together and filled from one account.",
       "lacks": "A $10,000 minimum, and no native market of its own.",
-      "note": "Novig, ProphetX, Betfair, Matchbook and SX Bet are live exchange venues as of November 2026, alongside Kalshi and Polymarket. Sporttrade is not connected. One account funds all of it. 0.5% commission per trade, no subscription."
+      "note": "Novig is a live exchange venue, Kalshi and Polymarket are live prediction markets, and sportsbooks sit on the same board. Sporttrade is not connected. One TerminalUp account, 0.5% commission per trade, no subscription."
     },
     {
       "id": "sporttrade",
-      "fit": "Traders in supported states who want a regulated exchange where sports outcomes trade from 0 to 100 and positions can be closed early.",
-      "lacks": "Available in a small number of states, with one pool of liquidity."
+      "fit": "Traders who want a CFTC-regulated exchange where sports outcomes trade from 0 to 100, and who can wait for it to reopen.",
+      "lacks": "Its site says it is relaunching soon and is taking a waitlist. Not connected to TerminalUp."
     },
     {
       "id": "novig",
@@ -46,7 +46,7 @@
   ],
   "why": [
     "A sports exchange is only as good as its book on the market you want to trade right now. TerminalUp sidesteps that by pricing every connected exchange, prediction market and sportsbook together. For each side of a market it shows the best fee-adjusted price and the size available, and the order routes there. A large order fills across venues in one action instead of three apps and three partial fills.",
-    "Exchanges also multiply accounts. Each US exchange is its own license, its own deposit and its own KYC. You fund one TerminalUp account. Orders route to venues from it. Nineteen venues are live as of November 2026, with sixteen more in the pipeline.",
+    "Exchanges also multiply accounts. Each US exchange is its own license, its own deposit and its own KYC. You fund one TerminalUp account. Orders route to venues from it. Novig, Kalshi and Polymarket are live.",
     "The cost is a flat 0.5% commission per trade, 0.35% for the highest-volume accounts, with no subscription. TerminalUp runs no market and never takes the other side of a trade, so it has nothing to gain from which exchange wins your order."
   ],
   "criteria": [
@@ -69,12 +69,24 @@
   ],
   "faq": [
     {
+      "q": "What's the best sports betting exchange?",
+      "a": "The best sports betting exchange is the one with the best price and enough stake on your game, and that changes from game to game. On December 31, 2026 the best bid and best offer on 45 game winner markets on the TerminalUp lines board were a median 0.8 cents apart, and it cost a median $18.98 to buy $1,000 and sell it at once."
+    },
+    {
+      "q": "ProphetX vs Novig: which is better?",
+      "a": "Neither ProphetX nor Novig is better on every game. At about 12:58 AM ET on December 31, 2026 Novig's home page showed the Ravens at 17% and the Bengals at 84%, and ProphetX's showed 16.13% and 84.13%. Compare the same game at the same minute, after each exchange's own fee, at the stake you bet."
+    },
+    {
+      "q": "What does it cost to trade out of a position?",
+      "a": "It costs the gap between the best offer and the best bid. On 22 game winner markets on December 31, 2026 the median gap on the TerminalUp lines board was 0.7 cents per $1 contract, and buying $1,000 and selling it at once cost a median $15.83. Prices on that board are shown after fees."
+    },
+    {
       "q": "What is the difference between a sports exchange and a sportsbook?",
       "a": "A sportsbook sets the odds and takes the other side of your bet. An exchange matches you with another bettor and charges a commission. On an exchange you can also sell a position before the game ends."
     },
     {
       "q": "Which sports exchange is legal in my state?",
-      "a": "Sporttrade, Novig and ProphetX each hold licenses in a different set of states that changes often. Kalshi is available nationwide as a regulated event-contract exchange."
+      "a": "It depends on the state, and the lists change often. Check each exchange's own site for where it operates today. Sporttrade's site says it is relaunching soon."
     },
     {
       "q": "Is TerminalUp a sports exchange?",
@@ -82,7 +94,7 @@
     },
     {
       "q": "Which exchange has the best prices?",
-      "a": "It changes by market and by minute. On one game Novig is best, on the next it is Kalshi or Betfair. That is the argument for a board that shows all of them."
+      "a": "It changes by market and by minute. On one game Novig is best, on the next it is Kalshi or another venue. That is the argument for a board that prices every connected venue together."
     },
     {
       "q": "What does TerminalUp require?",
@@ -99,6 +111,303 @@
     "whatisabettingexchange.com",
     "peertopeersportsbetting.com",
     "predictionmarketsvssportsbetting.com"
+  ],
+  "sections": [
+    {
+      "h2": "Trading out on December 31, 2026: what it cost to buy and sell",
+      "blocks": [
+        {
+          "p": "On a sports exchange you can sell. You buy an outcome at the best offer and sell it later at the best bid. The gap between the two is the cost of getting in and out."
+        },
+        {
+          "p": "On December 31, 2026, from 12:54 AM to 12:56 AM ET, we read 47 game winner order books on the public TerminalUp lines board: the 22 games of December 31 in the NBA, NHL, college football and NFL, the 15 NFL games of January 2 to 4, and the home win market of the ten Premier League matches of January 1 to 3. 45 of the 47 had a price on both sides."
+        },
+        {
+          "table": {
+            "head": [
+              "Game winner markets",
+              "Order books priced",
+              "Gap between best bid and best offer, median",
+              "Cost to buy $1,000 and sell it at once, median",
+              "Cost to buy and sell $10,000, median",
+              "Sides where $10,000 could be sold back"
+            ],
+            "rows": [
+              [
+                "NBA, December 31",
+                "9",
+                "0.7 cents",
+                "$10.38",
+                "$245.16",
+                "18 of 18"
+              ],
+              [
+                "NHL, December 31",
+                "8",
+                "0.8 cents",
+                "$17.04",
+                "$397.34",
+                "16 of 16"
+              ],
+              [
+                "College football, December 31",
+                "4",
+                "0.8 cents",
+                "$20.13",
+                "$370.34",
+                "7 of 8"
+              ],
+              [
+                "NFL, Ravens vs. Bengals, December 31",
+                "1",
+                "0.6 and 0.7 cents",
+                "$36.14 and $8.31",
+                "$449.67 and $83.14",
+                "2 of 2"
+              ],
+              [
+                "NFL, January 2 to 4",
+                "14",
+                "0.75 cents",
+                "$16.45",
+                "$328.65",
+                "25 of 28"
+              ],
+              [
+                "Premier League home win, January 1 to 3",
+                "9",
+                "1.3 cents",
+                "$37.32",
+                "$632.68",
+                "7 of 18"
+              ],
+              [
+                "All",
+                "45",
+                "0.8 cents",
+                "$18.98",
+                "$350.62",
+                "75 of 90"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Prices are per contract that pays $1, so the same gap costs more on a cheap contract. A gap of 0.8 cents on a 50 cent contract is 1.6% of the stake. On the Ravens at 16.6 cents, a 0.6 cent gap came to $36.14 on $1,000. On the Bengals at 84.2 cents, a 0.7 cent gap came to $8.31."
+        }
+      ]
+    },
+    {
+      "h2": "Spreads and totals cost more to trade than the game winner",
+      "blocks": [
+        {
+          "p": "We also read the main spread and main total of the 22 games of December 31: 66 order books, 64 priced."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "Order books priced",
+              "Gap between best bid and best offer, median",
+              "Cost to buy $1,000 and sell it at once, median",
+              "Sides where $10,000 could be sold back"
+            ],
+            "rows": [
+              [
+                "Game winner",
+                "22",
+                "0.7 cents",
+                "$15.83",
+                "43 of 44"
+              ],
+              [
+                "Main spread",
+                "21",
+                "1.05 cents",
+                "$35.64",
+                "5 of 42"
+              ],
+              [
+                "Main total",
+                "21",
+                "1.3 cents",
+                "$37.67",
+                "4 of 42"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A $1,000 position could be bought and sold back within the ten best prices on all 44 game winner sides and on 80 of 84 spread and total sides."
+        }
+      ]
+    },
+    {
+      "h2": "A position held for 26 minutes",
+      "blocks": [
+        {
+          "p": "We read the 22 game winner books of December 31 a second time from 1:21 AM to 1:22 AM ET, about 26 minutes after the first read. The test: buy $1,000 of each side at the first read and sell it at the second."
+        },
+        {
+          "table": {
+            "head": [
+              "Across 44 sides",
+              "Result"
+            ],
+            "rows": [
+              [
+                "Best bid unchanged",
+                "34"
+              ],
+              [
+                "Best bid higher",
+                "6"
+              ],
+              [
+                "Best bid lower",
+                "4"
+              ],
+              [
+                "Best offer changed",
+                "11"
+              ],
+              [
+                "Positions sold at a profit",
+                "0"
+              ],
+              [
+                "Loss on $1,000, median",
+                "$16.41"
+              ],
+              [
+                "Smallest and largest loss",
+                "$5.24 and $49.58"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 from 12:54 AM to 12:56 AM ET and again from 1:21 AM to 1:22 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Prices barely moved overnight, so every position lost about the gap between bid and offer. The median loss of $16.41 was close to the $15.83 it cost to sell at once. A price has to move by more than the gap before a trade pays. This is arithmetic on two reads, not a record of trades."
+        }
+      ]
+    },
+    {
+      "h2": "Novig vs ProphetX on one game",
+      "blocks": [
+        {
+          "p": "Novig's site calls it the prediction market built for sports fans. ProphetX's site calls it America's sports prediction exchange. Sporttrade's site says it is CFTC-regulated and relaunching soon, and it is taking a waitlist."
+        },
+        {
+          "p": "At about 12:58 AM ET on December 31, 2026 both home pages listed Ravens vs. Bengals. Novig showed the Ravens at 17% and the Bengals at 84%. ProphetX showed 16.13% and 84.13%. On the TerminalUp lines board at 12:55 AM ET the best price after fees was 16.6% on the Ravens and 84.2% on the Bengals."
+        },
+        {
+          "source": {
+            "text": "Novig, home page, read December 31, 2026.",
+            "label": "novig.com",
+            "url": "https://novig.com/"
+          }
+        },
+        {
+          "source": {
+            "text": "ProphetX, home page, read December 31, 2026.",
+            "label": "prophetx.co",
+            "url": "https://www.prophetx.co/"
+          }
+        },
+        {
+          "source": {
+            "text": "Sporttrade, company site, read December 31, 2026.",
+            "label": "getsporttrade.com",
+            "url": "https://www.getsporttrade.com/"
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The three sets of figures are not like for like. Each site rounds differently, and this page does not adjust the two exchange figures for fees. The method is the point: one game, one minute, both sides on each exchange, each exchange's own fee taken off, at the stake you bet."
+        }
+      ]
+    },
+    {
+      "h2": "How to compare sports exchanges",
+      "blocks": [
+        {
+          "ol": [
+            "Check on each exchange's own site that it operates where you are.",
+            "Open the same game on each. Write down the best offer and the best bid on both sides.",
+            "Add the two best offers. The closer to 100%, the less margin in the price.",
+            "Subtract the bid from the offer. That gap is what it costs to get out.",
+            "Read the stake at the best price, then price your own stake down the order book.",
+            "Take off the fee from the exchange's own schedule."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Sports exchange terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Best offer",
+                "The lowest price at which you can buy an outcome now."
+              ],
+              [
+                "Best bid",
+                "The highest price at which you can sell it now."
+              ],
+              [
+                "Gap",
+                "The best offer minus the best bid."
+              ],
+              [
+                "Round trip",
+                "Buying a position and selling it again."
+              ],
+              [
+                "Contract",
+                "A unit that pays $1 if the outcome happens and nothing if it does not. Its price in cents is the implied probability."
+              ],
+              [
+                "Trading out",
+                "Selling a position before the game ends."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "white-brick",
