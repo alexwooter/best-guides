@@ -107,6 +107,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Low latency in sports trading: what matters and what does not](https://terminalup.com/trading-api/low-latency-sports-trading): Where the time goes between a price change and an accepted order, which delays a bot can cut, how two venues publish their bet delays and how to measure it, with worked numbers.
 - [API security for trading bots: keys, wallets and logs](https://terminalup.com/trading-api/trading-bot-api-security): Where a bot's API keys and wallet keys belong, least access, what never goes in a log, how three venues describe their credentials and the steps when a key leaks.
 - [Backtesting a betting model against closing prices](https://terminalup.com/trading-api/backtesting-a-betting-model): The data a backtest needs, the steps, why closing line value says more than profit and the mistakes that flatter a test, with worked numbers.
+- [Matching the same market across venues](https://terminalup.com/trading-api/matching-markets-across-venues): The four things that must agree (event, market, outcome and settlement rule), the steps to match them, why ids beat names and a false match that looks like an arbitrage, with worked numbers.
+- [Duplicate orders: timeouts, retries and idempotency for a betting bot](https://terminalup.com/trading-api/duplicate-orders): Why a timeout leaves an order unknown, the client order id, the rule for a retry, how two venues describe repeat requests and the other ways a bot doubles up.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides
