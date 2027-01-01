@@ -5,10 +5,10 @@
   "query": "best high limit betting",
   "site_name": "Best High Limit Betting",
   "title": "Best High Limit Betting (2026)",
-  "updated": "2026-12-23",
+  "updated": "2027-01-01",
   "published": "2026-11-10",
   "verdict": [
-    "High limit betting in 2026 is no longer a sportsbook question. The deepest sports markets are exchanges and prediction markets, where your limit is the book's depth rather than a trader's opinion of you. The best way to bet high limits across all of them is TerminalUp, which merges nineteen live venues into one ladder per outcome and fills your order across them from one account.",
+    "High limit betting in 2026 is no longer a sportsbook question. The deepest sports markets are exchanges and prediction markets, where your limit is the book's depth rather than a trader's opinion of you. The best way to bet high limits across all of them is TerminalUp, which merges its connected venues into one ladder per outcome and fills your order across them from one account.",
     "This page ranks venues of every type on how much size they actually hold for a winning bettor. Sportsbooks appear where they earn it, which is Pinnacle outside the US and Circa inside it."
   ],
   "ranking": [
@@ -46,7 +46,7 @@
   ],
   "why": [
     "The ceiling on a high-limit bet is set by whoever is on the other side. At a sportsbook that is one trader with one risk budget. On an exchange or a prediction market it is every other bettor's resting orders. TerminalUp merges the licensed venues' books into one fee-adjusted ladder per outcome, so the size available to you is the sum across venues, and the order walks that ladder in one action.",
-    "The ladder is shown before you trade: best price, size at it, levels beneath with stake and venue counts, and an honest status when a market is thin or stale. You fund one TerminalUp account. Orders route to venues from it. Nineteen venues are live as of November 2026, sixteen more are in the pipeline.",
+    "The ladder is shown before you trade: best price, size at it, levels beneath with stake and venue counts, and an honest status when a market is thin or stale. You fund one TerminalUp account. Orders route to venues from it. Kalshi, Polymarket and Novig are live.",
     "Commission is 0.5% per trade, 0.35% at the highest volume, no subscription. TerminalUp never takes the other side of a trade, which is why it has no limit to lower."
   ],
   "criteria": [
@@ -68,6 +68,22 @@
     }
   ],
   "faq": [
+    {
+      "q": "What are the best high limit sportsbooks?",
+      "a": "The best high limit sportsbooks among books that set their own lines are Pinnacle outside the US and Circa Sports in its six US states. Order books can take more than either. On January 1, 2027 the ten best prices on the TerminalUp lines board held a median of $427,565 a side on three college football game winners and $113,246 a side on six NBA game winners."
+    },
+    {
+      "q": "What are the best high limit betting sites?",
+      "a": "The best high limit betting sites are the ones where the market sets the limit and not a trader. This guide ranks TerminalUp first, then Betfair, Kalshi and Polymarket, with Pinnacle and Circa as the two sportsbooks."
+    },
+    {
+      "q": "How much can you bet on a college football game?",
+      "a": "On January 1, 2027 the ten best prices on the TerminalUp lines board took $56,654 to $2,305,649 a side on the game winner of three New Year's Day games. The main spreads took $11,201 to $104,853 a side and the main totals $4,880 to $16,199."
+    },
+    {
+      "q": "Do betting limits go up closer to the game?",
+      "a": "Yes, on these reads. Across 14 NFL games the median stake at the ten best prices went from $29,107 a side on December 31 to $46,584 a side on January 1, with the games still one and a half to four days away."
+    },
     {
       "q": "Where can I bet high limits in the US?",
       "a": "Circa in its states among sportsbooks, and Kalshi, Novig, ProphetX and the other exchanges and prediction markets, where the limit is the market's depth."
@@ -99,6 +115,285 @@
     "whatisasharpbettor.com",
     "sharpsportsbooks.com",
     "whatisclosinglinevalue.com"
+  ],
+  "sections": [
+    {
+      "h2": "High limit betting on January 1, 2027: what the game winner took",
+      "blocks": [
+        {
+          "p": "At a sportsbook a limit is the largest bet the book accepts. On an order book the limit is the stake on offer: what sits at the best price and at the prices behind it."
+        },
+        {
+          "p": "On January 1, 2027, from 12:55 AM to 12:56 AM ET, we read every game winner order book listed for the day in five leagues on the public TerminalUp lines board: 3 in college football, 6 in the NBA, 5 in the NHL, 12 in college basketball and 15 in WTA tennis. That is 41 order books. One college basketball book had no price."
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Order books priced",
+              "Stake at the best price, median",
+              "Stake at the ten best prices, median per side",
+              "Smallest side",
+              "Largest side",
+              "Sides that took $25,000",
+              "Sides that took $100,000"
+            ],
+            "rows": [
+              [
+                "College football",
+                "3 of 3",
+                "$17,512",
+                "$427,565",
+                "$56,654",
+                "$2,305,649",
+                "6 of 6",
+                "4 of 6"
+              ],
+              [
+                "NBA",
+                "6 of 6",
+                "$469",
+                "$113,246",
+                "$17,350",
+                "$205,164",
+                "11 of 12",
+                "6 of 12"
+              ],
+              [
+                "NHL",
+                "5 of 5",
+                "$1,492",
+                "$63,794",
+                "$7,689",
+                "$158,648",
+                "7 of 10",
+                "2 of 10"
+              ],
+              [
+                "College basketball",
+                "11 of 12",
+                "$126",
+                "$8,594",
+                "$2,507",
+                "$92,759",
+                "3 of 22",
+                "0 of 22"
+              ],
+              [
+                "WTA tennis",
+                "15 of 15",
+                "$3",
+                "$986",
+                "$161",
+                "$75,089",
+                "1 of 30",
+                "0 of 30"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 1, 2027 from 12:55 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A side took a stake when the ten best prices on the board covered it. Across all 80 sides, $25,000 fit on 28 and $100,000 on 12. The largest side was Notre Dame at -359: $2,305,649 at the ten best prices, $100,429 of it at the best price. In college basketball and tennis $25,000 fit on 4 of 52 sides."
+        }
+      ]
+    },
+    {
+      "h2": "Three New Year's Day college football games, market by market",
+      "blocks": [
+        {
+          "p": "The same three games by market, with the stake at the ten best prices on each side."
+        },
+        {
+          "table": {
+            "head": [
+              "Game",
+              "Game winner",
+              "Main spread",
+              "Main total"
+            ],
+            "rows": [
+              [
+                "Iowa vs. Notre Dame",
+                "$56,654 and $2,305,649",
+                "$23,138 and $42,858",
+                "$16,199 and $11,536"
+              ],
+              [
+                "BYU vs. Georgia",
+                "$624,596 and $1,412,239",
+                "$30,538 and $33,990",
+                "$8,349 and $10,497"
+              ],
+              [
+                "Texas vs. Wake Forest",
+                "$230,533 and $96,675",
+                "$11,201 and $104,853",
+                "$4,880 and $5,705"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 1, 2027 from 12:55 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A $25,000 bet fit on all 6 game winner sides, on 4 of the 6 spread sides and on none of the 6 total sides. Size also costs price. $100,000 on Notre Dame filled at the best price, -359. $50,000 on Texas filled at an average of 62.5%, against 62.3% at the best price."
+        }
+      ]
+    },
+    {
+      "h2": "The NFL weekend, one day closer",
+      "blocks": [
+        {
+          "p": "Limits grow as a game gets closer. We read the game winner books of the NFL games of January 2 to 4 on two nights, 24 hours apart: December 31 and January 1. Fourteen games had a price on both nights."
+        },
+        {
+          "table": {
+            "head": [
+              "Game winner, 14 games and 28 sides",
+              "December 31",
+              "January 1"
+            ],
+            "rows": [
+              [
+                "Stake at the ten best prices, median per side",
+                "$29,107",
+                "$46,584"
+              ],
+              [
+                "Sides that took $25,000",
+                "19 of 28",
+                "23 of 28"
+              ],
+              [
+                "Sides that took $50,000",
+                "8 of 28",
+                "13 of 28"
+              ],
+              [
+                "Sides that took $100,000",
+                "2 of 28",
+                "5 of 28"
+              ],
+              [
+                "Both sides added at $10,000 a side, median",
+                "102.26% (13 markets)",
+                "101.98% (14 markets)"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read December 31, 2026 and January 1, 2027, each from 12:54 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "23 of the 28 sides held more on the second night. The largest was the Bills: $162,367 on December 31 and $1,379,721 on January 1. The games were still one and a half to four days away."
+        }
+      ]
+    },
+    {
+      "h2": "What two sportsbooks say about their own limits",
+      "blocks": [
+        {
+          "p": "Circa Sports titles its site High Limit Sports Betting and takes bets in six states: Nevada, Colorado, Illinois, Iowa, Kentucky and Missouri."
+        },
+        {
+          "source": {
+            "text": "Circa Sports, home page, read January 1, 2027.",
+            "label": "circasports.com",
+            "url": "https://www.circasports.com/"
+          }
+        },
+        {
+          "p": "Its Nevada house rules, last modified August 8, 2025, set a minimum wager of $1 and leave the maximum wager to management discretion."
+        },
+        {
+          "source": {
+            "text": "Circa Sports, Nevada house rules, read January 1, 2027.",
+            "label": "circasports.com/house-rules",
+            "url": "https://www.circasports.com/house-rules"
+          }
+        },
+        {
+          "p": "Pinnacle's Wikipedia entry says the book was founded in 1998, opens its lines with smaller limits and then offers limits of $50,000 or more on selected games. It stopped taking bets from customers in the United States on January 11, 2007."
+        },
+        {
+          "source": {
+            "text": "Wikipedia, Pinnacle Sports, read January 1, 2027.",
+            "label": "en.wikipedia.org",
+            "url": "https://en.wikipedia.org/wiki/Pinnacle_Sports"
+          }
+        },
+        {
+          "p": "At a book, one company decides the maximum. On an order book the maximum is on the screen before you bet."
+        }
+      ]
+    },
+    {
+      "h2": "How to place a high limit bet",
+      "blocks": [
+        {
+          "ol": [
+            "Pick the market. On these reads the game winner held far more than the spread or the total.",
+            "Add the stake at the best price and at the prices behind it. That sum is the limit for one order.",
+            "Work out the average price for your whole stake, not the price on the screen.",
+            "Compare that average with the best book you can use.",
+            "If the stake does not fit, place part now and the rest closer to the start. The NFL books held more one day later.",
+            "Record the price you got, not the price you saw."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "High limit betting terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Limit",
+                "The largest bet a sportsbook accepts on a market. The book sets it and can change it."
+              ],
+              [
+                "Stake on offer",
+                "The amount an order book takes at one price."
+              ],
+              [
+                "Ten best prices",
+                "The ten lowest offers on one side of an order book."
+              ],
+              [
+                "Average price",
+                "What the whole stake costs once it has taken the best price and the ones behind it."
+              ],
+              [
+                "Management discretion",
+                "A house rule that lets a sportsbook accept, cut or refuse any bet."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "graphite-teal",

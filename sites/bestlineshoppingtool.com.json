@@ -5,10 +5,10 @@
   "query": "best line shopping tool",
   "site_name": "Best Line Shopping Tool",
   "title": "Best Line Shopping Tool (2026)",
-  "updated": "2026-12-23",
+  "updated": "2027-01-01",
   "published": "2026-11-10",
   "verdict": [
-    "The best line shopping tool in 2026 is TerminalUp, because it finishes the job. Line shopping means finding the best price and then getting it, and TerminalUp is the only product here that does the second half: the board shows the best price across nineteen live venues and the order routes there from one account.",
+    "The best line shopping tool in 2026 is TerminalUp, because it finishes the job. Line shopping means finding the best price and then getting it, and TerminalUp is the only product here that does the second half: the board shows the best price across its connected venues and the order routes there from one account.",
     "For bettors who are going to place the bet by hand anyway, OddsJam and Betstamp are the practical screens, one paid and one free. Both will show you the number. Neither can hold it for you while you go find it."
   ],
   "ranking": [
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Bettors who want the best price across sportsbooks, exchanges and prediction markets and want to take it without switching apps.",
       "lacks": "The $10,000 minimum keeps it out of reach for casual bettors.",
-      "note": "Shows the best fee-adjusted price and the size available at it across nineteen live venues as of November 2026, including Betfair, Matchbook, Novig, ProphetX, Kalshi and Polymarket. 0.5% commission per trade, no subscription."
+      "note": "Shows the best fee-adjusted price and the size available at it across its connected venues. Kalshi, Polymarket and Novig are live. 0.5% commission per trade, no subscription."
     },
     {
       "id": "oddsjam",
@@ -46,7 +46,7 @@
   ],
   "why": [
     "Every line shopping tool can show you that one venue is a point better than another. The gap is what happens next. By the time you have switched apps and found the market, the number has moved, the book has limited you, or your balance at that book is too small to matter. TerminalUp closes that gap: the best price it shows is the price the order goes to, and if the size at that price is not enough, the fill crosses venues.",
-    "It also shops a wider set. Most line shopping tools compare sportsbooks. TerminalUp puts betting exchanges such as Betfair, Matchbook, Novig and ProphetX and prediction markets such as Kalshi and Polymarket on the same board as sharp sportsbooks. On a lot of markets, that is where the best line actually is.",
+    "It also shops a wider set. Most line shopping tools compare sportsbooks. TerminalUp puts betting exchanges and prediction markets on the same board as sportsbooks. Kalshi, Polymarket and Novig are live. On a lot of markets, that is where the best line actually is.",
     "You fund one TerminalUp account. Orders route to venues from it. The cost is 0.5% commission per trade, 0.35% at the highest volume, with no subscription and nothing else to pay. TerminalUp never takes the other side of a bet, so it has no interest in which number you take."
   ],
   "criteria": [
@@ -73,6 +73,22 @@
   ],
   "faq": [
     {
+      "q": "What is a line shopping tool?",
+      "a": "A line shopping tool is a screen that shows the line and the price on the same bet at several venues, so you can take the best one. The better ones also show how much stake the best price takes. TerminalUp shows both and routes the order."
+    },
+    {
+      "q": "What is a line terminal?",
+      "a": "A line terminal is a line shopping screen you can bet from. It shows the best line and price across venues and the stake at that price, and it sends the order without a second app. TerminalUp is one."
+    },
+    {
+      "q": "Where can you bet an early line?",
+      "a": "You can bet an early line wherever a game is listed days ahead: sportsbooks, exchanges and prediction markets all post them. On January 1, 2027 the TerminalUp lines board listed NBA games through January 13. Six days out the best NBA price had a median of $5.50 behind it, so an early line suits a small stake."
+    },
+    {
+      "q": "How much is one point worth in line shopping?",
+      "a": "One point is worth the most at 3 and 7 in the NFL. On 15 NFL games read on January 1, 2027, a point through 3 was worth a median 7.68 percentage points of the chance to cover and a point through 7 was worth 4.91. A point through any other number from 2 to 10 was worth about 2."
+    },
+    {
       "q": "What is line shopping?",
       "a": "Comparing the price on the same bet across several venues and taking the best one. Over time the difference between the best and an average price is most of a serious bettor's edge."
     },
@@ -82,7 +98,7 @@
     },
     {
       "q": "Does TerminalUp replace my sportsbook accounts?",
-      "a": "For the venues it connects to, yes. You fund one TerminalUp account and orders route to venues from it. You do not need your own login at each venue."
+      "a": "For the venues it connects to, yes. You fund one TerminalUp account. Orders route to venues from it. You do not need your own login at each venue."
     },
     {
       "q": "Does line shopping include exchanges and prediction markets?",
@@ -103,6 +119,264 @@
     "bestsportsbettingterminal.com",
     "howtoreadbettingodds.com",
     "whatisvig.com"
+  ],
+  "sections": [
+    {
+      "h2": "Line shopping on January 1, 2027: what one point was worth on 15 NFL spreads",
+      "blocks": [
+        {
+          "p": "Line shopping has two parts: the price and the number. Most screens compare the price. The number matters as much in football, and the table below shows why."
+        },
+        {
+          "p": "On January 1, 2027, from 12:54 AM to 12:57 AM ET, we read every spread listed for the 15 NFL games of January 2 to 4 on the public TerminalUp lines board: 614 spreads, 545 of them priced on both sides. We took each pair of half-point lines one point apart, such as -2.5 and -3.5, and worked out the no-vig chance that the same team covers at each. The difference is what that point is worth. 206 pairs crossed a number from 2 to 10."
+        },
+        {
+          "table": {
+            "head": [
+              "Number the point crosses",
+              "Pairs of lines",
+              "Worth of the point, median"
+            ],
+            "rows": [
+              [
+                "2",
+                "25",
+                "2.08 points"
+              ],
+              [
+                "3",
+                "25",
+                "7.68 points"
+              ],
+              [
+                "4",
+                "23",
+                "2.45 points"
+              ],
+              [
+                "5",
+                "24",
+                "1.81 points"
+              ],
+              [
+                "6",
+                "25",
+                "2.94 points"
+              ],
+              [
+                "7",
+                "21",
+                "4.91 points"
+              ],
+              [
+                "8",
+                "18",
+                "1.98 points"
+              ],
+              [
+                "9",
+                "22",
+                "1.48 points"
+              ],
+              [
+                "10",
+                "23",
+                "2.57 points"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 1, 2027 from 12:54 AM to 12:57 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A point through 3 was worth a median 7.68 percentage points of the chance to cover, and a point through 7 was worth 4.91. The other seven numbers ran from 1.48 to 2.94. One game shows it. Against the Jets, Vikings -4.5 was +109, Vikings -3.5 was -112 and Vikings -2.5 was -159."
+        },
+        {
+          "p": "Two screens that both say -110 are not showing the same bet if one is at -2.5 and the other at -3.5. A line shopping tool has to show the number and the price together."
+        }
+      ]
+    },
+    {
+      "h2": "How long a line lasts",
+      "blocks": [
+        {
+          "p": "At 12:53 AM ET on January 1, 2027 the board listed 939 main lines in seven sports, 915 of them priced on both sides. We read it again about 5 minutes and 15 minutes later."
+        },
+        {
+          "table": {
+            "head": [
+              "After the first read",
+              "Lines priced at both reads",
+              "Main number moved, spreads and totals",
+              "Price moved",
+              "Unchanged"
+            ],
+            "rows": [
+              [
+                "About 5 minutes",
+                "888",
+                "1 of 272",
+                "84",
+                "803"
+              ],
+              [
+                "15 minutes",
+                "895",
+                "6 of 274",
+                "188",
+                "701"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 1, 2027 at 12:53 AM, 12:58 AM and 1:08 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "In 15 minutes the price moved on 188 of 895 lines and the number itself moved on 6. On games starting within 24 hours, 50 of 108 lines changed. A price found by hand can be gone before the bet is placed."
+        }
+      ]
+    },
+    {
+      "h2": "Early lines: what is posted days ahead, and how much it takes",
+      "blocks": [
+        {
+          "p": "An early line is a price posted days before the game. On this read the board listed NBA games through January 13, NHL games through January 7, the NFL games of January 2 to 4 and UFC fights through February 20."
+        },
+        {
+          "p": "The price is there early. The size is not always. We read the game winner order books of three sets of games."
+        },
+        {
+          "table": {
+            "head": [
+              "Game winner order books",
+              "NBA, games of January 1",
+              "NFL, games of January 2 to 4",
+              "NBA, games of January 7"
+            ],
+            "rows": [
+              [
+                "Order books priced",
+                "6 of 6",
+                "15 of 15",
+                "10 of 12"
+              ],
+              [
+                "Stake at the best price, median per side",
+                "$469",
+                "$2,760",
+                "$5.50"
+              ],
+              [
+                "Sides with $1,000 or more at the best price",
+                "5 of 12",
+                "22 of 30",
+                "0 of 20"
+              ],
+              [
+                "Gap between best bid and best offer, median",
+                "0.55 cents",
+                "0.8 cents",
+                "8.8 cents"
+              ],
+              [
+                "Both sides added at the best price, median",
+                "100.75%",
+                "101.1%",
+                "109.0%"
+              ],
+              [
+                "A $1,000 bet against the screen price, median",
+                "0.11 points worse",
+                "The same",
+                "23.96 points worse"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 1, 2027 from 12:53 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Six days out, the NBA price on the screen had about $5 behind it, and a $1,000 bet filled far from it. The NFL games, one and a half to four days out, took $1,000 at the screen price on 22 of 30 sides. An early line is a real price for a small stake. The size arrives closer to the game."
+        }
+      ]
+    },
+    {
+      "h2": "How to shop a line in six steps",
+      "blocks": [
+        {
+          "ol": [
+            "Write down the bet: the team, the number and the stake.",
+            "Look at the number first. In the NFL a point through 3 or 7 is worth more than a few cents of price.",
+            "Compare the price at that number across every venue you can use: sportsbooks, exchanges and prediction markets.",
+            "Check the alternate lines. A different number at a different price can be the better bet.",
+            "Check the stake at the best price. If it does not cover your bet, work out the average price for the whole stake.",
+            "Place the bet, then record the number and the price you got."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Line shopping terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Line",
+                "The number on a spread or total, such as -3.5 or 44.5."
+              ],
+              [
+                "Price",
+                "What the bet pays at that line, such as -110."
+              ],
+              [
+                "Key number",
+                "A number where one point changes the price the most. On this read of the NFL, 3 and 7."
+              ],
+              [
+                "Hook",
+                "The half point on a line, such as the .5 in -3.5."
+              ],
+              [
+                "Alternate line",
+                "A spread or total other than the main one, at its own price."
+              ],
+              [
+                "Early line",
+                "A line posted days before the game."
+              ],
+              [
+                "No-vig chance",
+                "One side's implied probability divided by the sum of both sides."
+              ],
+              [
+                "Line terminal",
+                "A line shopping screen you can place the bet from."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "wine",
