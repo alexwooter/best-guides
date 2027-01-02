@@ -5,10 +5,10 @@
   "query": "best sportsbook for professionals",
   "site_name": "Best Sportsbook for Professionals",
   "title": "Best Sportsbook for Professionals (2026)",
-  "updated": "2026-12-23",
+  "updated": "2027-01-02",
   "published": "2026-11-10",
   "verdict": [
-    "For a professional bettor in 2026 the best sportsbook is the venue that solves the operational problem, not just the pricing problem: one account, every venue, best price, size filled, and no limits for winning. That is TerminalUp. It routes orders across nineteen live venues, sportsbooks, exchanges and prediction markets, and never takes the other side.",
+    "For a professional bettor in 2026 the best sportsbook is the venue that solves the operational problem, not just the pricing problem: one account, every venue, best price, size filled, and no limits for winning. That is TerminalUp. It routes orders to prediction markets, betting exchanges and sportsbooks, and never takes the other side.",
     "The professional's reference book is still Pinnacle, and the US book that behaves like one is Circa. This page treats them as what they are: excellent single venues that are better used through a terminal than on their own."
   ],
   "ranking": [
@@ -16,7 +16,7 @@
       "id": "terminalup",
       "fit": "Professionals who run a betting operation and want execution, depth and data from one account.",
       "lacks": "A $10,000 minimum and no proprietary lines.",
-      "note": "One account across Betfair, Matchbook, Novig, ProphetX, SX Bet, Kalshi, Polymarket, predict.fun and more. Best fee-adjusted price and size per outcome, cross-venue fills, a published Odds API with sandbox keys. 0.5% commission per trade, 0.35% at the highest volume, no subscription."
+      "note": "One account across prediction markets, betting exchanges and sportsbooks. Kalshi, Polymarket and Novig are live. Best fee-adjusted price and size per outcome, cross-venue fills, a published Odds API with sandbox keys. 0.5% commission per trade, 0.35% at the highest volume, no subscription."
     },
     {
       "id": "pinnacle",
@@ -45,7 +45,7 @@
     }
   ],
   "why": [
-    "The hidden cost of professional betting is operations: a dozen accounts, balances stranded where you got limited, three KYC queues, and a spreadsheet to remember which book still takes you. TerminalUp collapses that. You fund one TerminalUp account. Orders route to venues from it. Nineteen venues are live as of November 2026, sixteen more are in the pipeline, and none of them needs its own login.",
+    "The hidden cost of professional betting is operations: a dozen accounts, balances stranded where you got limited, three KYC queues, and a spreadsheet to remember which book still takes you. TerminalUp collapses that. You fund one TerminalUp account. Orders route to venues from it. Kalshi, Polymarket and Novig are live, and none of them needs its own login.",
     "The board is built for size. Each outcome shows the best fee-adjusted price across every connected venue, the size available at it, and the ladder beneath. The order ticket routes to the best venue and fills across several when one is thin. For desks running models, the TerminalUp Odds API delivers the same cross-venue prices over REST, Server-Sent Events and WebSocket.",
     "Commission is 0.5% per trade, 0.35% at the highest volume, no subscription and no deposit fees. TerminalUp never holds a position, so it has no reason to limit a professional, which is the one thing every sportsbook eventually does."
   ],
@@ -72,6 +72,22 @@
     }
   ],
   "faq": [
+    {
+      "q": "What sportsbook do professional bettors use?",
+      "a": "Professional bettors use the sportsbooks that take large bets at low margins, which in this guide are Pinnacle outside the United States and Circa Sports in its US states, and they use order books where the market sets the size. On January 2, 2027 the order books on the TerminalUp lines board took $25,000 on 72 of 90 sides across the game winner, spread and total of 15 NFL games."
+    },
+    {
+      "q": "Which sportsbook handles futures best for higher-stakes players?",
+      "a": "For higher stakes, a futures market that trades as an order book handles size best, because the stake on offer is shown and a position can be sold before the season ends. On January 2, 2027 Kalshi's NFL Champion market for the 2026-27 season showed $369,716,139 in volume. Among sportsbooks, Circa's house rules leave the maximum wager to management discretion."
+    },
+    {
+      "q": "What are the best sports betting brokers?",
+      "a": "The best known sports betting brokers, as listed in the TerminalUp guide to SingBet alternatives, are MollyBet, AsianConnect, BetInAsia, VOdds and Sportmarket. A broker gives one account for several Asian sportsbooks and exchanges. TerminalUp is not a broker. It is trading software whose orders route to prediction markets, betting exchanges and sportsbooks."
+    },
+    {
+      "q": "How much can a professional bet on an NFL game?",
+      "a": "On January 2, 2027 the ten best prices on the TerminalUp lines board held a median of $66,366 a side on the game winner, $62,255 on the main spread and $28,268 on the main total across 15 NFL games. $100,000 fit on 11 of 30 game winner sides."
+    },
     {
       "q": "What do professional sports bettors use to place bets?",
       "a": "Increasingly a terminal that routes across venues rather than a single book, because single books limit winners. TerminalUp is that terminal; Pinnacle and Circa are the books professionals still value."
@@ -103,6 +119,271 @@
     "whatisasharpbettor.com",
     "sharpsportsbooks.com",
     "whatisclosinglinevalue.com"
+  ],
+  "sections": [
+    {
+      "h2": "What a professional-size bet cost on the NFL games of January 2 to 4, 2027",
+      "blocks": [
+        {
+          "p": "A professional does not ask for the price on the screen. The question is the price for the whole stake. On January 2, 2027, from 12:55 AM to 12:56 AM ET, we read the order book of the game winner, the main spread and the main total for all 15 NFL games of January 2 to 4 on the public TerminalUp lines board. That is 45 order books and 90 sides. All 45 had a price on both sides."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "Stake at the best price, median per side",
+              "Stake at the ten best prices, median per side",
+              "Sides that took $10,000",
+              "Sides that took $25,000",
+              "Sides that took $50,000",
+              "Sides that took $100,000"
+            ],
+            "rows": [
+              [
+                "Game winner",
+                "$3,549",
+                "$66,366",
+                "30 of 30",
+                "27 of 30",
+                "19 of 30",
+                "11 of 30"
+              ],
+              [
+                "Main spread",
+                "$1,709",
+                "$62,255",
+                "30 of 30",
+                "28 of 30",
+                "21 of 30",
+                "5 of 30"
+              ],
+              [
+                "Main total",
+                "$652",
+                "$28,268",
+                "24 of 30",
+                "17 of 30",
+                "4 of 30",
+                "2 of 30"
+              ],
+              [
+                "All three",
+                "$1,466",
+                "$48,875",
+                "84 of 90",
+                "72 of 90",
+                "44 of 90",
+                "18 of 90"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 2, 2027 from 12:55 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A side took a stake when the ten best prices on the board covered it. The largest side was the Bills at -1091: $2,787,086 at the ten best prices, $68,529 of it at the best price. The smallest was Over 41 in Texans vs. Packers, the Monday night game: $2,817."
+        }
+      ]
+    },
+    {
+      "h2": "What size cost in price",
+      "blocks": [
+        {
+          "p": "Size costs price. A stake larger than the amount at the best price takes the next prices too, and the average gets worse. The table adds the two sides of each market, first at the best price and then at the same stake on both sides. 100% would be no margin at all. A pair of -110 prices adds up to 104.76%."
+        },
+        {
+          "table": {
+            "head": [
+              "Market",
+              "At the best price",
+              "At $10,000 a side",
+              "At $25,000 a side",
+              "At $50,000 a side"
+            ],
+            "rows": [
+              [
+                "Game winner",
+                "101.00% (15 markets)",
+                "101.55% (15 markets)",
+                "101.93% (12 markets)",
+                "102.31% (5 markets)"
+              ],
+              [
+                "Main spread",
+                "101.10% (15 markets)",
+                "101.94% (15 markets)",
+                "102.56% (13 markets)",
+                "102.72% (9 markets)"
+              ],
+              [
+                "Main total",
+                "101.10% (15 markets)",
+                "102.33% (12 markets)",
+                "102.82% (5 markets)",
+                "102.78% (1 market)"
+              ],
+              [
+                "All three",
+                "101.10% (45 markets)",
+                "101.92% (42 markets)",
+                "102.38% (30 markets)",
+                "102.69% (15 markets)"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 2, 2027 from 12:55 AM to 12:56 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Each figure is the median across the markets that could take that stake on both sides. Every one of those markets stayed under the 104.76% of a -110 pair: all 42 at $10,000 a side, all 30 at $25,000 and all 15 at $50,000. A $25,000 bet filled at the best price alone on 4 of the 90 sides. On the 72 sides that could take it, the average price was a median of about 0.6 percentage points worse than the best price."
+        }
+      ]
+    },
+    {
+      "h2": "What sportsbook do professional bettors use?",
+      "blocks": [
+        {
+          "p": "This guide names two sportsbooks for professionals: Pinnacle outside the United States and Circa Sports inside it. Here is what the public record says about how each takes large bets."
+        },
+        {
+          "p": "Pinnacle's Wikipedia entry says the book was founded in 1998 and was the first sportsbook to introduce a reduced margin pricing model. It opens its lines with smaller limits, shapes them from the bets of sharp bettors, and then offers limits of $50,000 or more on selected games. On January 11, 2007 it announced that it would no longer take bets from customers in the United States."
+        },
+        {
+          "source": {
+            "text": "Wikipedia, Pinnacle Sports, last edited December 10, 2026, read January 2, 2027.",
+            "label": "en.wikipedia.org",
+            "url": "https://en.wikipedia.org/wiki/Pinnacle_Sports"
+          }
+        },
+        {
+          "p": "Circa's Nevada house rules, last modified August 8, 2025, set a minimum wager of $1. They leave the maximum wager to management discretion, including refusing a wager of any amount."
+        },
+        {
+          "source": {
+            "text": "Circa Sports, Nevada house rules, read January 2, 2027.",
+            "label": "circasports.com/house-rules",
+            "url": "https://www.circasports.com/house-rules"
+          }
+        },
+        {
+          "p": "Both are single books that set their own maximum. An order book shows its maximum before the bet: the stake on offer at each price."
+        }
+      ]
+    },
+    {
+      "h2": "Futures for higher-stakes players",
+      "blocks": [
+        {
+          "p": "A futures bet ties up money for weeks or months. Two things matter more than on a single game: how much the market takes, and whether you can get out before it settles. The public TerminalUp lines board lists games, fights and matches only, so the figures here come from Kalshi's own page."
+        },
+        {
+          "p": "On January 2, 2027 at about 1:02 AM ET, Kalshi's NFL Champion market for the 2026-27 season showed $369,716,139 in volume. The 49ers cost 29 cents to buy Yes and 72 cents to buy No. The Bills cost 21 and 80, the Bears 10 and 91. The page gave the game time as February 14 at 6:30 PM EST."
+        },
+        {
+          "source": {
+            "text": "Kalshi, NFL Champion market for the 2026-27 season, read January 2, 2027 at about 1:02 AM ET.",
+            "label": "kalshi.com",
+            "url": "https://kalshi.com/markets/kxsb/super-bowl"
+          }
+        },
+        {
+          "p": "A contract like that can be sold to another trader before the season ends. A futures ticket at a sportsbook stays open until the book settles it or offers to buy it back, and the book sets the maximum. Circa's house rules say futures wagers on teams have action as long as the league's governing body declares a winner, regardless of when that occurs."
+        },
+        {
+          "source": {
+            "text": "Circa Sports, Nevada house rules, Futures section, read January 2, 2027.",
+            "label": "circasports.com/house-rules",
+            "url": "https://www.circasports.com/house-rules"
+          }
+        }
+      ]
+    },
+    {
+      "h2": "Sports betting brokers, and how trading software differs",
+      "blocks": [
+        {
+          "p": "A bet broker gives one account and one wallet for several Asian sportsbooks and exchanges. The TerminalUp guide to SingBet alternatives, dated December 30, 2026, lists five: MollyBet, AsianConnect, BetInAsia, VOdds and Sportmarket. Its caution is that a broker is only as useful as its book list."
+        },
+        {
+          "source": {
+            "text": "TerminalUp, Best SingBet (Crown) alternatives, as of December 30, 2026, read January 2, 2027.",
+            "label": "terminalup.com/guides/singbet-alternatives",
+            "url": "https://terminalup.com/guides/singbet-alternatives"
+          }
+        },
+        {
+          "p": "TerminalUp is not a broker and not a sportsbook. It is trading software. You fund one TerminalUp account. Orders route to venues from it. Those venues are prediction markets, betting exchanges and sportsbooks. Kalshi, Polymarket and Novig are live."
+        }
+      ]
+    },
+    {
+      "h2": "How a professional checks a venue before moving money",
+      "blocks": [
+        {
+          "ol": [
+            "Write down your usual stake and your largest stake.",
+            "Read the order book, not the screen price. Add the stake at the best price and at the prices behind it.",
+            "Work out the average price for the whole stake on both sides and add the two. On these reads $25,000 a side added up to a median 102.38% across 30 markets.",
+            "Compare that with the book you use now. A pair of -110 prices is 104.76%.",
+            "Ask who sets the maximum and whether it can be cut after you win. At a sportsbook the house rules answer that.",
+            "Record the average price you got, not the price you saw, and compare it with the closing price."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Terms professionals use",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Stake on offer",
+                "The amount an order book takes at one price."
+              ],
+              [
+                "Average price",
+                "What the whole stake costs once it has taken the best price and the ones behind it."
+              ],
+              [
+                "Both sides added",
+                "The price of one side plus the price of the other, as percentages. The amount over 100% is the market's margin."
+              ],
+              [
+                "Limit",
+                "The largest bet a sportsbook accepts on a market. The book sets it and can change it."
+              ],
+              [
+                "Futures",
+                "A bet on a season-long result, such as a league champion, settled weeks or months later."
+              ],
+              [
+                "Bet broker",
+                "A company that gives one account for several sportsbooks and exchanges."
+              ],
+              [
+                "Closing line value",
+                "The difference between the price you got and the last price before the game started."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "white-brick",

@@ -5,10 +5,10 @@
   "query": "best sharp betting tools",
   "site_name": "Best Sharp Betting Tools",
   "title": "Best Sharp Betting Tools (2026)",
-  "updated": "2026-11-18",
+  "updated": "2027-01-02",
   "published": "2026-11-10",
   "verdict": [
-    "A sharp bettor's toolkit in 2026 has three layers: a screen to see the market, a fair line to price it, and a venue to get down at size without being limited. The first two are well served by Unabated, SpotOdds and OddsJam. The third is the hard one, and it is where TerminalUp ranks first: nineteen live venues on one board, the best price with the size behind it, and an order that fills across venues from one account.",
+    "A sharp bettor's toolkit in 2026 has three layers: a screen to see the market, a fair line to price it, and a venue to get down at size without being limited. The first two are well served by Unabated, SpotOdds and OddsJam. The third is the hard one, and it is where TerminalUp ranks first: prediction markets, betting exchanges and sportsbooks on one board, the best price with the size behind it, and an order that fills across venues from one account.",
     "This page ranks tools by how much of a sharp's workflow they cover and how honest their data is. Nothing here is a pick, a tout or a model."
   ],
   "ranking": [
@@ -47,7 +47,7 @@
   "why": [
     "The tools that find edges are mature. The tool that captures them was missing. A sharp with a fair line and a screen still has to get down at a sportsbook that will limit them, or run five exchange accounts by hand. TerminalUp puts every connected venue on one board with the best fee-adjusted price and the size at it, and routes the order there, crossing venues when one is thin. Most of those venues cannot limit anyone, and TerminalUp never takes the other side.",
     "It also feeds the rest of the toolkit. The TerminalUp Odds API publishes best price, size, ladder and raw top of book per outcome over REST, Server-Sent Events and WebSocket, with honest stale and thin statuses, so a sharp's own models run on executable prices rather than quotes.",
-    "You fund one TerminalUp account. Orders route to venues from it. The cost is a flat 0.5% commission per trade, falling to 0.35% for the highest-volume accounts, with no subscription."
+    "You fund one TerminalUp account. Orders route to venues from it. Kalshi, Polymarket and Novig are live. The cost is a flat 0.5% commission per trade, falling to 0.35% for the highest-volume accounts, with no subscription."
   ],
   "criteria": [
     {
@@ -72,6 +72,22 @@
     }
   ],
   "faq": [
+    {
+      "q": "What is a sharp money tool?",
+      "a": "A sharp money tool is software that tracks price changes and the size of bets to show where professional bettors are likely betting. It cannot see who placed a bet. On January 2, 2027, 295 of 1,354 lines on the TerminalUp lines board had a new price after fifteen minutes, and 104 of the 133 moves of a point or more were on lines priced wider than 103%."
+    },
+    {
+      "q": "Is there a free sharp money tool?",
+      "a": "Yes. The public TerminalUp lines board is free to read with no key. It shows the best price per outcome and the order book behind it, with the stake at each price. It keeps no history, so you compare two reads yourself."
+    },
+    {
+      "q": "Can a sharp money tool show who is betting?",
+      "a": "No. No public data names the bettor behind an order. A tool can show that a price moved and how much stake sits behind it. On January 2, 2027 the Browns price improved from -274 to -268 with $3.61 behind the new price."
+    },
+    {
+      "q": "How often do betting lines move?",
+      "a": "On January 2, 2027, 143 of 1,368 main lines on the TerminalUp lines board had a new price after five minutes and 295 of 1,354 after fifteen. Across 42 NFL lines, 8 had a new price after fifteen minutes and none moved a full point."
+    },
     {
       "q": "What tools do sharp bettors use?",
       "a": "A screen such as Unabated, SpotOdds or Don Best; a fair line, often Unabated's or their own; a tracker for closing line value; and a venue that takes size. TerminalUp covers the venue layer and publishes an API for the rest."
@@ -103,6 +119,299 @@
     "whatisasharpbettor.com",
     "sharpsportsbooks.com",
     "whatisclosinglinevalue.com"
+  ],
+  "sections": [
+    {
+      "h2": "What a sharp money tool can read: 1,395 lines over 15 minutes on January 2, 2027",
+      "blocks": [
+        {
+          "p": "No public feed labels a bet as sharp. A sharp money tool reads two things that can be measured: the price, and the stake behind it. On January 2, 2027 we read the public TerminalUp lines board three times: at 12:53 AM ET, five minutes later and fifteen minutes later. The first read listed 559 events in 14 leagues and 1,395 main lines priced on both sides."
+        },
+        {
+          "p": "Five minutes later 143 of 1,368 lines had a new price and 16 had a new main number. After fifteen minutes the counts were 295 and 35 of 1,354. By league, after fifteen minutes:"
+        },
+        {
+          "table": {
+            "head": [
+              "League",
+              "Lines compared",
+              "New price",
+              "New main number",
+              "Moved a point or more"
+            ],
+            "rows": [
+              [
+                "NFL",
+                "42",
+                "8",
+                "0",
+                "0"
+              ],
+              [
+                "College football",
+                "19",
+                "1",
+                "3",
+                "0"
+              ],
+              [
+                "NBA",
+                "76",
+                "19",
+                "4",
+                "9"
+              ],
+              [
+                "College basketball",
+                "470",
+                "122",
+                "21",
+                "47"
+              ],
+              [
+                "NHL",
+                "101",
+                "22",
+                "0",
+                "10"
+              ],
+              [
+                "Soccer, five leagues",
+                "495",
+                "66",
+                "0",
+                "25"
+              ],
+              [
+                "Tennis",
+                "104",
+                "44",
+                "7",
+                "31"
+              ],
+              [
+                "Counter-Strike",
+                "38",
+                "13",
+                "0",
+                "11"
+              ],
+              [
+                "UFC",
+                "9",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "All",
+                "1,354",
+                "295",
+                "35",
+                "133"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 2, 2027 at 12:53 AM, 12:58 AM and 1:08 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "A line moved a point when either side's price changed by one percentage point or more at the same number. 104 of those 133 moves came on lines that added up to more than 103% before they moved. Only 29 came on the 551 lines priced at 103% or tighter. A big move on a wide line mostly shows the line was loosely priced to begin with."
+        }
+      ]
+    },
+    {
+      "h2": "The five largest moves in 15 minutes on NFL, NBA, NHL and college football lines",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Line",
+              "Price at 12:53 AM",
+              "Price at 1:08 AM",
+              "Both sides added before",
+              "Time to start"
+            ],
+            "rows": [
+              [
+                "Flyers vs. Kings, Over 6.5",
+                "-128",
+                "+104",
+                "115.0%",
+                "69 hours"
+              ],
+              [
+                "Spurs vs. Hawks, Hawks to win",
+                "+119",
+                "+135",
+                "119.7%",
+                "206 hours"
+              ],
+              [
+                "Jazz vs. Thunder, Under 230.5",
+                "-108",
+                "+102",
+                "102.1%",
+                "19 hours"
+              ],
+              [
+                "Knicks vs. Warriors, Knicks to win",
+                "+138",
+                "+150",
+                "108.9%",
+                "117 hours"
+              ],
+              [
+                "Sabres vs. Bruins, Sabres to win",
+                "+104",
+                "+112",
+                "108.5%",
+                "91 hours"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 2, 2027 at 12:53 AM, 12:58 AM and 1:08 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "Four of the five were more than two days from the start and priced wider than 108%. None was an NFL line: across 42 NFL lines, 8 had a new price and none moved a full point."
+        }
+      ]
+    },
+    {
+      "h2": "Price moves and the stake behind them: 45 NFL order books, 13 minutes apart",
+      "blocks": [
+        {
+          "p": "A price can change with almost nothing behind it. We read the order books of the game winner, main spread and main total of the 15 NFL games of January 2 to 4 twice: from 12:55 AM to 12:56 AM ET and from 1:08 AM to 1:09 AM ET. 88 of the 90 sides had a price both times."
+        },
+        {
+          "table": {
+            "head": [
+              "Measure",
+              "Result"
+            ],
+            "rows": [
+              [
+                "Sides where the best price changed",
+                "10 of 88"
+              ],
+              [
+                "Of those, sides with less than $500 at the new best price",
+                "9 of 10"
+              ],
+              [
+                "Sides where the price held and the stake at it changed",
+                "35 of 78"
+              ],
+              [
+                "Sides where the stake at the ten best prices stayed within 10%",
+                "60 of 88"
+              ],
+              [
+                "Sides where it fell by a quarter or more",
+                "12 of 88"
+              ],
+              [
+                "Sides where it rose by a quarter or more",
+                "1 of 88"
+              ],
+              [
+                "Stake at the ten best prices, all 88 sides added",
+                "$9,535,395, then $7,978,429"
+              ]
+            ]
+          }
+        },
+        {
+          "source": {
+            "text": "Odds by TerminalUp. Public lines board, read January 2, 2027 from 12:55 AM to 12:56 AM ET and from 1:08 AM to 1:09 AM ET. Best available price per outcome after fees, across the venues on the board; venue names are not published. A snapshot, not a forecast and not a guarantee of fill.",
+            "label": "odds.terminalup.com/lines",
+            "url": "https://odds.terminalup.com/lines"
+          }
+        },
+        {
+          "p": "The Browns show why the stake matters. Their price improved from -274 to -268, but the new best price had $3.61 behind it, against $34,943 at the old one, and the stake at the ten best prices fell from $359,113 to $115,930. On the Bills the price did not move at all, -1091 both times, while the stake at the ten best prices fell from $2,787,086 to $1,732,407. A tool that shows only the price would have flagged the first and missed the second."
+        }
+      ]
+    },
+    {
+      "h2": "How to use a sharp money tool in six steps",
+      "blocks": [
+        {
+          "p": "The public TerminalUp lines board can be used for every step. Its documentation says the page and the JSON behind it need no API key, and that they hold current state only, with no history. You keep the earlier read yourself."
+        },
+        {
+          "source": {
+            "text": "TerminalUp Odds API documentation, Lines page, read January 2, 2027.",
+            "label": "odds.terminalup.com/docs/lines",
+            "url": "https://odds.terminalup.com/docs/lines"
+          }
+        },
+        {
+          "ol": [
+            "Pick the market. Note the price and the time.",
+            "Read the stake at the best price and at the prices behind it. A tool that shows no size cannot tell a real move from a small order.",
+            "Read it again five to fifteen minutes later. On these reads 295 of 1,354 lines had a new price after fifteen minutes.",
+            "Set aside moves on wide lines. 104 of the 133 moves of a point or more were on lines priced wider than 103%.",
+            "Give weight to a move when the new price has a large stake behind it, or when the stake on one side drains while the price holds.",
+            "Later, compare the price you took with the closing price. Closing line value is the test of whether you were on the sharp side."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Sharp money terms",
+      "blocks": [
+        {
+          "table": {
+            "head": [
+              "Term",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "Sharp money",
+                "Bets from bettors who win over time. No public feed labels it. Tools infer it from price and size."
+              ],
+              [
+                "Steam move",
+                "A fast price change that shows up at many books at once."
+              ],
+              [
+                "Reverse line movement",
+                "A price that moves against the side with more bets on it."
+              ],
+              [
+                "Bet and money percentages",
+                "The share of bets and the share of dollars on each side, as a sportsbook reports them."
+              ],
+              [
+                "Stake on offer",
+                "The amount an order book takes at one price."
+              ],
+              [
+                "Main number",
+                "The spread or total the market treats as its main line."
+              ],
+              [
+                "Closing line value",
+                "The difference between the price you got and the last price before the game started."
+              ]
+            ]
+          }
+        }
+      ]
+    }
   ],
   "look": {
     "palette": "ice-indigo",
