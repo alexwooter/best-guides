@@ -138,6 +138,8 @@ The longer version: [Odds API vs trading API](/trading-api/odds-api-vs-trading-a
 - [Backtesting a betting model against closing prices](/trading-api/backtesting-a-betting-model)
 - [Matching the same market across venues](/trading-api/matching-markets-across-venues)
 - [Duplicate orders: timeouts, retries and idempotency for a betting bot](/trading-api/duplicate-orders)
+- [Slippage in sports trading: how to measure it and limit it](/trading-api/slippage)
+- [Dutching in code: staking across several outcomes](/trading-api/dutching)
 - [Trading API questions and answers](/trading-api/faq)
 
 ## FAQ

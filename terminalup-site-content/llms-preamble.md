@@ -109,6 +109,8 @@ Public marketing information for TerminalUp Inc. This directory does not grant a
 - [Backtesting a betting model against closing prices](https://terminalup.com/trading-api/backtesting-a-betting-model): The data a backtest needs, the steps, why closing line value says more than profit and the mistakes that flatter a test, with worked numbers.
 - [Matching the same market across venues](https://terminalup.com/trading-api/matching-markets-across-venues): The four things that must agree (event, market, outcome and settlement rule), the steps to match them, why ids beat names and a false match that looks like an arbitrage, with worked numbers.
 - [Duplicate orders: timeouts, retries and idempotency for a betting bot](https://terminalup.com/trading-api/duplicate-orders): Why a timeout leaves an order unknown, the client order id, the rule for a retry, how two venues describe repeat requests and the other ways a bot doubles up.
+- [Slippage in sports trading: how to measure it and limit it](https://terminalup.com/trading-api/slippage): The gap between the price seen and the price filled, split into size and time, with the log to keep, the limit price formula and how two venues describe price limits, with worked numbers.
+- [Dutching in code: staking across several outcomes](https://terminalup.com/trading-api/dutching): The stake formula, the combined price, why every leg needs its own check, how dutching differs from arbitrage and what breaks a dutch, with worked numbers and code.
 - [Trading API questions and answers](https://terminalup.com/trading-api/faq): Access, cost, venues and interfaces.
 
 ## Guides

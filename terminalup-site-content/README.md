@@ -166,6 +166,8 @@ Files:
 | trading-api-backtesting-a-betting-model.md | /trading-api/backtesting-a-betting-model |
 | trading-api-matching-markets-across-venues.md | /trading-api/matching-markets-across-venues |
 | trading-api-duplicate-orders.md | /trading-api/duplicate-orders |
+| trading-api-slippage.md | /trading-api/slippage |
+| trading-api-dutching.md | /trading-api/dutching |
 | trading-api-faq.md | /trading-api/faq |
 | llms-preamble.md | top of /llms.txt |
 
